@@ -14,6 +14,7 @@ Daily data structures & algorithms practice.
 | 6 | [Valid Palindrome (LeetCode #125)](https://leetcode.com/problems/valid-palindrome/) | Two Pointers | Easy | [2026-12-10-valid-palindrome.py](2026-12-10-valid-palindrome.py) |
 | 7 | [Binary Search (LeetCode #704)](https://leetcode.com/problems/binary-search/) | Binary Search | Easy | [2026-12-10-binary-search.py](2026-12-10-binary-search.py) |
 | 8 | [Reverse Linked List (LeetCode #206)](https://leetcode.com/problems/reverse-linked-list/) | Linked List | Easy | [2026-12-10-reverse-linked-list.py](2026-12-10-reverse-linked-list.py) |
+| 9 | [Merge Two Sorted Lists (LeetCode #21)](https://leetcode.com/problems/merge-two-sorted-lists/) | Linked List | Easy | [2026-12-10-merge-two-sorted-lists.py](2026-12-10-merge-two-sorted-lists.py) |
 
 ## How to run
 
