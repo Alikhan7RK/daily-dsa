@@ -8,6 +8,7 @@ Daily data structures & algorithms practice.
 |-----|---------|-------|------------|----------|
 | 1 | [Valid Parentheses (LeetCode #20)](https://leetcode.com/problems/valid-parentheses/) | Stack | Easy | [2026-12-10-valid-parentheses.py](2026-12-10-valid-parentheses.py) |
 | 2 | [Two Sum (LeetCode #1)](https://leetcode.com/problems/two-sum/) | Hash Map | Easy | [2026-12-10-two-sum.py](2026-12-10-two-sum.py) |
+| 3 | [Best Time to Buy and Sell Stock (LeetCode #121)](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Array | Easy | [2026-12-10-best-time-to-buy-and-sell-stock.py](2026-12-10-best-time-to-buy-and-sell-stock.py) |
 
 ## How to run
 
