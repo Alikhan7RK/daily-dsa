@@ -19,6 +19,7 @@ Daily data structures & algorithms practice.
 | 11 | [Invert Binary Tree (LeetCode #226)](https://leetcode.com/problems/invert-binary-tree/) | Tree | Easy | [2026-12-10-invert-binary-tree.py](2026-12-10-invert-binary-tree.py) |
 | 12 | [Maximum Depth of Binary Tree (LeetCode #104)](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Tree | Easy | [2026-12-10-maximum-depth-of-binary-tree.py](2026-12-10-maximum-depth-of-binary-tree.py) |
 | 13 | [Climbing Stairs (LeetCode #70)](https://leetcode.com/problems/climbing-stairs/) | Dynamic Programming | Easy | [2026-12-10-climbing-stairs.py](2026-12-10-climbing-stairs.py) |
+| 14 | [Single Number (LeetCode #136)](https://leetcode.com/problems/single-number/) | Bit Manipulation | Easy | [2026-12-10-single-number.py](2026-12-10-single-number.py) |
 
 ## How to run
 
