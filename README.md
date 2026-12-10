@@ -43,6 +43,7 @@ Daily data structures & algorithms practice.
 | 33 | [Remove Nth Node From End of List (LeetCode #19)](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Linked List | Medium | [2026-12-11-remove-nth-node-from-end-of-list.py](2026-12-11-remove-nth-node-from-end-of-list.py) |
 | 34 | [Reorder List (LeetCode #143)](https://leetcode.com/problems/reorder-list/) | Linked List | Medium | [2026-12-11-reorder-list.py](2026-12-11-reorder-list.py) |
 | 35 | [Binary Tree Level Order Traversal (LeetCode #102)](https://leetcode.com/problems/binary-tree-level-order-traversal/) | Tree | Medium | [2026-12-11-binary-tree-level-order-traversal.py](2026-12-11-binary-tree-level-order-traversal.py) |
+| 36 | [Number of Islands (LeetCode #200)](https://leetcode.com/problems/number-of-islands/) | Graph | Medium | [2026-12-11-number-of-islands.py](2026-12-11-number-of-islands.py) |
 
 ## How to run
 
