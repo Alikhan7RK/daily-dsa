@@ -40,6 +40,7 @@ Daily data structures & algorithms practice.
 | 30 | [Daily Temperatures (LeetCode #739)](https://leetcode.com/problems/daily-temperatures/) | Monotonic Stack | Medium | [2026-12-11-daily-temperatures.py](2026-12-11-daily-temperatures.py) |
 | 31 | [Search a 2D Matrix (LeetCode #74)](https://leetcode.com/problems/search-a-2d-matrix/) | Binary Search | Medium | [2026-12-11-search-a-2d-matrix.py](2026-12-11-search-a-2d-matrix.py) |
 | 32 | [Find Minimum in Rotated Sorted Array (LeetCode #153)](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | Binary Search | Medium | [2026-12-11-find-minimum-in-rotated-sorted-array.py](2026-12-11-find-minimum-in-rotated-sorted-array.py) |
+| 33 | [Remove Nth Node From End of List (LeetCode #19)](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Linked List | Medium | [2026-12-11-remove-nth-node-from-end-of-list.py](2026-12-11-remove-nth-node-from-end-of-list.py) |
 
 ## How to run
 
