@@ -12,6 +12,7 @@ Daily data structures & algorithms practice.
 | 4 | [Contains Duplicate (LeetCode #217)](https://leetcode.com/problems/contains-duplicate/) | Hash Set | Easy | [2026-12-10-contains-duplicate.py](2026-12-10-contains-duplicate.py) |
 | 5 | [Valid Anagram (LeetCode #242)](https://leetcode.com/problems/valid-anagram/) | Hash Map | Easy | [2026-12-10-valid-anagram.py](2026-12-10-valid-anagram.py) |
 | 6 | [Valid Palindrome (LeetCode #125)](https://leetcode.com/problems/valid-palindrome/) | Two Pointers | Easy | [2026-12-10-valid-palindrome.py](2026-12-10-valid-palindrome.py) |
+| 7 | [Binary Search (LeetCode #704)](https://leetcode.com/problems/binary-search/) | Binary Search | Easy | [2026-12-10-binary-search.py](2026-12-10-binary-search.py) |
 
 ## How to run
 
