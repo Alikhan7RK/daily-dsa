@@ -1,5 +1,7 @@
 # daily-dsa
 
+[![tests](https://github.com/Alikhan7RK/daily-dsa/actions/workflows/tests.yml/badge.svg)](https://github.com/Alikhan7RK/daily-dsa/actions/workflows/tests.yml)
+
 Daily data structures & algorithms practice.
 
 ## Problems
