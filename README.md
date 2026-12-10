@@ -17,6 +17,7 @@ Daily data structures & algorithms practice.
 | 9 | [Merge Two Sorted Lists (LeetCode #21)](https://leetcode.com/problems/merge-two-sorted-lists/) | Linked List | Easy | [2026-12-10-merge-two-sorted-lists.py](2026-12-10-merge-two-sorted-lists.py) |
 | 10 | [Linked List Cycle (LeetCode #141)](https://leetcode.com/problems/linked-list-cycle/) | Linked List | Easy | [2026-12-10-linked-list-cycle.py](2026-12-10-linked-list-cycle.py) |
 | 11 | [Invert Binary Tree (LeetCode #226)](https://leetcode.com/problems/invert-binary-tree/) | Tree | Easy | [2026-12-10-invert-binary-tree.py](2026-12-10-invert-binary-tree.py) |
+| 12 | [Maximum Depth of Binary Tree (LeetCode #104)](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Tree | Easy | [2026-12-10-maximum-depth-of-binary-tree.py](2026-12-10-maximum-depth-of-binary-tree.py) |
 
 ## How to run
 
