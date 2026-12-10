@@ -22,6 +22,7 @@ Daily data structures & algorithms practice.
 | 14 | [Single Number (LeetCode #136)](https://leetcode.com/problems/single-number/) | Bit Manipulation | Easy | [2026-12-10-single-number.py](2026-12-10-single-number.py) |
 | 15 | [Move Zeroes (LeetCode #283)](https://leetcode.com/problems/move-zeroes/) | Two Pointers | Easy | [2026-12-10-move-zeroes.py](2026-12-10-move-zeroes.py) |
 | 16 | [Reverse String (LeetCode #344)](https://leetcode.com/problems/reverse-string/) | Two Pointers | Easy | [2026-12-10-reverse-string.py](2026-12-10-reverse-string.py) |
+| 17 | [Concatenation of Array (LeetCode #1929)](https://leetcode.com/problems/concatenation-of-array/) | Array | Easy | [2026-12-10-concatenation-of-array.py](2026-12-10-concatenation-of-array.py) |
 
 ## How to run
 
