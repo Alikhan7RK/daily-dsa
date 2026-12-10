@@ -35,6 +35,7 @@ Daily data structures & algorithms practice.
 | 25 | [Container With Most Water (LeetCode #11)](https://leetcode.com/problems/container-with-most-water/) | Two Pointers | Medium | [2026-12-11-container-with-most-water.py](2026-12-11-container-with-most-water.py) |
 | 26 | [Longest Substring Without Repeating Characters (LeetCode #3)](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Sliding Window | Medium | [2026-12-11-longest-substring-without-repeating-characters.py](2026-12-11-longest-substring-without-repeating-characters.py) |
 | 27 | [Longest Repeating Character Replacement (LeetCode #424)](https://leetcode.com/problems/longest-repeating-character-replacement/) | Sliding Window | Medium | [2026-12-11-longest-repeating-character-replacement.py](2026-12-11-longest-repeating-character-replacement.py) |
+| 28 | [Min Stack (LeetCode #155)](https://leetcode.com/problems/min-stack/) | Stack | Medium | [2026-12-11-min-stack.py](2026-12-11-min-stack.py) |
 
 ## How to run
 
