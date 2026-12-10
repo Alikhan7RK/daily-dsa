@@ -31,6 +31,7 @@ Daily data structures & algorithms practice.
 | 21 | [Valid Sudoku (LeetCode #36)](https://leetcode.com/problems/valid-sudoku/) | Hash Set | Medium | [2026-12-11-valid-sudoku.py](2026-12-11-valid-sudoku.py) |
 | 22 | [Longest Consecutive Sequence (LeetCode #128)](https://leetcode.com/problems/longest-consecutive-sequence/) | Hash Set | Medium | [2026-12-11-longest-consecutive-sequence.py](2026-12-11-longest-consecutive-sequence.py) |
 | 23 | [Two Sum II (LeetCode #167)](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Two Pointers | Medium | [2026-12-11-two-sum-ii-input-array-is-sorted.py](2026-12-11-two-sum-ii-input-array-is-sorted.py) |
+| 24 | [3Sum (LeetCode #15)](https://leetcode.com/problems/3sum/) | Two Pointers | Medium | [2026-12-11-3sum.py](2026-12-11-3sum.py) |
 
 ## How to run
 
