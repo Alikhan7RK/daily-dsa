@@ -7,6 +7,7 @@ Daily data structures & algorithms practice.
 | Day | Problem | Topic | Difficulty | Solution |
 |-----|---------|-------|------------|----------|
 | 1 | [Valid Parentheses (LeetCode #20)](https://leetcode.com/problems/valid-parentheses/) | Stack | Easy | [2026-12-10-valid-parentheses.py](2026-12-10-valid-parentheses.py) |
+| 2 | [Two Sum (LeetCode #1)](https://leetcode.com/problems/two-sum/) | Hash Map | Easy | [2026-12-10-two-sum.py](2026-12-10-two-sum.py) |
 
 ## How to run
 
