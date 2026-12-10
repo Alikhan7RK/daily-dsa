@@ -21,6 +21,7 @@ Daily data structures & algorithms practice.
 | 13 | [Climbing Stairs (LeetCode #70)](https://leetcode.com/problems/climbing-stairs/) | Dynamic Programming | Easy | [2026-12-10-climbing-stairs.py](2026-12-10-climbing-stairs.py) |
 | 14 | [Single Number (LeetCode #136)](https://leetcode.com/problems/single-number/) | Bit Manipulation | Easy | [2026-12-10-single-number.py](2026-12-10-single-number.py) |
 | 15 | [Move Zeroes (LeetCode #283)](https://leetcode.com/problems/move-zeroes/) | Two Pointers | Easy | [2026-12-10-move-zeroes.py](2026-12-10-move-zeroes.py) |
+| 16 | [Reverse String (LeetCode #344)](https://leetcode.com/problems/reverse-string/) | Two Pointers | Easy | [2026-12-10-reverse-string.py](2026-12-10-reverse-string.py) |
 
 ## How to run
 
