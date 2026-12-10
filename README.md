@@ -29,6 +29,7 @@ Daily data structures & algorithms practice.
 | 19 | [Top K Frequent Elements (LeetCode #347)](https://leetcode.com/problems/top-k-frequent-elements/) | Bucket Sort | Medium | [2026-12-11-top-k-frequent-elements.py](2026-12-11-top-k-frequent-elements.py) |
 | 20 | [Product of Array Except Self (LeetCode #238)](https://leetcode.com/problems/product-of-array-except-self/) | Prefix Sums | Medium | [2026-12-11-product-of-array-except-self.py](2026-12-11-product-of-array-except-self.py) |
 | 21 | [Valid Sudoku (LeetCode #36)](https://leetcode.com/problems/valid-sudoku/) | Hash Set | Medium | [2026-12-11-valid-sudoku.py](2026-12-11-valid-sudoku.py) |
+| 22 | [Longest Consecutive Sequence (LeetCode #128)](https://leetcode.com/problems/longest-consecutive-sequence/) | Hash Set | Medium | [2026-12-11-longest-consecutive-sequence.py](2026-12-11-longest-consecutive-sequence.py) |
 
 ## How to run
 
