@@ -30,6 +30,7 @@ Daily data structures & algorithms practice.
 | 20 | [Product of Array Except Self (LeetCode #238)](https://leetcode.com/problems/product-of-array-except-self/) | Prefix Sums | Medium | [2026-12-11-product-of-array-except-self.py](2026-12-11-product-of-array-except-self.py) |
 | 21 | [Valid Sudoku (LeetCode #36)](https://leetcode.com/problems/valid-sudoku/) | Hash Set | Medium | [2026-12-11-valid-sudoku.py](2026-12-11-valid-sudoku.py) |
 | 22 | [Longest Consecutive Sequence (LeetCode #128)](https://leetcode.com/problems/longest-consecutive-sequence/) | Hash Set | Medium | [2026-12-11-longest-consecutive-sequence.py](2026-12-11-longest-consecutive-sequence.py) |
+| 23 | [Two Sum II (LeetCode #167)](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Two Pointers | Medium | [2026-12-11-two-sum-ii-input-array-is-sorted.py](2026-12-11-two-sum-ii-input-array-is-sorted.py) |
 
 ## How to run
 
