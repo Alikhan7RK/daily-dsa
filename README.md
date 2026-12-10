@@ -37,6 +37,7 @@ Daily data structures & algorithms practice.
 | 27 | [Longest Repeating Character Replacement (LeetCode #424)](https://leetcode.com/problems/longest-repeating-character-replacement/) | Sliding Window | Medium | [2026-12-11-longest-repeating-character-replacement.py](2026-12-11-longest-repeating-character-replacement.py) |
 | 28 | [Min Stack (LeetCode #155)](https://leetcode.com/problems/min-stack/) | Stack | Medium | [2026-12-11-min-stack.py](2026-12-11-min-stack.py) |
 | 29 | [Evaluate Reverse Polish Notation (LeetCode #150)](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | Stack | Medium | [2026-12-11-evaluate-reverse-polish-notation.py](2026-12-11-evaluate-reverse-polish-notation.py) |
+| 30 | [Daily Temperatures (LeetCode #739)](https://leetcode.com/problems/daily-temperatures/) | Monotonic Stack | Medium | [2026-12-11-daily-temperatures.py](2026-12-11-daily-temperatures.py) |
 
 ## How to run
 
