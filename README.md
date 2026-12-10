@@ -27,6 +27,7 @@ Daily data structures & algorithms practice.
 | 17 | [Concatenation of Array (LeetCode #1929)](https://leetcode.com/problems/concatenation-of-array/) | Array | Easy | [2026-12-10-concatenation-of-array.py](2026-12-10-concatenation-of-array.py) |
 | 18 | [Group Anagrams (LeetCode #49)](https://leetcode.com/problems/group-anagrams/) | Hash Map | Medium | [2026-12-11-group-anagrams.py](2026-12-11-group-anagrams.py) |
 | 19 | [Top K Frequent Elements (LeetCode #347)](https://leetcode.com/problems/top-k-frequent-elements/) | Bucket Sort | Medium | [2026-12-11-top-k-frequent-elements.py](2026-12-11-top-k-frequent-elements.py) |
+| 20 | [Product of Array Except Self (LeetCode #238)](https://leetcode.com/problems/product-of-array-except-self/) | Prefix Sums | Medium | [2026-12-11-product-of-array-except-self.py](2026-12-11-product-of-array-except-self.py) |
 
 ## How to run
 
