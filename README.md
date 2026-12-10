@@ -42,6 +42,7 @@ Daily data structures & algorithms practice.
 | 32 | [Find Minimum in Rotated Sorted Array (LeetCode #153)](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | Binary Search | Medium | [2026-12-11-find-minimum-in-rotated-sorted-array.py](2026-12-11-find-minimum-in-rotated-sorted-array.py) |
 | 33 | [Remove Nth Node From End of List (LeetCode #19)](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Linked List | Medium | [2026-12-11-remove-nth-node-from-end-of-list.py](2026-12-11-remove-nth-node-from-end-of-list.py) |
 | 34 | [Reorder List (LeetCode #143)](https://leetcode.com/problems/reorder-list/) | Linked List | Medium | [2026-12-11-reorder-list.py](2026-12-11-reorder-list.py) |
+| 35 | [Binary Tree Level Order Traversal (LeetCode #102)](https://leetcode.com/problems/binary-tree-level-order-traversal/) | Tree | Medium | [2026-12-11-binary-tree-level-order-traversal.py](2026-12-11-binary-tree-level-order-traversal.py) |
 
 ## How to run
 
