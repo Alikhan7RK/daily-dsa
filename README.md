@@ -33,3 +33,9 @@ python 2026-12-10-valid-parentheses.py
 ```
 
 It prints `All tests passed.` if every assert holds. Extra edge-case tests live in `test_*.py` files and run the same way.
+
+To run every solution and test file at once (prints PASS/FAIL per file and exits with code 1 if anything fails):
+
+```sh
+python run_all.py
+```
