@@ -38,6 +38,7 @@ Daily data structures & algorithms practice.
 | 28 | [Min Stack (LeetCode #155)](https://leetcode.com/problems/min-stack/) | Stack | Medium | [2026-12-11-min-stack.py](2026-12-11-min-stack.py) |
 | 29 | [Evaluate Reverse Polish Notation (LeetCode #150)](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | Stack | Medium | [2026-12-11-evaluate-reverse-polish-notation.py](2026-12-11-evaluate-reverse-polish-notation.py) |
 | 30 | [Daily Temperatures (LeetCode #739)](https://leetcode.com/problems/daily-temperatures/) | Monotonic Stack | Medium | [2026-12-11-daily-temperatures.py](2026-12-11-daily-temperatures.py) |
+| 31 | [Search a 2D Matrix (LeetCode #74)](https://leetcode.com/problems/search-a-2d-matrix/) | Binary Search | Medium | [2026-12-11-search-a-2d-matrix.py](2026-12-11-search-a-2d-matrix.py) |
 
 ## How to run
 
