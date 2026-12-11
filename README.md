@@ -63,6 +63,7 @@ Daily data structures & algorithms practice.
 | 53 | [Course Schedule (LeetCode #207)](https://leetcode.com/problems/course-schedule/) | Graph | Medium | [2026-12-12-course-schedule.py](2026-12-12-course-schedule.py) |
 | 54 | [Maximum Subarray (LeetCode #53)](https://leetcode.com/problems/maximum-subarray/) | Dynamic Programming | Medium | [2026-12-12-maximum-subarray.py](2026-12-12-maximum-subarray.py) |
 | 55 | [House Robber (LeetCode #198)](https://leetcode.com/problems/house-robber/) | Dynamic Programming | Medium | [2026-12-12-house-robber.py](2026-12-12-house-robber.py) |
+| 56 | [Coin Change (LeetCode #322)](https://leetcode.com/problems/coin-change/) | Dynamic Programming | Medium | [2026-12-12-coin-change.py](2026-12-12-coin-change.py) |
 
 ## How to run
 
