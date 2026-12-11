@@ -52,6 +52,7 @@ Daily data structures & algorithms practice.
 | 42 | [Lowest Common Ancestor of a BST (LeetCode #235)](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) | Tree | Medium | [2026-12-12-lowest-common-ancestor-of-a-binary-search-tree.py](2026-12-12-lowest-common-ancestor-of-a-binary-search-tree.py) |
 | 43 | [Validate Binary Search Tree (LeetCode #98)](https://leetcode.com/problems/validate-binary-search-tree/) | Tree | Medium | [2026-12-12-validate-binary-search-tree.py](2026-12-12-validate-binary-search-tree.py) |
 | 44 | [Kth Smallest Element in a BST (LeetCode #230)](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | Tree | Medium | [2026-12-12-kth-smallest-element-in-a-bst.py](2026-12-12-kth-smallest-element-in-a-bst.py) |
+| 45 | [Construct Binary Tree from Preorder and Inorder Traversal (LeetCode #105)](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) | Tree | Medium | [2026-12-12-construct-binary-tree-from-preorder-and-inorder-traversal.py](2026-12-12-construct-binary-tree-from-preorder-and-inorder-traversal.py) |
 
 ## How to run
 
