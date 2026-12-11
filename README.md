@@ -58,6 +58,7 @@ Daily data structures & algorithms practice.
 | 48 | [Combination Sum (LeetCode #39)](https://leetcode.com/problems/combination-sum/) | Backtracking | Medium | [2026-12-12-combination-sum.py](2026-12-12-combination-sum.py) |
 | 49 | [Word Search (LeetCode #79)](https://leetcode.com/problems/word-search/) | Backtracking | Medium | [2026-12-12-word-search.py](2026-12-12-word-search.py) |
 | 50 | [Clone Graph (LeetCode #133)](https://leetcode.com/problems/clone-graph/) | Graph | Medium | [2026-12-12-clone-graph.py](2026-12-12-clone-graph.py) |
+| 51 | [Max Area of Island (LeetCode #695)](https://leetcode.com/problems/max-area-of-island/) | Graph | Medium | [2026-12-12-max-area-of-island.py](2026-12-12-max-area-of-island.py) |
 
 ## How to run
 
