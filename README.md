@@ -46,6 +46,7 @@ Daily data structures & algorithms practice.
 | 36 | [Number of Islands (LeetCode #200)](https://leetcode.com/problems/number-of-islands/) | Graph | Medium | [2026-12-11-number-of-islands.py](2026-12-11-number-of-islands.py) |
 | 37 | [Kth Largest Element in a Stream (LeetCode #703)](https://leetcode.com/problems/kth-largest-element-in-a-stream/) | Heap | Easy | [2026-12-11-kth-largest-element-in-a-stream.py](2026-12-11-kth-largest-element-in-a-stream.py) |
 | 38 | [Diameter of Binary Tree (LeetCode #543)](https://leetcode.com/problems/diameter-of-binary-tree/) | Tree | Easy | [2026-12-11-diameter-of-binary-tree.py](2026-12-11-diameter-of-binary-tree.py) |
+| 39 | [Same Tree (LeetCode #100)](https://leetcode.com/problems/same-tree/) | Tree | Easy | [2026-12-12-same-tree.py](2026-12-12-same-tree.py) |
 
 ## How to run
 
