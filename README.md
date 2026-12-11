@@ -61,6 +61,7 @@ Daily data structures & algorithms practice.
 | 51 | [Max Area of Island (LeetCode #695)](https://leetcode.com/problems/max-area-of-island/) | Graph | Medium | [2026-12-12-max-area-of-island.py](2026-12-12-max-area-of-island.py) |
 | 52 | [Rotting Oranges (LeetCode #994)](https://leetcode.com/problems/rotting-oranges/) | Graph | Medium | [2026-12-12-rotting-oranges.py](2026-12-12-rotting-oranges.py) |
 | 53 | [Course Schedule (LeetCode #207)](https://leetcode.com/problems/course-schedule/) | Graph | Medium | [2026-12-12-course-schedule.py](2026-12-12-course-schedule.py) |
+| 54 | [Maximum Subarray (LeetCode #53)](https://leetcode.com/problems/maximum-subarray/) | Dynamic Programming | Medium | [2026-12-12-maximum-subarray.py](2026-12-12-maximum-subarray.py) |
 
 ## How to run
 
