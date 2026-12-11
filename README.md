@@ -54,6 +54,7 @@ Daily data structures & algorithms practice.
 | 44 | [Kth Smallest Element in a BST (LeetCode #230)](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | Tree | Medium | [2026-12-12-kth-smallest-element-in-a-bst.py](2026-12-12-kth-smallest-element-in-a-bst.py) |
 | 45 | [Construct Binary Tree from Preorder and Inorder Traversal (LeetCode #105)](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) | Tree | Medium | [2026-12-12-construct-binary-tree-from-preorder-and-inorder-traversal.py](2026-12-12-construct-binary-tree-from-preorder-and-inorder-traversal.py) |
 | 46 | [Subsets (LeetCode #78)](https://leetcode.com/problems/subsets/) | Backtracking | Medium | [2026-12-12-subsets.py](2026-12-12-subsets.py) |
+| 47 | [Permutations (LeetCode #46)](https://leetcode.com/problems/permutations/) | Backtracking | Medium | [2026-12-12-permutations.py](2026-12-12-permutations.py) |
 
 ## How to run
 
