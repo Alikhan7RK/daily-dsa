@@ -65,6 +65,7 @@ Daily data structures & algorithms practice.
 | 55 | [House Robber (LeetCode #198)](https://leetcode.com/problems/house-robber/) | Dynamic Programming | Medium | [2026-12-12-house-robber.py](2026-12-12-house-robber.py) |
 | 56 | [Coin Change (LeetCode #322)](https://leetcode.com/problems/coin-change/) | Dynamic Programming | Medium | [2026-12-12-coin-change.py](2026-12-12-coin-change.py) |
 | 57 | [Longest Increasing Subsequence (LeetCode #300)](https://leetcode.com/problems/longest-increasing-subsequence/) | Dynamic Programming | Medium | [2026-12-12-longest-increasing-subsequence.py](2026-12-12-longest-increasing-subsequence.py) |
+| 58 | [Merge Intervals (LeetCode #56)](https://leetcode.com/problems/merge-intervals/) | Intervals | Medium | [2026-12-12-merge-intervals.py](2026-12-12-merge-intervals.py) |
 
 ## How to run
 
