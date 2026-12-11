@@ -64,6 +64,7 @@ Daily data structures & algorithms practice.
 | 54 | [Maximum Subarray (LeetCode #53)](https://leetcode.com/problems/maximum-subarray/) | Dynamic Programming | Medium | [2026-12-12-maximum-subarray.py](2026-12-12-maximum-subarray.py) |
 | 55 | [House Robber (LeetCode #198)](https://leetcode.com/problems/house-robber/) | Dynamic Programming | Medium | [2026-12-12-house-robber.py](2026-12-12-house-robber.py) |
 | 56 | [Coin Change (LeetCode #322)](https://leetcode.com/problems/coin-change/) | Dynamic Programming | Medium | [2026-12-12-coin-change.py](2026-12-12-coin-change.py) |
+| 57 | [Longest Increasing Subsequence (LeetCode #300)](https://leetcode.com/problems/longest-increasing-subsequence/) | Dynamic Programming | Medium | [2026-12-12-longest-increasing-subsequence.py](2026-12-12-longest-increasing-subsequence.py) |
 
 ## How to run
 
