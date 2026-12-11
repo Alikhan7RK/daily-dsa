@@ -51,6 +51,7 @@ Daily data structures & algorithms practice.
 | 41 | [Subtree of Another Tree (LeetCode #572)](https://leetcode.com/problems/subtree-of-another-tree/) | Tree | Easy | [2026-12-12-subtree-of-another-tree.py](2026-12-12-subtree-of-another-tree.py) |
 | 42 | [Lowest Common Ancestor of a BST (LeetCode #235)](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) | Tree | Medium | [2026-12-12-lowest-common-ancestor-of-a-binary-search-tree.py](2026-12-12-lowest-common-ancestor-of-a-binary-search-tree.py) |
 | 43 | [Validate Binary Search Tree (LeetCode #98)](https://leetcode.com/problems/validate-binary-search-tree/) | Tree | Medium | [2026-12-12-validate-binary-search-tree.py](2026-12-12-validate-binary-search-tree.py) |
+| 44 | [Kth Smallest Element in a BST (LeetCode #230)](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | Tree | Medium | [2026-12-12-kth-smallest-element-in-a-bst.py](2026-12-12-kth-smallest-element-in-a-bst.py) |
 
 ## How to run
 
