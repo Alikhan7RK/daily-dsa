@@ -62,6 +62,7 @@ Daily data structures & algorithms practice.
 | 52 | [Rotting Oranges (LeetCode #994)](https://leetcode.com/problems/rotting-oranges/) | Graph | Medium | [2026-12-12-rotting-oranges.py](2026-12-12-rotting-oranges.py) |
 | 53 | [Course Schedule (LeetCode #207)](https://leetcode.com/problems/course-schedule/) | Graph | Medium | [2026-12-12-course-schedule.py](2026-12-12-course-schedule.py) |
 | 54 | [Maximum Subarray (LeetCode #53)](https://leetcode.com/problems/maximum-subarray/) | Dynamic Programming | Medium | [2026-12-12-maximum-subarray.py](2026-12-12-maximum-subarray.py) |
+| 55 | [House Robber (LeetCode #198)](https://leetcode.com/problems/house-robber/) | Dynamic Programming | Medium | [2026-12-12-house-robber.py](2026-12-12-house-robber.py) |
 
 ## How to run
 
