@@ -55,6 +55,7 @@ Daily data structures & algorithms practice.
 | 45 | [Construct Binary Tree from Preorder and Inorder Traversal (LeetCode #105)](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) | Tree | Medium | [2026-12-12-construct-binary-tree-from-preorder-and-inorder-traversal.py](2026-12-12-construct-binary-tree-from-preorder-and-inorder-traversal.py) |
 | 46 | [Subsets (LeetCode #78)](https://leetcode.com/problems/subsets/) | Backtracking | Medium | [2026-12-12-subsets.py](2026-12-12-subsets.py) |
 | 47 | [Permutations (LeetCode #46)](https://leetcode.com/problems/permutations/) | Backtracking | Medium | [2026-12-12-permutations.py](2026-12-12-permutations.py) |
+| 48 | [Combination Sum (LeetCode #39)](https://leetcode.com/problems/combination-sum/) | Backtracking | Medium | [2026-12-12-combination-sum.py](2026-12-12-combination-sum.py) |
 
 ## How to run
 
