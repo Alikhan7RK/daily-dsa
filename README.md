@@ -71,6 +71,7 @@ Daily data structures & algorithms practice.
 | 61 | [Search in Rotated Sorted Array (LeetCode #33)](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Binary Search | Medium | [2026-12-22-search-in-rotated-sorted-array.py](2026-12-22-search-in-rotated-sorted-array.py) |
 | 62 | [Rotate Image (LeetCode #48)](https://leetcode.com/problems/rotate-image/) | Matrix | Medium | [2026-12-22-rotate-image.py](2026-12-22-rotate-image.py) |
 | 63 | [Spiral Matrix (LeetCode #54)](https://leetcode.com/problems/spiral-matrix/) | Matrix | Medium | [2026-12-22-spiral-matrix.py](2026-12-22-spiral-matrix.py) |
+| 64 | [Jump Game (LeetCode #55)](https://leetcode.com/problems/jump-game/) | Greedy | Medium | [2026-12-22-jump-game.py](2026-12-22-jump-game.py) |
 
 ## How to run
 
