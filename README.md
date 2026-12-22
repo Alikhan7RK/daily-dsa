@@ -69,6 +69,7 @@ Daily data structures & algorithms practice.
 | 59 | [Longest Palindromic Substring (LeetCode #5)](https://leetcode.com/problems/longest-palindromic-substring/) | Two Pointers | Medium | [2026-12-22-longest-palindromic-substring.py](2026-12-22-longest-palindromic-substring.py) |
 | 60 | [Generate Parentheses (LeetCode #22)](https://leetcode.com/problems/generate-parentheses/) | Backtracking | Medium | [2026-12-22-generate-parentheses.py](2026-12-22-generate-parentheses.py) |
 | 61 | [Search in Rotated Sorted Array (LeetCode #33)](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Binary Search | Medium | [2026-12-22-search-in-rotated-sorted-array.py](2026-12-22-search-in-rotated-sorted-array.py) |
+| 62 | [Rotate Image (LeetCode #48)](https://leetcode.com/problems/rotate-image/) | Matrix | Medium | [2026-12-22-rotate-image.py](2026-12-22-rotate-image.py) |
 
 ## How to run
 
