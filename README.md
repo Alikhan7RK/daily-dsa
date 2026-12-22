@@ -73,6 +73,7 @@ Daily data structures & algorithms practice.
 | 63 | [Spiral Matrix (LeetCode #54)](https://leetcode.com/problems/spiral-matrix/) | Matrix | Medium | [2026-12-22-spiral-matrix.py](2026-12-22-spiral-matrix.py) |
 | 64 | [Jump Game (LeetCode #55)](https://leetcode.com/problems/jump-game/) | Greedy | Medium | [2026-12-22-jump-game.py](2026-12-22-jump-game.py) |
 | 65 | [Unique Paths (LeetCode #62)](https://leetcode.com/problems/unique-paths/) | Dynamic Programming | Medium | [2026-12-22-unique-paths.py](2026-12-22-unique-paths.py) |
+| 66 | [Set Matrix Zeroes (LeetCode #73)](https://leetcode.com/problems/set-matrix-zeroes/) | Matrix | Medium | [2026-12-22-set-matrix-zeroes.py](2026-12-22-set-matrix-zeroes.py) |
 
 ## How to run
 
