@@ -78,6 +78,7 @@ Daily data structures & algorithms practice.
 | 68 | [LRU Cache (LeetCode #146)](https://leetcode.com/problems/lru-cache/) | Linked List | Medium | [2026-12-22-lru-cache.py](2026-12-22-lru-cache.py) |
 | 69 | [Implement Trie (LeetCode #208)](https://leetcode.com/problems/implement-trie-prefix-tree/) | Trie | Medium | [2026-12-22-implement-trie-prefix-tree.py](2026-12-22-implement-trie-prefix-tree.py) |
 | 70 | [Kth Largest Element in an Array (LeetCode #215)](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Heap | Medium | [2026-12-22-kth-largest-element-in-an-array.py](2026-12-22-kth-largest-element-in-an-array.py) |
+| 71 | [Non-overlapping Intervals (LeetCode #435)](https://leetcode.com/problems/non-overlapping-intervals/) | Intervals | Medium | [2026-12-22-non-overlapping-intervals.py](2026-12-22-non-overlapping-intervals.py) |
 
 ## How to run
 
