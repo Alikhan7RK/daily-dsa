@@ -74,6 +74,7 @@ Daily data structures & algorithms practice.
 | 64 | [Jump Game (LeetCode #55)](https://leetcode.com/problems/jump-game/) | Greedy | Medium | [2026-12-22-jump-game.py](2026-12-22-jump-game.py) |
 | 65 | [Unique Paths (LeetCode #62)](https://leetcode.com/problems/unique-paths/) | Dynamic Programming | Medium | [2026-12-22-unique-paths.py](2026-12-22-unique-paths.py) |
 | 66 | [Set Matrix Zeroes (LeetCode #73)](https://leetcode.com/problems/set-matrix-zeroes/) | Matrix | Medium | [2026-12-22-set-matrix-zeroes.py](2026-12-22-set-matrix-zeroes.py) |
+| 67 | [Word Break (LeetCode #139)](https://leetcode.com/problems/word-break/) | Dynamic Programming | Medium | [2026-12-22-word-break.py](2026-12-22-word-break.py) |
 
 ## How to run
 
