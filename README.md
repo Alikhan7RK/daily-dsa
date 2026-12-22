@@ -79,6 +79,7 @@ Daily data structures & algorithms practice.
 | 69 | [Implement Trie (LeetCode #208)](https://leetcode.com/problems/implement-trie-prefix-tree/) | Trie | Medium | [2026-12-22-implement-trie-prefix-tree.py](2026-12-22-implement-trie-prefix-tree.py) |
 | 70 | [Kth Largest Element in an Array (LeetCode #215)](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Heap | Medium | [2026-12-22-kth-largest-element-in-an-array.py](2026-12-22-kth-largest-element-in-an-array.py) |
 | 71 | [Non-overlapping Intervals (LeetCode #435)](https://leetcode.com/problems/non-overlapping-intervals/) | Intervals | Medium | [2026-12-22-non-overlapping-intervals.py](2026-12-22-non-overlapping-intervals.py) |
+| 72 | [Palindromic Substrings (LeetCode #647)](https://leetcode.com/problems/palindromic-substrings/) | Two Pointers | Medium | [2026-12-22-palindromic-substrings.py](2026-12-22-palindromic-substrings.py) |
 
 ## How to run
 
