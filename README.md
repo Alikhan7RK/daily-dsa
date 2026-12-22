@@ -75,6 +75,7 @@ Daily data structures & algorithms practice.
 | 65 | [Unique Paths (LeetCode #62)](https://leetcode.com/problems/unique-paths/) | Dynamic Programming | Medium | [2026-12-22-unique-paths.py](2026-12-22-unique-paths.py) |
 | 66 | [Set Matrix Zeroes (LeetCode #73)](https://leetcode.com/problems/set-matrix-zeroes/) | Matrix | Medium | [2026-12-22-set-matrix-zeroes.py](2026-12-22-set-matrix-zeroes.py) |
 | 67 | [Word Break (LeetCode #139)](https://leetcode.com/problems/word-break/) | Dynamic Programming | Medium | [2026-12-22-word-break.py](2026-12-22-word-break.py) |
+| 68 | [LRU Cache (LeetCode #146)](https://leetcode.com/problems/lru-cache/) | Linked List | Medium | [2026-12-22-lru-cache.py](2026-12-22-lru-cache.py) |
 
 ## How to run
 
