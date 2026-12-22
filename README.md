@@ -80,6 +80,7 @@ Daily data structures & algorithms practice.
 | 70 | [Kth Largest Element in an Array (LeetCode #215)](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Heap | Medium | [2026-12-22-kth-largest-element-in-an-array.py](2026-12-22-kth-largest-element-in-an-array.py) |
 | 71 | [Non-overlapping Intervals (LeetCode #435)](https://leetcode.com/problems/non-overlapping-intervals/) | Intervals | Medium | [2026-12-22-non-overlapping-intervals.py](2026-12-22-non-overlapping-intervals.py) |
 | 72 | [Palindromic Substrings (LeetCode #647)](https://leetcode.com/problems/palindromic-substrings/) | Two Pointers | Medium | [2026-12-22-palindromic-substrings.py](2026-12-22-palindromic-substrings.py) |
+| 73 | [Partition Labels (LeetCode #763)](https://leetcode.com/problems/partition-labels/) | Greedy | Medium | [2026-12-22-partition-labels.py](2026-12-22-partition-labels.py) |
 
 ## How to run
 
