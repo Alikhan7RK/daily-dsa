@@ -105,6 +105,7 @@ Daily data structures & algorithms practice.
 | 95 | [Subsets II (LeetCode #90)](https://leetcode.com/problems/subsets-ii/) | Backtracking | Medium | [2026-12-23-subsets-ii.py](2026-12-23-subsets-ii.py) |
 | 96 | [Maximum Product Subarray (LeetCode #152)](https://leetcode.com/problems/maximum-product-subarray/) | Dynamic Programming | Medium | [2026-12-23-maximum-product-subarray.py](2026-12-23-maximum-product-subarray.py) |
 | 97 | [Binary Tree Right Side View (LeetCode #199)](https://leetcode.com/problems/binary-tree-right-side-view/) | Tree | Medium | [2026-12-23-binary-tree-right-side-view.py](2026-12-23-binary-tree-right-side-view.py) |
+| 98 | [House Robber II (LeetCode #213)](https://leetcode.com/problems/house-robber-ii/) | Dynamic Programming | Medium | [2026-12-23-house-robber-ii.py](2026-12-23-house-robber-ii.py) |
 
 ## How to run
 
