@@ -98,6 +98,7 @@ Daily data structures & algorithms practice.
 | 88 | [Happy Number (LeetCode #202)](https://leetcode.com/problems/happy-number/) | Math | Easy | [2026-12-23-happy-number.py](2026-12-23-happy-number.py) |
 | 89 | [Missing Number (LeetCode #268)](https://leetcode.com/problems/missing-number/) | Math | Easy | [2026-12-23-missing-number.py](2026-12-23-missing-number.py) |
 | 90 | [Counting Bits (LeetCode #338)](https://leetcode.com/problems/counting-bits/) | Dynamic Programming | Easy | [2026-12-23-counting-bits.py](2026-12-23-counting-bits.py) |
+| 91 | [Is Subsequence (LeetCode #392)](https://leetcode.com/problems/is-subsequence/) | Two Pointers | Easy | [2026-12-23-is-subsequence.py](2026-12-23-is-subsequence.py) |
 
 ## How to run
 
