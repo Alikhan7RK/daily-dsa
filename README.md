@@ -84,6 +84,7 @@ Daily data structures & algorithms practice.
 | 74 | [Roman to Integer (LeetCode #13)](https://leetcode.com/problems/roman-to-integer/) | Hash Map | Easy | [2026-12-23-roman-to-integer.py](2026-12-23-roman-to-integer.py) |
 | 75 | [Longest Common Prefix (LeetCode #14)](https://leetcode.com/problems/longest-common-prefix/) | String | Easy | [2026-12-23-longest-common-prefix.py](2026-12-23-longest-common-prefix.py) |
 | 76 | [Remove Duplicates from Sorted Array (LeetCode #26)](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Two Pointers | Easy | [2026-12-23-remove-duplicates-from-sorted-array.py](2026-12-23-remove-duplicates-from-sorted-array.py) |
+| 77 | [Remove Element (LeetCode #27)](https://leetcode.com/problems/remove-element/) | Two Pointers | Easy | [2026-12-23-remove-element.py](2026-12-23-remove-element.py) |
 
 ## How to run
 
