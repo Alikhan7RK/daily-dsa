@@ -101,6 +101,7 @@ Daily data structures & algorithms practice.
 | 91 | [Is Subsequence (LeetCode #392)](https://leetcode.com/problems/is-subsequence/) | Two Pointers | Easy | [2026-12-23-is-subsequence.py](2026-12-23-is-subsequence.py) |
 | 92 | [Longest Palindrome (LeetCode #409)](https://leetcode.com/problems/longest-palindrome/) | Hash Map | Easy | [2026-12-23-longest-palindrome.py](2026-12-23-longest-palindrome.py) |
 | 93 | [Find All Numbers Disappeared in an Array (LeetCode #448)](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Array | Easy | [2026-12-23-find-all-numbers-disappeared-in-an-array.py](2026-12-23-find-all-numbers-disappeared-in-an-array.py) |
+| 94 | [Sort Colors (LeetCode #75)](https://leetcode.com/problems/sort-colors/) | Two Pointers | Medium | [2026-12-23-sort-colors.py](2026-12-23-sort-colors.py) |
 
 ## How to run
 
