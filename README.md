@@ -97,6 +97,7 @@ Daily data structures & algorithms practice.
 | 87 | [Number of 1 Bits (LeetCode #191)](https://leetcode.com/problems/number-of-1-bits/) | Bit Manipulation | Easy | [2026-12-23-number-of-1-bits.py](2026-12-23-number-of-1-bits.py) |
 | 88 | [Happy Number (LeetCode #202)](https://leetcode.com/problems/happy-number/) | Math | Easy | [2026-12-23-happy-number.py](2026-12-23-happy-number.py) |
 | 89 | [Missing Number (LeetCode #268)](https://leetcode.com/problems/missing-number/) | Math | Easy | [2026-12-23-missing-number.py](2026-12-23-missing-number.py) |
+| 90 | [Counting Bits (LeetCode #338)](https://leetcode.com/problems/counting-bits/) | Dynamic Programming | Easy | [2026-12-23-counting-bits.py](2026-12-23-counting-bits.py) |
 
 ## How to run
 
