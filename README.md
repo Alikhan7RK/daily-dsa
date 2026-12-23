@@ -91,6 +91,7 @@ Daily data structures & algorithms practice.
 | 81 | [Sqrt(x) (LeetCode #69)](https://leetcode.com/problems/sqrtx/) | Binary Search | Easy | [2026-12-23-sqrtx.py](2026-12-23-sqrtx.py) |
 | 82 | [Merge Sorted Array (LeetCode #88)](https://leetcode.com/problems/merge-sorted-array/) | Two Pointers | Easy | [2026-12-23-merge-sorted-array.py](2026-12-23-merge-sorted-array.py) |
 | 83 | [Symmetric Tree (LeetCode #101)](https://leetcode.com/problems/symmetric-tree/) | Tree | Easy | [2026-12-23-symmetric-tree.py](2026-12-23-symmetric-tree.py) |
+| 84 | [Path Sum (LeetCode #112)](https://leetcode.com/problems/path-sum/) | Tree | Easy | [2026-12-23-path-sum.py](2026-12-23-path-sum.py) |
 
 ## How to run
 
