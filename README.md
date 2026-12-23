@@ -103,6 +103,7 @@ Daily data structures & algorithms practice.
 | 93 | [Find All Numbers Disappeared in an Array (LeetCode #448)](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Array | Easy | [2026-12-23-find-all-numbers-disappeared-in-an-array.py](2026-12-23-find-all-numbers-disappeared-in-an-array.py) |
 | 94 | [Sort Colors (LeetCode #75)](https://leetcode.com/problems/sort-colors/) | Two Pointers | Medium | [2026-12-23-sort-colors.py](2026-12-23-sort-colors.py) |
 | 95 | [Subsets II (LeetCode #90)](https://leetcode.com/problems/subsets-ii/) | Backtracking | Medium | [2026-12-23-subsets-ii.py](2026-12-23-subsets-ii.py) |
+| 96 | [Maximum Product Subarray (LeetCode #152)](https://leetcode.com/problems/maximum-product-subarray/) | Dynamic Programming | Medium | [2026-12-23-maximum-product-subarray.py](2026-12-23-maximum-product-subarray.py) |
 
 ## How to run
 
