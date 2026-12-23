@@ -109,6 +109,7 @@ Daily data structures & algorithms practice.
 | 99 | [Perfect Squares (LeetCode #279)](https://leetcode.com/problems/perfect-squares/) | Dynamic Programming | Medium | [2026-12-23-perfect-squares.py](2026-12-23-perfect-squares.py) |
 | 100 | [Find the Duplicate Number (LeetCode #287)](https://leetcode.com/problems/find-the-duplicate-number/) | Two Pointers | Medium | [2026-12-23-find-the-duplicate-number.py](2026-12-23-find-the-duplicate-number.py) |
 | 101 | [Partition Equal Subset Sum (LeetCode #416)](https://leetcode.com/problems/partition-equal-subset-sum/) | Dynamic Programming | Medium | [2026-12-23-partition-equal-subset-sum.py](2026-12-23-partition-equal-subset-sum.py) |
+| 102 | [Find All Anagrams in a String (LeetCode #438)](https://leetcode.com/problems/find-all-anagrams-in-a-string/) | Sliding Window | Medium | [2026-12-23-find-all-anagrams-in-a-string.py](2026-12-23-find-all-anagrams-in-a-string.py) |
 
 ## How to run
 
