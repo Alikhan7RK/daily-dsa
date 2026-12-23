@@ -88,6 +88,7 @@ Daily data structures & algorithms practice.
 | 78 | [Search Insert Position (LeetCode #35)](https://leetcode.com/problems/search-insert-position/) | Binary Search | Easy | [2026-12-23-search-insert-position.py](2026-12-23-search-insert-position.py) |
 | 79 | [Length of Last Word (LeetCode #58)](https://leetcode.com/problems/length-of-last-word/) | String | Easy | [2026-12-23-length-of-last-word.py](2026-12-23-length-of-last-word.py) |
 | 80 | [Plus One (LeetCode #66)](https://leetcode.com/problems/plus-one/) | Array | Easy | [2026-12-23-plus-one.py](2026-12-23-plus-one.py) |
+| 81 | [Sqrt(x) (LeetCode #69)](https://leetcode.com/problems/sqrtx/) | Binary Search | Easy | [2026-12-23-sqrtx.py](2026-12-23-sqrtx.py) |
 
 ## How to run
 
