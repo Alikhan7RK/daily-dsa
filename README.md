@@ -96,6 +96,7 @@ Daily data structures & algorithms practice.
 | 86 | [Majority Element (LeetCode #169)](https://leetcode.com/problems/majority-element/) | Array | Easy | [2026-12-23-majority-element.py](2026-12-23-majority-element.py) |
 | 87 | [Number of 1 Bits (LeetCode #191)](https://leetcode.com/problems/number-of-1-bits/) | Bit Manipulation | Easy | [2026-12-23-number-of-1-bits.py](2026-12-23-number-of-1-bits.py) |
 | 88 | [Happy Number (LeetCode #202)](https://leetcode.com/problems/happy-number/) | Math | Easy | [2026-12-23-happy-number.py](2026-12-23-happy-number.py) |
+| 89 | [Missing Number (LeetCode #268)](https://leetcode.com/problems/missing-number/) | Math | Easy | [2026-12-23-missing-number.py](2026-12-23-missing-number.py) |
 
 ## How to run
 
