@@ -107,6 +107,7 @@ Daily data structures & algorithms practice.
 | 97 | [Binary Tree Right Side View (LeetCode #199)](https://leetcode.com/problems/binary-tree-right-side-view/) | Tree | Medium | [2026-12-23-binary-tree-right-side-view.py](2026-12-23-binary-tree-right-side-view.py) |
 | 98 | [House Robber II (LeetCode #213)](https://leetcode.com/problems/house-robber-ii/) | Dynamic Programming | Medium | [2026-12-23-house-robber-ii.py](2026-12-23-house-robber-ii.py) |
 | 99 | [Perfect Squares (LeetCode #279)](https://leetcode.com/problems/perfect-squares/) | Dynamic Programming | Medium | [2026-12-23-perfect-squares.py](2026-12-23-perfect-squares.py) |
+| 100 | [Find the Duplicate Number (LeetCode #287)](https://leetcode.com/problems/find-the-duplicate-number/) | Two Pointers | Medium | [2026-12-23-find-the-duplicate-number.py](2026-12-23-find-the-duplicate-number.py) |
 
 ## How to run
 
