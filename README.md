@@ -92,6 +92,7 @@ Daily data structures & algorithms practice.
 | 82 | [Merge Sorted Array (LeetCode #88)](https://leetcode.com/problems/merge-sorted-array/) | Two Pointers | Easy | [2026-12-23-merge-sorted-array.py](2026-12-23-merge-sorted-array.py) |
 | 83 | [Symmetric Tree (LeetCode #101)](https://leetcode.com/problems/symmetric-tree/) | Tree | Easy | [2026-12-23-symmetric-tree.py](2026-12-23-symmetric-tree.py) |
 | 84 | [Path Sum (LeetCode #112)](https://leetcode.com/problems/path-sum/) | Tree | Easy | [2026-12-23-path-sum.py](2026-12-23-path-sum.py) |
+| 85 | [Pascal's Triangle (LeetCode #118)](https://leetcode.com/problems/pascals-triangle/) | Dynamic Programming | Easy | [2026-12-23-pascals-triangle.py](2026-12-23-pascals-triangle.py) |
 
 ## How to run
 
