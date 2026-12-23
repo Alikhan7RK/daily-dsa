@@ -93,6 +93,7 @@ Daily data structures & algorithms practice.
 | 83 | [Symmetric Tree (LeetCode #101)](https://leetcode.com/problems/symmetric-tree/) | Tree | Easy | [2026-12-23-symmetric-tree.py](2026-12-23-symmetric-tree.py) |
 | 84 | [Path Sum (LeetCode #112)](https://leetcode.com/problems/path-sum/) | Tree | Easy | [2026-12-23-path-sum.py](2026-12-23-path-sum.py) |
 | 85 | [Pascal's Triangle (LeetCode #118)](https://leetcode.com/problems/pascals-triangle/) | Dynamic Programming | Easy | [2026-12-23-pascals-triangle.py](2026-12-23-pascals-triangle.py) |
+| 86 | [Majority Element (LeetCode #169)](https://leetcode.com/problems/majority-element/) | Array | Easy | [2026-12-23-majority-element.py](2026-12-23-majority-element.py) |
 
 ## How to run
 
