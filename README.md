@@ -82,6 +82,7 @@ Daily data structures & algorithms practice.
 | 72 | [Palindromic Substrings (LeetCode #647)](https://leetcode.com/problems/palindromic-substrings/) | Two Pointers | Medium | [2026-12-22-palindromic-substrings.py](2026-12-22-palindromic-substrings.py) |
 | 73 | [Partition Labels (LeetCode #763)](https://leetcode.com/problems/partition-labels/) | Greedy | Medium | [2026-12-22-partition-labels.py](2026-12-22-partition-labels.py) |
 | 74 | [Roman to Integer (LeetCode #13)](https://leetcode.com/problems/roman-to-integer/) | Hash Map | Easy | [2026-12-23-roman-to-integer.py](2026-12-23-roman-to-integer.py) |
+| 75 | [Longest Common Prefix (LeetCode #14)](https://leetcode.com/problems/longest-common-prefix/) | String | Easy | [2026-12-23-longest-common-prefix.py](2026-12-23-longest-common-prefix.py) |
 
 ## How to run
 
