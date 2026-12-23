@@ -86,6 +86,7 @@ Daily data structures & algorithms practice.
 | 76 | [Remove Duplicates from Sorted Array (LeetCode #26)](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Two Pointers | Easy | [2026-12-23-remove-duplicates-from-sorted-array.py](2026-12-23-remove-duplicates-from-sorted-array.py) |
 | 77 | [Remove Element (LeetCode #27)](https://leetcode.com/problems/remove-element/) | Two Pointers | Easy | [2026-12-23-remove-element.py](2026-12-23-remove-element.py) |
 | 78 | [Search Insert Position (LeetCode #35)](https://leetcode.com/problems/search-insert-position/) | Binary Search | Easy | [2026-12-23-search-insert-position.py](2026-12-23-search-insert-position.py) |
+| 79 | [Length of Last Word (LeetCode #58)](https://leetcode.com/problems/length-of-last-word/) | String | Easy | [2026-12-23-length-of-last-word.py](2026-12-23-length-of-last-word.py) |
 
 ## How to run
 
