@@ -94,6 +94,7 @@ Daily data structures & algorithms practice.
 | 84 | [Path Sum (LeetCode #112)](https://leetcode.com/problems/path-sum/) | Tree | Easy | [2026-12-23-path-sum.py](2026-12-23-path-sum.py) |
 | 85 | [Pascal's Triangle (LeetCode #118)](https://leetcode.com/problems/pascals-triangle/) | Dynamic Programming | Easy | [2026-12-23-pascals-triangle.py](2026-12-23-pascals-triangle.py) |
 | 86 | [Majority Element (LeetCode #169)](https://leetcode.com/problems/majority-element/) | Array | Easy | [2026-12-23-majority-element.py](2026-12-23-majority-element.py) |
+| 87 | [Number of 1 Bits (LeetCode #191)](https://leetcode.com/problems/number-of-1-bits/) | Bit Manipulation | Easy | [2026-12-23-number-of-1-bits.py](2026-12-23-number-of-1-bits.py) |
 
 ## How to run
 
