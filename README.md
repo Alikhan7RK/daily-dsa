@@ -131,6 +131,7 @@ Daily data structures & algorithms practice.
 | 121 | [Min Cost Climbing Stairs (LeetCode #746)](https://leetcode.com/problems/min-cost-climbing-stairs/) | Dynamic Programming | Easy | [2026-12-25-min-cost-climbing-stairs.py](2026-12-25-min-cost-climbing-stairs.py) |
 | 122 | [Middle of the Linked List (LeetCode #876)](https://leetcode.com/problems/middle-of-the-linked-list/) | Linked List | Easy | [2026-12-25-middle-of-the-linked-list.py](2026-12-25-middle-of-the-linked-list.py) |
 | 123 | [Squares of a Sorted Array (LeetCode #977)](https://leetcode.com/problems/squares-of-a-sorted-array/) | Two Pointers | Easy | [2026-12-25-squares-of-a-sorted-array.py](2026-12-25-squares-of-a-sorted-array.py) |
+| 124 | [Add Two Numbers (LeetCode #2)](https://leetcode.com/problems/add-two-numbers/) | Linked List | Medium | [2026-12-25-add-two-numbers.py](2026-12-25-add-two-numbers.py) |
 
 ## How to run
 
