@@ -126,6 +126,7 @@ Daily data structures & algorithms practice.
 | 116 | [First Bad Version (LeetCode #278)](https://leetcode.com/problems/first-bad-version/) | Binary Search | Easy | [2026-12-25-first-bad-version.py](2026-12-25-first-bad-version.py) |
 | 117 | [Word Pattern (LeetCode #290)](https://leetcode.com/problems/word-pattern/) | Hash Map | Easy | [2026-12-25-word-pattern.py](2026-12-25-word-pattern.py) |
 | 118 | [Ransom Note (LeetCode #383)](https://leetcode.com/problems/ransom-note/) | Hash Map | Easy | [2026-12-25-ransom-note.py](2026-12-25-ransom-note.py) |
+| 119 | [First Unique Character in a String (LeetCode #387)](https://leetcode.com/problems/first-unique-character-in-a-string/) | Hash Map | Easy | [2026-12-25-first-unique-character-in-a-string.py](2026-12-25-first-unique-character-in-a-string.py) |
 
 ## How to run
 
