@@ -112,6 +112,7 @@ Daily data structures & algorithms practice.
 | 102 | [Find All Anagrams in a String (LeetCode #438)](https://leetcode.com/problems/find-all-anagrams-in-a-string/) | Sliding Window | Medium | [2026-12-23-find-all-anagrams-in-a-string.py](2026-12-23-find-all-anagrams-in-a-string.py) |
 | 103 | [Permutation in String (LeetCode #567)](https://leetcode.com/problems/permutation-in-string/) | Sliding Window | Medium | [2026-12-23-permutation-in-string.py](2026-12-23-permutation-in-string.py) |
 | 104 | [Palindrome Number (LeetCode #9)](https://leetcode.com/problems/palindrome-number/) | Math | Easy | [2026-12-25-palindrome-number.py](2026-12-25-palindrome-number.py) |
+| 105 | [Find the Index of the First Occurrence in a String (LeetCode #28)](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | String | Easy | [2026-12-25-find-the-index-of-the-first-occurrence-in-a-string.py](2026-12-25-find-the-index-of-the-first-occurrence-in-a-string.py) |
 
 ## How to run
 
