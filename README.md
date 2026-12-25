@@ -137,6 +137,7 @@ Daily data structures & algorithms practice.
 | 127 | [Find First and Last Position of Element in Sorted Array (LeetCode #34)](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | Binary Search | Medium | [2026-12-25-find-first-and-last-position-of-element-in-sorted-array.py](2026-12-25-find-first-and-last-position-of-element-in-sorted-array.py) |
 | 128 | [Combination Sum II (LeetCode #40)](https://leetcode.com/problems/combination-sum-ii/) | Backtracking | Medium | [2026-12-25-combination-sum-ii.py](2026-12-25-combination-sum-ii.py) |
 | 129 | [Jump Game II (LeetCode #45)](https://leetcode.com/problems/jump-game-ii/) | Greedy | Medium | [2026-12-25-jump-game-ii.py](2026-12-25-jump-game-ii.py) |
+| 130 | [Pow(x, n) (LeetCode #50)](https://leetcode.com/problems/powx-n/) | Math | Medium | [2026-12-25-powx-n.py](2026-12-25-powx-n.py) |
 
 ## How to run
 
