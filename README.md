@@ -114,6 +114,7 @@ Daily data structures & algorithms practice.
 | 104 | [Palindrome Number (LeetCode #9)](https://leetcode.com/problems/palindrome-number/) | Math | Easy | [2026-12-25-palindrome-number.py](2026-12-25-palindrome-number.py) |
 | 105 | [Find the Index of the First Occurrence in a String (LeetCode #28)](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | String | Easy | [2026-12-25-find-the-index-of-the-first-occurrence-in-a-string.py](2026-12-25-find-the-index-of-the-first-occurrence-in-a-string.py) |
 | 106 | [Add Binary (LeetCode #67)](https://leetcode.com/problems/add-binary/) | String | Easy | [2026-12-25-add-binary.py](2026-12-25-add-binary.py) |
+| 107 | [Remove Duplicates from Sorted List (LeetCode #83)](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | Linked List | Easy | [2026-12-25-remove-duplicates-from-sorted-list.py](2026-12-25-remove-duplicates-from-sorted-list.py) |
 
 ## How to run
 
