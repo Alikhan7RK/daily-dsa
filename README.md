@@ -119,6 +119,7 @@ Daily data structures & algorithms practice.
 | 109 | [Convert Sorted Array to Binary Search Tree (LeetCode #108)](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/) | Tree | Easy | [2026-12-25-convert-sorted-array-to-binary-search-tree.py](2026-12-25-convert-sorted-array-to-binary-search-tree.py) |
 | 110 | [Minimum Depth of Binary Tree (LeetCode #111)](https://leetcode.com/problems/minimum-depth-of-binary-tree/) | Tree | Easy | [2026-12-25-minimum-depth-of-binary-tree.py](2026-12-25-minimum-depth-of-binary-tree.py) |
 | 111 | [Intersection of Two Linked Lists (LeetCode #160)](https://leetcode.com/problems/intersection-of-two-linked-lists/) | Linked List | Easy | [2026-12-25-intersection-of-two-linked-lists.py](2026-12-25-intersection-of-two-linked-lists.py) |
+| 112 | [Reverse Bits (LeetCode #190)](https://leetcode.com/problems/reverse-bits/) | Bit Manipulation | Easy | [2026-12-25-reverse-bits.py](2026-12-25-reverse-bits.py) |
 
 ## How to run
 
