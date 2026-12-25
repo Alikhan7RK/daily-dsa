@@ -144,6 +144,7 @@ Daily data structures & algorithms practice.
 | 134 | [Combinations (LeetCode #77)](https://leetcode.com/problems/combinations/) | Backtracking | Medium | [2026-12-25-combinations.py](2026-12-25-combinations.py) |
 | 135 | [Decode Ways (LeetCode #91)](https://leetcode.com/problems/decode-ways/) | Dynamic Programming | Medium | [2026-12-25-decode-ways.py](2026-12-25-decode-ways.py) |
 | 136 | [Path Sum II (LeetCode #113)](https://leetcode.com/problems/path-sum-ii/) | Tree | Medium | [2026-12-25-path-sum-ii.py](2026-12-25-path-sum-ii.py) |
+| 137 | [Gas Station (LeetCode #134)](https://leetcode.com/problems/gas-station/) | Greedy | Medium | [2026-12-25-gas-station.py](2026-12-25-gas-station.py) |
 
 ## How to run
 
