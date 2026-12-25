@@ -122,6 +122,7 @@ Daily data structures & algorithms practice.
 | 112 | [Reverse Bits (LeetCode #190)](https://leetcode.com/problems/reverse-bits/) | Bit Manipulation | Easy | [2026-12-25-reverse-bits.py](2026-12-25-reverse-bits.py) |
 | 113 | [Isomorphic Strings (LeetCode #205)](https://leetcode.com/problems/isomorphic-strings/) | Hash Map | Easy | [2026-12-25-isomorphic-strings.py](2026-12-25-isomorphic-strings.py) |
 | 114 | [Contains Duplicate II (LeetCode #219)](https://leetcode.com/problems/contains-duplicate-ii/) | Hash Map | Easy | [2026-12-25-contains-duplicate-ii.py](2026-12-25-contains-duplicate-ii.py) |
+| 115 | [Palindrome Linked List (LeetCode #234)](https://leetcode.com/problems/palindrome-linked-list/) | Linked List | Easy | [2026-12-25-palindrome-linked-list.py](2026-12-25-palindrome-linked-list.py) |
 
 ## How to run
 
