@@ -146,6 +146,7 @@ Daily data structures & algorithms practice.
 | 136 | [Path Sum II (LeetCode #113)](https://leetcode.com/problems/path-sum-ii/) | Tree | Medium | [2026-12-25-path-sum-ii.py](2026-12-25-path-sum-ii.py) |
 | 137 | [Gas Station (LeetCode #134)](https://leetcode.com/problems/gas-station/) | Greedy | Medium | [2026-12-25-gas-station.py](2026-12-25-gas-station.py) |
 | 138 | [Find Peak Element (LeetCode #162)](https://leetcode.com/problems/find-peak-element/) | Binary Search | Medium | [2026-12-25-find-peak-element.py](2026-12-25-find-peak-element.py) |
+| 139 | [Minimum Size Subarray Sum (LeetCode #209)](https://leetcode.com/problems/minimum-size-subarray-sum/) | Sliding Window | Medium | [2026-12-25-minimum-size-subarray-sum.py](2026-12-25-minimum-size-subarray-sum.py) |
 
 ## How to run
 
