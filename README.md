@@ -140,6 +140,7 @@ Daily data structures & algorithms practice.
 | 130 | [Pow(x, n) (LeetCode #50)](https://leetcode.com/problems/powx-n/) | Math | Medium | [2026-12-25-powx-n.py](2026-12-25-powx-n.py) |
 | 131 | [Insert Interval (LeetCode #57)](https://leetcode.com/problems/insert-interval/) | Intervals | Medium | [2026-12-25-insert-interval.py](2026-12-25-insert-interval.py) |
 | 132 | [Minimum Path Sum (LeetCode #64)](https://leetcode.com/problems/minimum-path-sum/) | Dynamic Programming | Medium | [2026-12-25-minimum-path-sum.py](2026-12-25-minimum-path-sum.py) |
+| 133 | [Edit Distance (LeetCode #72)](https://leetcode.com/problems/edit-distance/) | Dynamic Programming | Medium | [2026-12-25-edit-distance.py](2026-12-25-edit-distance.py) |
 
 ## How to run
 
