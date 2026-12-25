@@ -130,6 +130,7 @@ Daily data structures & algorithms practice.
 | 120 | [Max Consecutive Ones (LeetCode #485)](https://leetcode.com/problems/max-consecutive-ones/) | Array | Easy | [2026-12-25-max-consecutive-ones.py](2026-12-25-max-consecutive-ones.py) |
 | 121 | [Min Cost Climbing Stairs (LeetCode #746)](https://leetcode.com/problems/min-cost-climbing-stairs/) | Dynamic Programming | Easy | [2026-12-25-min-cost-climbing-stairs.py](2026-12-25-min-cost-climbing-stairs.py) |
 | 122 | [Middle of the Linked List (LeetCode #876)](https://leetcode.com/problems/middle-of-the-linked-list/) | Linked List | Easy | [2026-12-25-middle-of-the-linked-list.py](2026-12-25-middle-of-the-linked-list.py) |
+| 123 | [Squares of a Sorted Array (LeetCode #977)](https://leetcode.com/problems/squares-of-a-sorted-array/) | Two Pointers | Easy | [2026-12-25-squares-of-a-sorted-array.py](2026-12-25-squares-of-a-sorted-array.py) |
 
 ## How to run
 
