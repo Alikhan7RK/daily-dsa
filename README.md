@@ -115,6 +115,7 @@ Daily data structures & algorithms practice.
 | 105 | [Find the Index of the First Occurrence in a String (LeetCode #28)](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | String | Easy | [2026-12-25-find-the-index-of-the-first-occurrence-in-a-string.py](2026-12-25-find-the-index-of-the-first-occurrence-in-a-string.py) |
 | 106 | [Add Binary (LeetCode #67)](https://leetcode.com/problems/add-binary/) | String | Easy | [2026-12-25-add-binary.py](2026-12-25-add-binary.py) |
 | 107 | [Remove Duplicates from Sorted List (LeetCode #83)](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | Linked List | Easy | [2026-12-25-remove-duplicates-from-sorted-list.py](2026-12-25-remove-duplicates-from-sorted-list.py) |
+| 108 | [Binary Tree Inorder Traversal (LeetCode #94)](https://leetcode.com/problems/binary-tree-inorder-traversal/) | Tree | Easy | [2026-12-25-binary-tree-inorder-traversal.py](2026-12-25-binary-tree-inorder-traversal.py) |
 
 ## How to run
 
