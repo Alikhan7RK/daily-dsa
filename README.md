@@ -124,6 +124,7 @@ Daily data structures & algorithms practice.
 | 114 | [Contains Duplicate II (LeetCode #219)](https://leetcode.com/problems/contains-duplicate-ii/) | Hash Map | Easy | [2026-12-25-contains-duplicate-ii.py](2026-12-25-contains-duplicate-ii.py) |
 | 115 | [Palindrome Linked List (LeetCode #234)](https://leetcode.com/problems/palindrome-linked-list/) | Linked List | Easy | [2026-12-25-palindrome-linked-list.py](2026-12-25-palindrome-linked-list.py) |
 | 116 | [First Bad Version (LeetCode #278)](https://leetcode.com/problems/first-bad-version/) | Binary Search | Easy | [2026-12-25-first-bad-version.py](2026-12-25-first-bad-version.py) |
+| 117 | [Word Pattern (LeetCode #290)](https://leetcode.com/problems/word-pattern/) | Hash Map | Easy | [2026-12-25-word-pattern.py](2026-12-25-word-pattern.py) |
 
 ## How to run
 
