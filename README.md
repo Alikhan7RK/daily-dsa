@@ -133,6 +133,7 @@ Daily data structures & algorithms practice.
 | 123 | [Squares of a Sorted Array (LeetCode #977)](https://leetcode.com/problems/squares-of-a-sorted-array/) | Two Pointers | Easy | [2026-12-25-squares-of-a-sorted-array.py](2026-12-25-squares-of-a-sorted-array.py) |
 | 124 | [Add Two Numbers (LeetCode #2)](https://leetcode.com/problems/add-two-numbers/) | Linked List | Medium | [2026-12-25-add-two-numbers.py](2026-12-25-add-two-numbers.py) |
 | 125 | [Letter Combinations of a Phone Number (LeetCode #17)](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | Backtracking | Medium | [2026-12-25-letter-combinations-of-a-phone-number.py](2026-12-25-letter-combinations-of-a-phone-number.py) |
+| 126 | [Next Permutation (LeetCode #31)](https://leetcode.com/problems/next-permutation/) | Two Pointers | Medium | [2026-12-25-next-permutation.py](2026-12-25-next-permutation.py) |
 
 ## How to run
 
