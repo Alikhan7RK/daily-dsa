@@ -120,6 +120,7 @@ Daily data structures & algorithms practice.
 | 110 | [Minimum Depth of Binary Tree (LeetCode #111)](https://leetcode.com/problems/minimum-depth-of-binary-tree/) | Tree | Easy | [2026-12-25-minimum-depth-of-binary-tree.py](2026-12-25-minimum-depth-of-binary-tree.py) |
 | 111 | [Intersection of Two Linked Lists (LeetCode #160)](https://leetcode.com/problems/intersection-of-two-linked-lists/) | Linked List | Easy | [2026-12-25-intersection-of-two-linked-lists.py](2026-12-25-intersection-of-two-linked-lists.py) |
 | 112 | [Reverse Bits (LeetCode #190)](https://leetcode.com/problems/reverse-bits/) | Bit Manipulation | Easy | [2026-12-25-reverse-bits.py](2026-12-25-reverse-bits.py) |
+| 113 | [Isomorphic Strings (LeetCode #205)](https://leetcode.com/problems/isomorphic-strings/) | Hash Map | Easy | [2026-12-25-isomorphic-strings.py](2026-12-25-isomorphic-strings.py) |
 
 ## How to run
 
