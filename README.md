@@ -121,6 +121,7 @@ Daily data structures & algorithms practice.
 | 111 | [Intersection of Two Linked Lists (LeetCode #160)](https://leetcode.com/problems/intersection-of-two-linked-lists/) | Linked List | Easy | [2026-12-25-intersection-of-two-linked-lists.py](2026-12-25-intersection-of-two-linked-lists.py) |
 | 112 | [Reverse Bits (LeetCode #190)](https://leetcode.com/problems/reverse-bits/) | Bit Manipulation | Easy | [2026-12-25-reverse-bits.py](2026-12-25-reverse-bits.py) |
 | 113 | [Isomorphic Strings (LeetCode #205)](https://leetcode.com/problems/isomorphic-strings/) | Hash Map | Easy | [2026-12-25-isomorphic-strings.py](2026-12-25-isomorphic-strings.py) |
+| 114 | [Contains Duplicate II (LeetCode #219)](https://leetcode.com/problems/contains-duplicate-ii/) | Hash Map | Easy | [2026-12-25-contains-duplicate-ii.py](2026-12-25-contains-duplicate-ii.py) |
 
 ## How to run
 
