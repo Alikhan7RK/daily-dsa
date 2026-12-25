@@ -135,6 +135,7 @@ Daily data structures & algorithms practice.
 | 125 | [Letter Combinations of a Phone Number (LeetCode #17)](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | Backtracking | Medium | [2026-12-25-letter-combinations-of-a-phone-number.py](2026-12-25-letter-combinations-of-a-phone-number.py) |
 | 126 | [Next Permutation (LeetCode #31)](https://leetcode.com/problems/next-permutation/) | Two Pointers | Medium | [2026-12-25-next-permutation.py](2026-12-25-next-permutation.py) |
 | 127 | [Find First and Last Position of Element in Sorted Array (LeetCode #34)](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | Binary Search | Medium | [2026-12-25-find-first-and-last-position-of-element-in-sorted-array.py](2026-12-25-find-first-and-last-position-of-element-in-sorted-array.py) |
+| 128 | [Combination Sum II (LeetCode #40)](https://leetcode.com/problems/combination-sum-ii/) | Backtracking | Medium | [2026-12-25-combination-sum-ii.py](2026-12-25-combination-sum-ii.py) |
 
 ## How to run
 
