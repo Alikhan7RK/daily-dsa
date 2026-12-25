@@ -149,6 +149,7 @@ Daily data structures & algorithms practice.
 | 139 | [Minimum Size Subarray Sum (LeetCode #209)](https://leetcode.com/problems/minimum-size-subarray-sum/) | Sliding Window | Medium | [2026-12-25-minimum-size-subarray-sum.py](2026-12-25-minimum-size-subarray-sum.py) |
 | 140 | [Lowest Common Ancestor of a Binary Tree (LeetCode #236)](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) | Tree | Medium | [2026-12-25-lowest-common-ancestor-of-a-binary-tree.py](2026-12-25-lowest-common-ancestor-of-a-binary-tree.py) |
 | 141 | [Increasing Triplet Subsequence (LeetCode #334)](https://leetcode.com/problems/increasing-triplet-subsequence/) | Greedy | Medium | [2026-12-25-increasing-triplet-subsequence.py](2026-12-25-increasing-triplet-subsequence.py) |
+| 142 | [Subarray Sum Equals K (LeetCode #560)](https://leetcode.com/problems/subarray-sum-equals-k/) | Prefix Sums | Medium | [2026-12-25-subarray-sum-equals-k.py](2026-12-25-subarray-sum-equals-k.py) |
 
 ## How to run
 
