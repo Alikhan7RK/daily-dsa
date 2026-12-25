@@ -116,6 +116,7 @@ Daily data structures & algorithms practice.
 | 106 | [Add Binary (LeetCode #67)](https://leetcode.com/problems/add-binary/) | String | Easy | [2026-12-25-add-binary.py](2026-12-25-add-binary.py) |
 | 107 | [Remove Duplicates from Sorted List (LeetCode #83)](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | Linked List | Easy | [2026-12-25-remove-duplicates-from-sorted-list.py](2026-12-25-remove-duplicates-from-sorted-list.py) |
 | 108 | [Binary Tree Inorder Traversal (LeetCode #94)](https://leetcode.com/problems/binary-tree-inorder-traversal/) | Tree | Easy | [2026-12-25-binary-tree-inorder-traversal.py](2026-12-25-binary-tree-inorder-traversal.py) |
+| 109 | [Convert Sorted Array to Binary Search Tree (LeetCode #108)](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/) | Tree | Easy | [2026-12-25-convert-sorted-array-to-binary-search-tree.py](2026-12-25-convert-sorted-array-to-binary-search-tree.py) |
 
 ## How to run
 
