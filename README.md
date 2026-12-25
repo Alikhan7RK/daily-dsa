@@ -129,6 +129,7 @@ Daily data structures & algorithms practice.
 | 119 | [First Unique Character in a String (LeetCode #387)](https://leetcode.com/problems/first-unique-character-in-a-string/) | Hash Map | Easy | [2026-12-25-first-unique-character-in-a-string.py](2026-12-25-first-unique-character-in-a-string.py) |
 | 120 | [Max Consecutive Ones (LeetCode #485)](https://leetcode.com/problems/max-consecutive-ones/) | Array | Easy | [2026-12-25-max-consecutive-ones.py](2026-12-25-max-consecutive-ones.py) |
 | 121 | [Min Cost Climbing Stairs (LeetCode #746)](https://leetcode.com/problems/min-cost-climbing-stairs/) | Dynamic Programming | Easy | [2026-12-25-min-cost-climbing-stairs.py](2026-12-25-min-cost-climbing-stairs.py) |
+| 122 | [Middle of the Linked List (LeetCode #876)](https://leetcode.com/problems/middle-of-the-linked-list/) | Linked List | Easy | [2026-12-25-middle-of-the-linked-list.py](2026-12-25-middle-of-the-linked-list.py) |
 
 ## How to run
 
