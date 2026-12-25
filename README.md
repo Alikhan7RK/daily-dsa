@@ -139,6 +139,7 @@ Daily data structures & algorithms practice.
 | 129 | [Jump Game II (LeetCode #45)](https://leetcode.com/problems/jump-game-ii/) | Greedy | Medium | [2026-12-25-jump-game-ii.py](2026-12-25-jump-game-ii.py) |
 | 130 | [Pow(x, n) (LeetCode #50)](https://leetcode.com/problems/powx-n/) | Math | Medium | [2026-12-25-powx-n.py](2026-12-25-powx-n.py) |
 | 131 | [Insert Interval (LeetCode #57)](https://leetcode.com/problems/insert-interval/) | Intervals | Medium | [2026-12-25-insert-interval.py](2026-12-25-insert-interval.py) |
+| 132 | [Minimum Path Sum (LeetCode #64)](https://leetcode.com/problems/minimum-path-sum/) | Dynamic Programming | Medium | [2026-12-25-minimum-path-sum.py](2026-12-25-minimum-path-sum.py) |
 
 ## How to run
 
