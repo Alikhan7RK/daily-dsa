@@ -142,6 +142,7 @@ Daily data structures & algorithms practice.
 | 132 | [Minimum Path Sum (LeetCode #64)](https://leetcode.com/problems/minimum-path-sum/) | Dynamic Programming | Medium | [2026-12-25-minimum-path-sum.py](2026-12-25-minimum-path-sum.py) |
 | 133 | [Edit Distance (LeetCode #72)](https://leetcode.com/problems/edit-distance/) | Dynamic Programming | Medium | [2026-12-25-edit-distance.py](2026-12-25-edit-distance.py) |
 | 134 | [Combinations (LeetCode #77)](https://leetcode.com/problems/combinations/) | Backtracking | Medium | [2026-12-25-combinations.py](2026-12-25-combinations.py) |
+| 135 | [Decode Ways (LeetCode #91)](https://leetcode.com/problems/decode-ways/) | Dynamic Programming | Medium | [2026-12-25-decode-ways.py](2026-12-25-decode-ways.py) |
 
 ## How to run
 
