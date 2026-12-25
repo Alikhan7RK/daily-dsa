@@ -138,6 +138,7 @@ Daily data structures & algorithms practice.
 | 128 | [Combination Sum II (LeetCode #40)](https://leetcode.com/problems/combination-sum-ii/) | Backtracking | Medium | [2026-12-25-combination-sum-ii.py](2026-12-25-combination-sum-ii.py) |
 | 129 | [Jump Game II (LeetCode #45)](https://leetcode.com/problems/jump-game-ii/) | Greedy | Medium | [2026-12-25-jump-game-ii.py](2026-12-25-jump-game-ii.py) |
 | 130 | [Pow(x, n) (LeetCode #50)](https://leetcode.com/problems/powx-n/) | Math | Medium | [2026-12-25-powx-n.py](2026-12-25-powx-n.py) |
+| 131 | [Insert Interval (LeetCode #57)](https://leetcode.com/problems/insert-interval/) | Intervals | Medium | [2026-12-25-insert-interval.py](2026-12-25-insert-interval.py) |
 
 ## How to run
 
