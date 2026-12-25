@@ -148,6 +148,7 @@ Daily data structures & algorithms practice.
 | 138 | [Find Peak Element (LeetCode #162)](https://leetcode.com/problems/find-peak-element/) | Binary Search | Medium | [2026-12-25-find-peak-element.py](2026-12-25-find-peak-element.py) |
 | 139 | [Minimum Size Subarray Sum (LeetCode #209)](https://leetcode.com/problems/minimum-size-subarray-sum/) | Sliding Window | Medium | [2026-12-25-minimum-size-subarray-sum.py](2026-12-25-minimum-size-subarray-sum.py) |
 | 140 | [Lowest Common Ancestor of a Binary Tree (LeetCode #236)](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) | Tree | Medium | [2026-12-25-lowest-common-ancestor-of-a-binary-tree.py](2026-12-25-lowest-common-ancestor-of-a-binary-tree.py) |
+| 141 | [Increasing Triplet Subsequence (LeetCode #334)](https://leetcode.com/problems/increasing-triplet-subsequence/) | Greedy | Medium | [2026-12-25-increasing-triplet-subsequence.py](2026-12-25-increasing-triplet-subsequence.py) |
 
 ## How to run
 
