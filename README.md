@@ -160,6 +160,7 @@ Daily data structures & algorithms practice.
 | 150 | [Binary Tree Paths (LeetCode #257)](https://leetcode.com/problems/binary-tree-paths/) | Tree | Easy | [2026-12-26-binary-tree-paths.py](2026-12-26-binary-tree-paths.py) |
 | 151 | [Ugly Number (LeetCode #263)](https://leetcode.com/problems/ugly-number/) | Math | Easy | [2026-12-26-ugly-number.py](2026-12-26-ugly-number.py) |
 | 152 | [Power of Three (LeetCode #326)](https://leetcode.com/problems/power-of-three/) | Math | Easy | [2026-12-26-power-of-three.py](2026-12-26-power-of-three.py) |
+| 153 | [Intersection of Two Arrays (LeetCode #349)](https://leetcode.com/problems/intersection-of-two-arrays/) | Hash Set | Easy | [2026-12-26-intersection-of-two-arrays.py](2026-12-26-intersection-of-two-arrays.py) |
 
 ## How to run
 
