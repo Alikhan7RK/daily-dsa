@@ -183,6 +183,7 @@ Daily data structures & algorithms practice.
 | 173 | [Rotate List (LeetCode #61)](https://leetcode.com/problems/rotate-list/) | Linked List | Medium | [2026-12-26-rotate-list.py](2026-12-26-rotate-list.py) |
 | 174 | [Unique Paths II (LeetCode #63)](https://leetcode.com/problems/unique-paths-ii/) | Dynamic Programming | Medium | [2026-12-26-unique-paths-ii.py](2026-12-26-unique-paths-ii.py) |
 | 175 | [Remove Duplicates from Sorted Array II (LeetCode #80)](https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/) | Two Pointers | Medium | [2026-12-26-remove-duplicates-from-sorted-array-ii.py](2026-12-26-remove-duplicates-from-sorted-array-ii.py) |
+| 176 | [Partition List (LeetCode #86)](https://leetcode.com/problems/partition-list/) | Linked List | Medium | [2026-12-26-partition-list.py](2026-12-26-partition-list.py) |
 
 ## How to run
 
