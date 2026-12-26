@@ -151,6 +151,7 @@ Daily data structures & algorithms practice.
 | 141 | [Increasing Triplet Subsequence (LeetCode #334)](https://leetcode.com/problems/increasing-triplet-subsequence/) | Greedy | Medium | [2026-12-25-increasing-triplet-subsequence.py](2026-12-25-increasing-triplet-subsequence.py) |
 | 142 | [Subarray Sum Equals K (LeetCode #560)](https://leetcode.com/problems/subarray-sum-equals-k/) | Prefix Sums | Medium | [2026-12-25-subarray-sum-equals-k.py](2026-12-25-subarray-sum-equals-k.py) |
 | 143 | [Longest Common Subsequence (LeetCode #1143)](https://leetcode.com/problems/longest-common-subsequence/) | Dynamic Programming | Medium | [2026-12-25-longest-common-subsequence.py](2026-12-25-longest-common-subsequence.py) |
+| 144 | [Excel Sheet Column Title (LeetCode #168)](https://leetcode.com/problems/excel-sheet-column-title/) | Math | Easy | [2026-12-26-excel-sheet-column-title.py](2026-12-26-excel-sheet-column-title.py) |
 
 ## How to run
 
