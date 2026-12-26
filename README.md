@@ -187,6 +187,7 @@ Daily data structures & algorithms practice.
 | 177 | [Reverse Linked List II (LeetCode #92)](https://leetcode.com/problems/reverse-linked-list-ii/) | Linked List | Medium | [2026-12-26-reverse-linked-list-ii.py](2026-12-26-reverse-linked-list-ii.py) |
 | 178 | [Binary Tree Zigzag Level Order Traversal (LeetCode #103)](https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/) | Tree | Medium | [2026-12-26-binary-tree-zigzag-level-order-traversal.py](2026-12-26-binary-tree-zigzag-level-order-traversal.py) |
 | 179 | [Populating Next Right Pointers in Each Node (LeetCode #116)](https://leetcode.com/problems/populating-next-right-pointers-in-each-node/) | Tree | Medium | [2026-12-26-populating-next-right-pointers-in-each-node.py](2026-12-26-populating-next-right-pointers-in-each-node.py) |
+| 180 | [Sum Root to Leaf Numbers (LeetCode #129)](https://leetcode.com/problems/sum-root-to-leaf-numbers/) | Tree | Medium | [2026-12-26-sum-root-to-leaf-numbers.py](2026-12-26-sum-root-to-leaf-numbers.py) |
 
 ## How to run
 
