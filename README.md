@@ -177,6 +177,7 @@ Daily data structures & algorithms practice.
 | 167 | [Integer to Roman (LeetCode #12)](https://leetcode.com/problems/integer-to-roman/) | Greedy | Medium | [2026-12-26-integer-to-roman.py](2026-12-26-integer-to-roman.py) |
 | 168 | [3Sum Closest (LeetCode #16)](https://leetcode.com/problems/3sum-closest/) | Two Pointers | Medium | [2026-12-26-3sum-closest.py](2026-12-26-3sum-closest.py) |
 | 169 | [4Sum (LeetCode #18)](https://leetcode.com/problems/4sum/) | Two Pointers | Medium | [2026-12-26-4sum.py](2026-12-26-4sum.py) |
+| 170 | [Swap Nodes in Pairs (LeetCode #24)](https://leetcode.com/problems/swap-nodes-in-pairs/) | Linked List | Medium | [2026-12-26-swap-nodes-in-pairs.py](2026-12-26-swap-nodes-in-pairs.py) |
 
 ## How to run
 
