@@ -175,6 +175,7 @@ Daily data structures & algorithms practice.
 | 165 | [Reverse Integer (LeetCode #7)](https://leetcode.com/problems/reverse-integer/) | Math | Medium | [2026-12-26-reverse-integer.py](2026-12-26-reverse-integer.py) |
 | 166 | [String to Integer (atoi) (LeetCode #8)](https://leetcode.com/problems/string-to-integer-atoi/) | String | Medium | [2026-12-26-string-to-integer-atoi.py](2026-12-26-string-to-integer-atoi.py) |
 | 167 | [Integer to Roman (LeetCode #12)](https://leetcode.com/problems/integer-to-roman/) | Greedy | Medium | [2026-12-26-integer-to-roman.py](2026-12-26-integer-to-roman.py) |
+| 168 | [3Sum Closest (LeetCode #16)](https://leetcode.com/problems/3sum-closest/) | Two Pointers | Medium | [2026-12-26-3sum-closest.py](2026-12-26-3sum-closest.py) |
 
 ## How to run
 
