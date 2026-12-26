@@ -153,6 +153,7 @@ Daily data structures & algorithms practice.
 | 143 | [Longest Common Subsequence (LeetCode #1143)](https://leetcode.com/problems/longest-common-subsequence/) | Dynamic Programming | Medium | [2026-12-25-longest-common-subsequence.py](2026-12-25-longest-common-subsequence.py) |
 | 144 | [Excel Sheet Column Title (LeetCode #168)](https://leetcode.com/problems/excel-sheet-column-title/) | Math | Easy | [2026-12-26-excel-sheet-column-title.py](2026-12-26-excel-sheet-column-title.py) |
 | 145 | [Excel Sheet Column Number (LeetCode #171)](https://leetcode.com/problems/excel-sheet-column-number/) | Math | Easy | [2026-12-26-excel-sheet-column-number.py](2026-12-26-excel-sheet-column-number.py) |
+| 146 | [Remove Linked List Elements (LeetCode #203)](https://leetcode.com/problems/remove-linked-list-elements/) | Linked List | Easy | [2026-12-26-remove-linked-list-elements.py](2026-12-26-remove-linked-list-elements.py) |
 
 ## How to run
 
