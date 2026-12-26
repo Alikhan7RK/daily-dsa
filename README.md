@@ -161,6 +161,7 @@ Daily data structures & algorithms practice.
 | 151 | [Ugly Number (LeetCode #263)](https://leetcode.com/problems/ugly-number/) | Math | Easy | [2026-12-26-ugly-number.py](2026-12-26-ugly-number.py) |
 | 152 | [Power of Three (LeetCode #326)](https://leetcode.com/problems/power-of-three/) | Math | Easy | [2026-12-26-power-of-three.py](2026-12-26-power-of-three.py) |
 | 153 | [Intersection of Two Arrays (LeetCode #349)](https://leetcode.com/problems/intersection-of-two-arrays/) | Hash Set | Easy | [2026-12-26-intersection-of-two-arrays.py](2026-12-26-intersection-of-two-arrays.py) |
+| 154 | [Valid Perfect Square (LeetCode #367)](https://leetcode.com/problems/valid-perfect-square/) | Binary Search | Easy | [2026-12-26-valid-perfect-square.py](2026-12-26-valid-perfect-square.py) |
 
 ## How to run
 
