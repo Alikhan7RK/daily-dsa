@@ -185,6 +185,7 @@ Daily data structures & algorithms practice.
 | 175 | [Remove Duplicates from Sorted Array II (LeetCode #80)](https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/) | Two Pointers | Medium | [2026-12-26-remove-duplicates-from-sorted-array-ii.py](2026-12-26-remove-duplicates-from-sorted-array-ii.py) |
 | 176 | [Partition List (LeetCode #86)](https://leetcode.com/problems/partition-list/) | Linked List | Medium | [2026-12-26-partition-list.py](2026-12-26-partition-list.py) |
 | 177 | [Reverse Linked List II (LeetCode #92)](https://leetcode.com/problems/reverse-linked-list-ii/) | Linked List | Medium | [2026-12-26-reverse-linked-list-ii.py](2026-12-26-reverse-linked-list-ii.py) |
+| 178 | [Binary Tree Zigzag Level Order Traversal (LeetCode #103)](https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/) | Tree | Medium | [2026-12-26-binary-tree-zigzag-level-order-traversal.py](2026-12-26-binary-tree-zigzag-level-order-traversal.py) |
 
 ## How to run
 
