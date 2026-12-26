@@ -169,6 +169,7 @@ Daily data structures & algorithms practice.
 | 159 | [Can Place Flowers (LeetCode #605)](https://leetcode.com/problems/can-place-flowers/) | Greedy | Easy | [2026-12-26-can-place-flowers.py](2026-12-26-can-place-flowers.py) |
 | 160 | [Merge Two Binary Trees (LeetCode #617)](https://leetcode.com/problems/merge-two-binary-trees/) | Tree | Easy | [2026-12-26-merge-two-binary-trees.py](2026-12-26-merge-two-binary-trees.py) |
 | 161 | [Maximum Average Subarray I (LeetCode #643)](https://leetcode.com/problems/maximum-average-subarray-i/) | Sliding Window | Easy | [2026-12-26-maximum-average-subarray-i.py](2026-12-26-maximum-average-subarray-i.py) |
+| 162 | [Find Pivot Index (LeetCode #724)](https://leetcode.com/problems/find-pivot-index/) | Prefix Sums | Easy | [2026-12-26-find-pivot-index.py](2026-12-26-find-pivot-index.py) |
 
 ## How to run
 
