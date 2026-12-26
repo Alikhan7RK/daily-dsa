@@ -173,6 +173,7 @@ Daily data structures & algorithms practice.
 | 163 | [Running Sum of 1d Array (LeetCode #1480)](https://leetcode.com/problems/running-sum-of-1d-array/) | Prefix Sums | Easy | [2026-12-26-running-sum-of-1d-array.py](2026-12-26-running-sum-of-1d-array.py) |
 | 164 | [Zigzag Conversion (LeetCode #6)](https://leetcode.com/problems/zigzag-conversion/) | String | Medium | [2026-12-26-zigzag-conversion.py](2026-12-26-zigzag-conversion.py) |
 | 165 | [Reverse Integer (LeetCode #7)](https://leetcode.com/problems/reverse-integer/) | Math | Medium | [2026-12-26-reverse-integer.py](2026-12-26-reverse-integer.py) |
+| 166 | [String to Integer (atoi) (LeetCode #8)](https://leetcode.com/problems/string-to-integer-atoi/) | String | Medium | [2026-12-26-string-to-integer-atoi.py](2026-12-26-string-to-integer-atoi.py) |
 
 ## How to run
 
