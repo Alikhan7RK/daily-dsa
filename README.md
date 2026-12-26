@@ -182,6 +182,7 @@ Daily data structures & algorithms practice.
 | 172 | [Spiral Matrix II (LeetCode #59)](https://leetcode.com/problems/spiral-matrix-ii/) | Matrix | Medium | [2026-12-26-spiral-matrix-ii.py](2026-12-26-spiral-matrix-ii.py) |
 | 173 | [Rotate List (LeetCode #61)](https://leetcode.com/problems/rotate-list/) | Linked List | Medium | [2026-12-26-rotate-list.py](2026-12-26-rotate-list.py) |
 | 174 | [Unique Paths II (LeetCode #63)](https://leetcode.com/problems/unique-paths-ii/) | Dynamic Programming | Medium | [2026-12-26-unique-paths-ii.py](2026-12-26-unique-paths-ii.py) |
+| 175 | [Remove Duplicates from Sorted Array II (LeetCode #80)](https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/) | Two Pointers | Medium | [2026-12-26-remove-duplicates-from-sorted-array-ii.py](2026-12-26-remove-duplicates-from-sorted-array-ii.py) |
 
 ## How to run
 
