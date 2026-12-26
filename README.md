@@ -167,6 +167,7 @@ Daily data structures & algorithms practice.
 | 157 | [Third Maximum Number (LeetCode #414)](https://leetcode.com/problems/third-maximum-number/) | Array | Easy | [2026-12-26-third-maximum-number.py](2026-12-26-third-maximum-number.py) |
 | 158 | [Fibonacci Number (LeetCode #509)](https://leetcode.com/problems/fibonacci-number/) | Dynamic Programming | Easy | [2026-12-26-fibonacci-number.py](2026-12-26-fibonacci-number.py) |
 | 159 | [Can Place Flowers (LeetCode #605)](https://leetcode.com/problems/can-place-flowers/) | Greedy | Easy | [2026-12-26-can-place-flowers.py](2026-12-26-can-place-flowers.py) |
+| 160 | [Merge Two Binary Trees (LeetCode #617)](https://leetcode.com/problems/merge-two-binary-trees/) | Tree | Easy | [2026-12-26-merge-two-binary-trees.py](2026-12-26-merge-two-binary-trees.py) |
 
 ## How to run
 
