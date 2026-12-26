@@ -163,6 +163,7 @@ Daily data structures & algorithms practice.
 | 153 | [Intersection of Two Arrays (LeetCode #349)](https://leetcode.com/problems/intersection-of-two-arrays/) | Hash Set | Easy | [2026-12-26-intersection-of-two-arrays.py](2026-12-26-intersection-of-two-arrays.py) |
 | 154 | [Valid Perfect Square (LeetCode #367)](https://leetcode.com/problems/valid-perfect-square/) | Binary Search | Easy | [2026-12-26-valid-perfect-square.py](2026-12-26-valid-perfect-square.py) |
 | 155 | [Sum of Left Leaves (LeetCode #404)](https://leetcode.com/problems/sum-of-left-leaves/) | Tree | Easy | [2026-12-26-sum-of-left-leaves.py](2026-12-26-sum-of-left-leaves.py) |
+| 156 | [Fizz Buzz (LeetCode #412)](https://leetcode.com/problems/fizz-buzz/) | String | Easy | [2026-12-26-fizz-buzz.py](2026-12-26-fizz-buzz.py) |
 
 ## How to run
 
