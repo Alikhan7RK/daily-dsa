@@ -174,6 +174,7 @@ Daily data structures & algorithms practice.
 | 164 | [Zigzag Conversion (LeetCode #6)](https://leetcode.com/problems/zigzag-conversion/) | String | Medium | [2026-12-26-zigzag-conversion.py](2026-12-26-zigzag-conversion.py) |
 | 165 | [Reverse Integer (LeetCode #7)](https://leetcode.com/problems/reverse-integer/) | Math | Medium | [2026-12-26-reverse-integer.py](2026-12-26-reverse-integer.py) |
 | 166 | [String to Integer (atoi) (LeetCode #8)](https://leetcode.com/problems/string-to-integer-atoi/) | String | Medium | [2026-12-26-string-to-integer-atoi.py](2026-12-26-string-to-integer-atoi.py) |
+| 167 | [Integer to Roman (LeetCode #12)](https://leetcode.com/problems/integer-to-roman/) | Greedy | Medium | [2026-12-26-integer-to-roman.py](2026-12-26-integer-to-roman.py) |
 
 ## How to run
 
