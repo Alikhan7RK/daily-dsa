@@ -178,6 +178,7 @@ Daily data structures & algorithms practice.
 | 168 | [3Sum Closest (LeetCode #16)](https://leetcode.com/problems/3sum-closest/) | Two Pointers | Medium | [2026-12-26-3sum-closest.py](2026-12-26-3sum-closest.py) |
 | 169 | [4Sum (LeetCode #18)](https://leetcode.com/problems/4sum/) | Two Pointers | Medium | [2026-12-26-4sum.py](2026-12-26-4sum.py) |
 | 170 | [Swap Nodes in Pairs (LeetCode #24)](https://leetcode.com/problems/swap-nodes-in-pairs/) | Linked List | Medium | [2026-12-26-swap-nodes-in-pairs.py](2026-12-26-swap-nodes-in-pairs.py) |
+| 171 | [Permutations II (LeetCode #47)](https://leetcode.com/problems/permutations-ii/) | Backtracking | Medium | [2026-12-26-permutations-ii.py](2026-12-26-permutations-ii.py) |
 
 ## How to run
 
