@@ -166,6 +166,7 @@ Daily data structures & algorithms practice.
 | 156 | [Fizz Buzz (LeetCode #412)](https://leetcode.com/problems/fizz-buzz/) | String | Easy | [2026-12-26-fizz-buzz.py](2026-12-26-fizz-buzz.py) |
 | 157 | [Third Maximum Number (LeetCode #414)](https://leetcode.com/problems/third-maximum-number/) | Array | Easy | [2026-12-26-third-maximum-number.py](2026-12-26-third-maximum-number.py) |
 | 158 | [Fibonacci Number (LeetCode #509)](https://leetcode.com/problems/fibonacci-number/) | Dynamic Programming | Easy | [2026-12-26-fibonacci-number.py](2026-12-26-fibonacci-number.py) |
+| 159 | [Can Place Flowers (LeetCode #605)](https://leetcode.com/problems/can-place-flowers/) | Greedy | Easy | [2026-12-26-can-place-flowers.py](2026-12-26-can-place-flowers.py) |
 
 ## How to run
 
