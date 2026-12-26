@@ -171,6 +171,7 @@ Daily data structures & algorithms practice.
 | 161 | [Maximum Average Subarray I (LeetCode #643)](https://leetcode.com/problems/maximum-average-subarray-i/) | Sliding Window | Easy | [2026-12-26-maximum-average-subarray-i.py](2026-12-26-maximum-average-subarray-i.py) |
 | 162 | [Find Pivot Index (LeetCode #724)](https://leetcode.com/problems/find-pivot-index/) | Prefix Sums | Easy | [2026-12-26-find-pivot-index.py](2026-12-26-find-pivot-index.py) |
 | 163 | [Running Sum of 1d Array (LeetCode #1480)](https://leetcode.com/problems/running-sum-of-1d-array/) | Prefix Sums | Easy | [2026-12-26-running-sum-of-1d-array.py](2026-12-26-running-sum-of-1d-array.py) |
+| 164 | [Zigzag Conversion (LeetCode #6)](https://leetcode.com/problems/zigzag-conversion/) | String | Medium | [2026-12-26-zigzag-conversion.py](2026-12-26-zigzag-conversion.py) |
 
 ## How to run
 
