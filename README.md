@@ -158,6 +158,7 @@ Daily data structures & algorithms practice.
 | 148 | [Summary Ranges (LeetCode #228)](https://leetcode.com/problems/summary-ranges/) | Array | Easy | [2026-12-26-summary-ranges.py](2026-12-26-summary-ranges.py) |
 | 149 | [Implement Queue using Stacks (LeetCode #232)](https://leetcode.com/problems/implement-queue-using-stacks/) | Stack | Easy | [2026-12-26-implement-queue-using-stacks.py](2026-12-26-implement-queue-using-stacks.py) |
 | 150 | [Binary Tree Paths (LeetCode #257)](https://leetcode.com/problems/binary-tree-paths/) | Tree | Easy | [2026-12-26-binary-tree-paths.py](2026-12-26-binary-tree-paths.py) |
+| 151 | [Ugly Number (LeetCode #263)](https://leetcode.com/problems/ugly-number/) | Math | Easy | [2026-12-26-ugly-number.py](2026-12-26-ugly-number.py) |
 
 ## How to run
 
