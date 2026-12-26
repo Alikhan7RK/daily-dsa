@@ -157,6 +157,7 @@ Daily data structures & algorithms practice.
 | 147 | [Implement Stack using Queues (LeetCode #225)](https://leetcode.com/problems/implement-stack-using-queues/) | Stack | Easy | [2026-12-26-implement-stack-using-queues.py](2026-12-26-implement-stack-using-queues.py) |
 | 148 | [Summary Ranges (LeetCode #228)](https://leetcode.com/problems/summary-ranges/) | Array | Easy | [2026-12-26-summary-ranges.py](2026-12-26-summary-ranges.py) |
 | 149 | [Implement Queue using Stacks (LeetCode #232)](https://leetcode.com/problems/implement-queue-using-stacks/) | Stack | Easy | [2026-12-26-implement-queue-using-stacks.py](2026-12-26-implement-queue-using-stacks.py) |
+| 150 | [Binary Tree Paths (LeetCode #257)](https://leetcode.com/problems/binary-tree-paths/) | Tree | Easy | [2026-12-26-binary-tree-paths.py](2026-12-26-binary-tree-paths.py) |
 
 ## How to run
 
