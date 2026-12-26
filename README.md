@@ -165,6 +165,7 @@ Daily data structures & algorithms practice.
 | 155 | [Sum of Left Leaves (LeetCode #404)](https://leetcode.com/problems/sum-of-left-leaves/) | Tree | Easy | [2026-12-26-sum-of-left-leaves.py](2026-12-26-sum-of-left-leaves.py) |
 | 156 | [Fizz Buzz (LeetCode #412)](https://leetcode.com/problems/fizz-buzz/) | String | Easy | [2026-12-26-fizz-buzz.py](2026-12-26-fizz-buzz.py) |
 | 157 | [Third Maximum Number (LeetCode #414)](https://leetcode.com/problems/third-maximum-number/) | Array | Easy | [2026-12-26-third-maximum-number.py](2026-12-26-third-maximum-number.py) |
+| 158 | [Fibonacci Number (LeetCode #509)](https://leetcode.com/problems/fibonacci-number/) | Dynamic Programming | Easy | [2026-12-26-fibonacci-number.py](2026-12-26-fibonacci-number.py) |
 
 ## How to run
 
