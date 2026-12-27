@@ -195,6 +195,7 @@ Daily data structures & algorithms practice.
 | 185 | [Power of Two (LeetCode #231)](https://leetcode.com/problems/power-of-two/) | Bit Manipulation | Easy | [easy/power-of-two.py](easy/power-of-two.py) |
 | 186 | [Assign Cookies (LeetCode #455)](https://leetcode.com/problems/assign-cookies/) | Greedy | Easy | [easy/assign-cookies.py](easy/assign-cookies.py) |
 | 187 | [Next Greater Element I (LeetCode #496)](https://leetcode.com/problems/next-greater-element-i/) | Monotonic Stack | Easy | [easy/next-greater-element-i.py](easy/next-greater-element-i.py) |
+| 188 | [Valid Palindrome II (LeetCode #680)](https://leetcode.com/problems/valid-palindrome-ii/) | Two Pointers | Easy | [easy/valid-palindrome-ii.py](easy/valid-palindrome-ii.py) |
 
 ## How to run
 
