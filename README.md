@@ -194,6 +194,7 @@ Daily data structures & algorithms practice.
 | 184 | [Intersection of Two Arrays II (LeetCode #350)](https://leetcode.com/problems/intersection-of-two-arrays-ii/) | Hash Map | Easy | [easy/intersection-of-two-arrays-ii.py](easy/intersection-of-two-arrays-ii.py) |
 | 185 | [Power of Two (LeetCode #231)](https://leetcode.com/problems/power-of-two/) | Bit Manipulation | Easy | [easy/power-of-two.py](easy/power-of-two.py) |
 | 186 | [Assign Cookies (LeetCode #455)](https://leetcode.com/problems/assign-cookies/) | Greedy | Easy | [easy/assign-cookies.py](easy/assign-cookies.py) |
+| 187 | [Next Greater Element I (LeetCode #496)](https://leetcode.com/problems/next-greater-element-i/) | Monotonic Stack | Easy | [easy/next-greater-element-i.py](easy/next-greater-element-i.py) |
 
 ## How to run
 
