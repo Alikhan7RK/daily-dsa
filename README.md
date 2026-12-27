@@ -193,6 +193,7 @@ Daily data structures & algorithms practice.
 | 183 | [Coin Change II (LeetCode #518)](https://leetcode.com/problems/coin-change-ii/) | Dynamic Programming | Medium | [2026-12-26-coin-change-ii.py](2026-12-26-coin-change-ii.py) |
 | 184 | [Intersection of Two Arrays II (LeetCode #350)](https://leetcode.com/problems/intersection-of-two-arrays-ii/) | Hash Map | Easy | [easy/intersection-of-two-arrays-ii.py](easy/intersection-of-two-arrays-ii.py) |
 | 185 | [Power of Two (LeetCode #231)](https://leetcode.com/problems/power-of-two/) | Bit Manipulation | Easy | [easy/power-of-two.py](easy/power-of-two.py) |
+| 186 | [Assign Cookies (LeetCode #455)](https://leetcode.com/problems/assign-cookies/) | Greedy | Easy | [easy/assign-cookies.py](easy/assign-cookies.py) |
 
 ## How to run
 
