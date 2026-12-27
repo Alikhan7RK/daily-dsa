@@ -191,6 +191,7 @@ Daily data structures & algorithms practice.
 | 181 | [Reverse Words in a String (LeetCode #151)](https://leetcode.com/problems/reverse-words-in-a-string/) | String | Medium | [2026-12-26-reverse-words-in-a-string.py](2026-12-26-reverse-words-in-a-string.py) |
 | 182 | [Rotate Array (LeetCode #189)](https://leetcode.com/problems/rotate-array/) | Array | Medium | [2026-12-26-rotate-array.py](2026-12-26-rotate-array.py) |
 | 183 | [Coin Change II (LeetCode #518)](https://leetcode.com/problems/coin-change-ii/) | Dynamic Programming | Medium | [2026-12-26-coin-change-ii.py](2026-12-26-coin-change-ii.py) |
+| 184 | [Intersection of Two Arrays II (LeetCode #350)](https://leetcode.com/problems/intersection-of-two-arrays-ii/) | Hash Map | Easy | [easy/intersection-of-two-arrays-ii.py](easy/intersection-of-two-arrays-ii.py) |
 
 ## How to run
 
