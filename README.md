@@ -215,6 +215,7 @@ Daily data structures & algorithms practice.
 | 205 | [Count and Say (LeetCode #38)](https://leetcode.com/problems/count-and-say/) | String | Medium | [medium/count-and-say.py](medium/count-and-say.py) |
 | 206 | [Multiply Strings (LeetCode #43)](https://leetcode.com/problems/multiply-strings/) | Math | Medium | [medium/multiply-strings.py](medium/multiply-strings.py) |
 | 207 | [Simplify Path (LeetCode #71)](https://leetcode.com/problems/simplify-path/) | Stack | Medium | [medium/simplify-path.py](medium/simplify-path.py) |
+| 208 | [Remove Duplicates from Sorted List II (LeetCode #82)](https://leetcode.com/problems/remove-duplicates-from-sorted-list-ii/) | Linked List | Medium | [medium/remove-duplicates-from-sorted-list-ii.py](medium/remove-duplicates-from-sorted-list-ii.py) |
 
 ## How to run
 
