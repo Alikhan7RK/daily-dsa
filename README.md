@@ -198,6 +198,7 @@ Daily data structures & algorithms practice.
 | 188 | [Valid Palindrome II (LeetCode #680)](https://leetcode.com/problems/valid-palindrome-ii/) | Two Pointers | Easy | [easy/valid-palindrome-ii.py](easy/valid-palindrome-ii.py) |
 | 189 | [Backspace String Compare (LeetCode #844)](https://leetcode.com/problems/backspace-string-compare/) | Two Pointers | Easy | [easy/backspace-string-compare.py](easy/backspace-string-compare.py) |
 | 190 | [Pascal's Triangle II (LeetCode #119)](https://leetcode.com/problems/pascals-triangle-ii/) | Array | Easy | [easy/pascals-triangle-ii.py](easy/pascals-triangle-ii.py) |
+| 191 | [Binary Tree Preorder Traversal (LeetCode #144)](https://leetcode.com/problems/binary-tree-preorder-traversal/) | Tree | Easy | [easy/binary-tree-preorder-traversal.py](easy/binary-tree-preorder-traversal.py) |
 
 ## How to run
 
