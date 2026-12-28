@@ -221,6 +221,7 @@ Daily data structures & algorithms practice.
 | 211 | [Flatten Binary Tree to Linked List (LeetCode #114)](https://leetcode.com/problems/flatten-binary-tree-to-linked-list/) | Tree | Medium | [medium/flatten-binary-tree-to-linked-list.py](medium/flatten-binary-tree-to-linked-list.py) |
 | 212 | [Triangle (LeetCode #120)](https://leetcode.com/problems/triangle/) | Dynamic Programming | Medium | [medium/triangle.py](medium/triangle.py) |
 | 213 | [Best Time to Buy and Sell Stock II (LeetCode #122)](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/) | Greedy | Medium | [medium/best-time-to-buy-and-sell-stock-ii.py](medium/best-time-to-buy-and-sell-stock-ii.py) |
+| 214 | [Palindrome Partitioning (LeetCode #131)](https://leetcode.com/problems/palindrome-partitioning/) | Backtracking | Medium | [medium/palindrome-partitioning.py](medium/palindrome-partitioning.py) |
 
 ## How to run
 
