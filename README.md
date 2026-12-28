@@ -200,6 +200,7 @@ Daily data structures & algorithms practice.
 | 190 | [Pascal's Triangle II (LeetCode #119)](https://leetcode.com/problems/pascals-triangle-ii/) | Array | Easy | [easy/pascals-triangle-ii.py](easy/pascals-triangle-ii.py) |
 | 191 | [Binary Tree Preorder Traversal (LeetCode #144)](https://leetcode.com/problems/binary-tree-preorder-traversal/) | Tree | Easy | [easy/binary-tree-preorder-traversal.py](easy/binary-tree-preorder-traversal.py) |
 | 192 | [Binary Tree Postorder Traversal (LeetCode #145)](https://leetcode.com/problems/binary-tree-postorder-traversal/) | Tree | Easy | [easy/binary-tree-postorder-traversal.py](easy/binary-tree-postorder-traversal.py) |
+| 193 | [Add Digits (LeetCode #258)](https://leetcode.com/problems/add-digits/) | Math | Easy | [easy/add-digits.py](easy/add-digits.py) |
 
 ## How to run
 
