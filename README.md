@@ -209,6 +209,7 @@ Daily data structures & algorithms practice.
 | 199 | [Leaf-Similar Trees (LeetCode #872)](https://leetcode.com/problems/leaf-similar-trees/) | Tree | Easy | [easy/leaf-similar-trees.py](easy/leaf-similar-trees.py) |
 | 200 | [Remove All Adjacent Duplicates In String (LeetCode #1047)](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/) | Stack | Easy | [easy/remove-all-adjacent-duplicates-in-string.py](easy/remove-all-adjacent-duplicates-in-string.py) |
 | 201 | [Maximum Number of Balloons (LeetCode #1189)](https://leetcode.com/problems/maximum-number-of-balloons/) | Hash Map | Easy | [easy/maximum-number-of-balloons.py](easy/maximum-number-of-balloons.py) |
+| 202 | [How Many Numbers Are Smaller Than the Current Number (LeetCode #1365)](https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/) | Counting | Easy | [easy/how-many-numbers-are-smaller-than-the-current-number.py](easy/how-many-numbers-are-smaller-than-the-current-number.py) |
 
 ## How to run
 
