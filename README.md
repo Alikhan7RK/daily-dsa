@@ -219,6 +219,7 @@ Daily data structures & algorithms practice.
 | 209 | [Restore IP Addresses (LeetCode #93)](https://leetcode.com/problems/restore-ip-addresses/) | Backtracking | Medium | [medium/restore-ip-addresses.py](medium/restore-ip-addresses.py) |
 | 210 | [Unique Binary Search Trees (LeetCode #96)](https://leetcode.com/problems/unique-binary-search-trees/) | Dynamic Programming | Medium | [medium/unique-binary-search-trees.py](medium/unique-binary-search-trees.py) |
 | 211 | [Flatten Binary Tree to Linked List (LeetCode #114)](https://leetcode.com/problems/flatten-binary-tree-to-linked-list/) | Tree | Medium | [medium/flatten-binary-tree-to-linked-list.py](medium/flatten-binary-tree-to-linked-list.py) |
+| 212 | [Triangle (LeetCode #120)](https://leetcode.com/problems/triangle/) | Dynamic Programming | Medium | [medium/triangle.py](medium/triangle.py) |
 
 ## How to run
 
