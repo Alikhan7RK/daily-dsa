@@ -202,6 +202,7 @@ Daily data structures & algorithms practice.
 | 192 | [Binary Tree Postorder Traversal (LeetCode #145)](https://leetcode.com/problems/binary-tree-postorder-traversal/) | Tree | Easy | [easy/binary-tree-postorder-traversal.py](easy/binary-tree-postorder-traversal.py) |
 | 193 | [Add Digits (LeetCode #258)](https://leetcode.com/problems/add-digits/) | Math | Easy | [easy/add-digits.py](easy/add-digits.py) |
 | 194 | [Power of Four (LeetCode #342)](https://leetcode.com/problems/power-of-four/) | Bit Manipulation | Easy | [easy/power-of-four.py](easy/power-of-four.py) |
+| 195 | [Relative Ranks (LeetCode #506)](https://leetcode.com/problems/relative-ranks/) | Sorting | Easy | [easy/relative-ranks.py](easy/relative-ranks.py) |
 
 ## How to run
 
