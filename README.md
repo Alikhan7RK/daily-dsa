@@ -213,6 +213,7 @@ Daily data structures & algorithms practice.
 | 203 | [Check If Two String Arrays are Equivalent (LeetCode #1662)](https://leetcode.com/problems/check-if-two-string-arrays-are-equivalent/) | String | Easy | [easy/check-if-two-string-arrays-are-equivalent.py](easy/check-if-two-string-arrays-are-equivalent.py) |
 | 204 | [Merge Strings Alternately (LeetCode #1768)](https://leetcode.com/problems/merge-strings-alternately/) | Two Pointers | Easy | [easy/merge-strings-alternately.py](easy/merge-strings-alternately.py) |
 | 205 | [Count and Say (LeetCode #38)](https://leetcode.com/problems/count-and-say/) | String | Medium | [medium/count-and-say.py](medium/count-and-say.py) |
+| 206 | [Multiply Strings (LeetCode #43)](https://leetcode.com/problems/multiply-strings/) | Math | Medium | [medium/multiply-strings.py](medium/multiply-strings.py) |
 
 ## How to run
 
