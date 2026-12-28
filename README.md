@@ -214,6 +214,7 @@ Daily data structures & algorithms practice.
 | 204 | [Merge Strings Alternately (LeetCode #1768)](https://leetcode.com/problems/merge-strings-alternately/) | Two Pointers | Easy | [easy/merge-strings-alternately.py](easy/merge-strings-alternately.py) |
 | 205 | [Count and Say (LeetCode #38)](https://leetcode.com/problems/count-and-say/) | String | Medium | [medium/count-and-say.py](medium/count-and-say.py) |
 | 206 | [Multiply Strings (LeetCode #43)](https://leetcode.com/problems/multiply-strings/) | Math | Medium | [medium/multiply-strings.py](medium/multiply-strings.py) |
+| 207 | [Simplify Path (LeetCode #71)](https://leetcode.com/problems/simplify-path/) | Stack | Medium | [medium/simplify-path.py](medium/simplify-path.py) |
 
 ## How to run
 
