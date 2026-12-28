@@ -206,6 +206,7 @@ Daily data structures & algorithms practice.
 | 196 | [Detect Capital (LeetCode #520)](https://leetcode.com/problems/detect-capital/) | String | Easy | [easy/detect-capital.py](easy/detect-capital.py) |
 | 197 | [Baseball Game (LeetCode #682)](https://leetcode.com/problems/baseball-game/) | Stack | Easy | [easy/baseball-game.py](easy/baseball-game.py) |
 | 198 | [Search in a Binary Search Tree (LeetCode #700)](https://leetcode.com/problems/search-in-a-binary-search-tree/) | Tree | Easy | [easy/search-in-a-binary-search-tree.py](easy/search-in-a-binary-search-tree.py) |
+| 199 | [Leaf-Similar Trees (LeetCode #872)](https://leetcode.com/problems/leaf-similar-trees/) | Tree | Easy | [easy/leaf-similar-trees.py](easy/leaf-similar-trees.py) |
 
 ## How to run
 
