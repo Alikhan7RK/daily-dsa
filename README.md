@@ -204,6 +204,7 @@ Daily data structures & algorithms practice.
 | 194 | [Power of Four (LeetCode #342)](https://leetcode.com/problems/power-of-four/) | Bit Manipulation | Easy | [easy/power-of-four.py](easy/power-of-four.py) |
 | 195 | [Relative Ranks (LeetCode #506)](https://leetcode.com/problems/relative-ranks/) | Sorting | Easy | [easy/relative-ranks.py](easy/relative-ranks.py) |
 | 196 | [Detect Capital (LeetCode #520)](https://leetcode.com/problems/detect-capital/) | String | Easy | [easy/detect-capital.py](easy/detect-capital.py) |
+| 197 | [Baseball Game (LeetCode #682)](https://leetcode.com/problems/baseball-game/) | Stack | Easy | [easy/baseball-game.py](easy/baseball-game.py) |
 
 ## How to run
 
