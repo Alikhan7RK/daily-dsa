@@ -197,6 +197,7 @@ Daily data structures & algorithms practice.
 | 187 | [Next Greater Element I (LeetCode #496)](https://leetcode.com/problems/next-greater-element-i/) | Monotonic Stack | Easy | [easy/next-greater-element-i.py](easy/next-greater-element-i.py) |
 | 188 | [Valid Palindrome II (LeetCode #680)](https://leetcode.com/problems/valid-palindrome-ii/) | Two Pointers | Easy | [easy/valid-palindrome-ii.py](easy/valid-palindrome-ii.py) |
 | 189 | [Backspace String Compare (LeetCode #844)](https://leetcode.com/problems/backspace-string-compare/) | Two Pointers | Easy | [easy/backspace-string-compare.py](easy/backspace-string-compare.py) |
+| 190 | [Pascal's Triangle II (LeetCode #119)](https://leetcode.com/problems/pascals-triangle-ii/) | Array | Easy | [easy/pascals-triangle-ii.py](easy/pascals-triangle-ii.py) |
 
 ## How to run
 
