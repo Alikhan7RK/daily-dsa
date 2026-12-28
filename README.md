@@ -230,6 +230,7 @@ Daily data structures & algorithms practice.
 | 220 | [Majority Element II (LeetCode #229)](https://leetcode.com/problems/majority-element-ii/) | Array | Medium | [medium/majority-element-ii.py](medium/majority-element-ii.py) |
 | 221 | [Search a 2D Matrix II (LeetCode #240)](https://leetcode.com/problems/search-a-2d-matrix-ii/) | Matrix | Medium | [medium/search-a-2d-matrix-ii.py](medium/search-a-2d-matrix-ii.py) |
 | 222 | [H-Index (LeetCode #274)](https://leetcode.com/problems/h-index/) | Counting | Medium | [medium/h-index.py](medium/h-index.py) |
+| 223 | [Game of Life (LeetCode #289)](https://leetcode.com/problems/game-of-life/) | Matrix | Medium | [medium/game-of-life.py](medium/game-of-life.py) |
 
 ## How to run
 
