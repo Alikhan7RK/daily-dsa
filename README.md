@@ -227,6 +227,7 @@ Daily data structures & algorithms practice.
 | 217 | [Largest Number (LeetCode #179)](https://leetcode.com/problems/largest-number/) | Sorting | Medium | [medium/largest-number.py](medium/largest-number.py) |
 | 218 | [Combination Sum III (LeetCode #216)](https://leetcode.com/problems/combination-sum-iii/) | Backtracking | Medium | [medium/combination-sum-iii.py](medium/combination-sum-iii.py) |
 | 219 | [Maximal Square (LeetCode #221)](https://leetcode.com/problems/maximal-square/) | Dynamic Programming | Medium | [medium/maximal-square.py](medium/maximal-square.py) |
+| 220 | [Majority Element II (LeetCode #229)](https://leetcode.com/problems/majority-element-ii/) | Array | Medium | [medium/majority-element-ii.py](medium/majority-element-ii.py) |
 
 ## How to run
 
