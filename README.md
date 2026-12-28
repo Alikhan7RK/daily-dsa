@@ -207,6 +207,7 @@ Daily data structures & algorithms practice.
 | 197 | [Baseball Game (LeetCode #682)](https://leetcode.com/problems/baseball-game/) | Stack | Easy | [easy/baseball-game.py](easy/baseball-game.py) |
 | 198 | [Search in a Binary Search Tree (LeetCode #700)](https://leetcode.com/problems/search-in-a-binary-search-tree/) | Tree | Easy | [easy/search-in-a-binary-search-tree.py](easy/search-in-a-binary-search-tree.py) |
 | 199 | [Leaf-Similar Trees (LeetCode #872)](https://leetcode.com/problems/leaf-similar-trees/) | Tree | Easy | [easy/leaf-similar-trees.py](easy/leaf-similar-trees.py) |
+| 200 | [Remove All Adjacent Duplicates In String (LeetCode #1047)](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/) | Stack | Easy | [easy/remove-all-adjacent-duplicates-in-string.py](easy/remove-all-adjacent-duplicates-in-string.py) |
 
 ## How to run
 
