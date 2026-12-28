@@ -211,6 +211,7 @@ Daily data structures & algorithms practice.
 | 201 | [Maximum Number of Balloons (LeetCode #1189)](https://leetcode.com/problems/maximum-number-of-balloons/) | Hash Map | Easy | [easy/maximum-number-of-balloons.py](easy/maximum-number-of-balloons.py) |
 | 202 | [How Many Numbers Are Smaller Than the Current Number (LeetCode #1365)](https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/) | Counting | Easy | [easy/how-many-numbers-are-smaller-than-the-current-number.py](easy/how-many-numbers-are-smaller-than-the-current-number.py) |
 | 203 | [Check If Two String Arrays are Equivalent (LeetCode #1662)](https://leetcode.com/problems/check-if-two-string-arrays-are-equivalent/) | String | Easy | [easy/check-if-two-string-arrays-are-equivalent.py](easy/check-if-two-string-arrays-are-equivalent.py) |
+| 204 | [Merge Strings Alternately (LeetCode #1768)](https://leetcode.com/problems/merge-strings-alternately/) | Two Pointers | Easy | [easy/merge-strings-alternately.py](easy/merge-strings-alternately.py) |
 
 ## How to run
 
