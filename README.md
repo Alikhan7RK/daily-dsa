@@ -266,6 +266,7 @@ Daily data structures & algorithms practice.
 | 256 | [4Sum II (LeetCode #454)](https://leetcode.com/problems/4sum-ii/) | Hash Map | Medium | [medium/4sum-ii.py](medium/4sum-ii.py) |
 | 257 | [Target Sum (LeetCode #494)](https://leetcode.com/problems/target-sum/) | Dynamic Programming | Medium | [medium/target-sum.py](medium/target-sum.py) |
 | 258 | [Contiguous Array (LeetCode #525)](https://leetcode.com/problems/contiguous-array/) | Prefix Sums | Medium | [medium/contiguous-array.py](medium/contiguous-array.py) |
+| 259 | [Single Element in a Sorted Array (LeetCode #540)](https://leetcode.com/problems/single-element-in-a-sorted-array/) | Binary Search | Medium | [medium/single-element-in-a-sorted-array.py](medium/single-element-in-a-sorted-array.py) |
 
 ## How to run
 
