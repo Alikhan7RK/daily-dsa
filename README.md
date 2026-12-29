@@ -256,6 +256,7 @@ Daily data structures & algorithms practice.
 | 246 | [Single Number III (LeetCode #260)](https://leetcode.com/problems/single-number-iii/) | Bit Manipulation | Medium | [medium/single-number-iii.py](medium/single-number-iii.py) |
 | 247 | [Ugly Number II (LeetCode #264)](https://leetcode.com/problems/ugly-number-ii/) | Dynamic Programming | Medium | [medium/ugly-number-ii.py](medium/ugly-number-ii.py) |
 | 248 | [Bulls and Cows (LeetCode #299)](https://leetcode.com/problems/bulls-and-cows/) | Hash Map | Medium | [medium/bulls-and-cows.py](medium/bulls-and-cows.py) |
+| 249 | [Range Sum Query 2D - Immutable (LeetCode #304)](https://leetcode.com/problems/range-sum-query-2d-immutable/) | Prefix Sums | Medium | [medium/range-sum-query-2d-immutable.py](medium/range-sum-query-2d-immutable.py) |
 
 ## How to run
 
