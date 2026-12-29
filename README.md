@@ -258,6 +258,7 @@ Daily data structures & algorithms practice.
 | 248 | [Bulls and Cows (LeetCode #299)](https://leetcode.com/problems/bulls-and-cows/) | Hash Map | Medium | [medium/bulls-and-cows.py](medium/bulls-and-cows.py) |
 | 249 | [Range Sum Query 2D - Immutable (LeetCode #304)](https://leetcode.com/problems/range-sum-query-2d-immutable/) | Prefix Sums | Medium | [medium/range-sum-query-2d-immutable.py](medium/range-sum-query-2d-immutable.py) |
 | 250 | [Best Time to Buy and Sell Stock with Cooldown (LeetCode #309)](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/) | Dynamic Programming | Medium | [medium/best-time-to-buy-and-sell-stock-with-cooldown.py](medium/best-time-to-buy-and-sell-stock-with-cooldown.py) |
+| 251 | [Odd Even Linked List (LeetCode #328)](https://leetcode.com/problems/odd-even-linked-list/) | Linked List | Medium | [medium/odd-even-linked-list.py](medium/odd-even-linked-list.py) |
 
 ## How to run
 
