@@ -257,6 +257,7 @@ Daily data structures & algorithms practice.
 | 247 | [Ugly Number II (LeetCode #264)](https://leetcode.com/problems/ugly-number-ii/) | Dynamic Programming | Medium | [medium/ugly-number-ii.py](medium/ugly-number-ii.py) |
 | 248 | [Bulls and Cows (LeetCode #299)](https://leetcode.com/problems/bulls-and-cows/) | Hash Map | Medium | [medium/bulls-and-cows.py](medium/bulls-and-cows.py) |
 | 249 | [Range Sum Query 2D - Immutable (LeetCode #304)](https://leetcode.com/problems/range-sum-query-2d-immutable/) | Prefix Sums | Medium | [medium/range-sum-query-2d-immutable.py](medium/range-sum-query-2d-immutable.py) |
+| 250 | [Best Time to Buy and Sell Stock with Cooldown (LeetCode #309)](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/) | Dynamic Programming | Medium | [medium/best-time-to-buy-and-sell-stock-with-cooldown.py](medium/best-time-to-buy-and-sell-stock-with-cooldown.py) |
 
 ## How to run
 
