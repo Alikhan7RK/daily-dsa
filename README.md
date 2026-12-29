@@ -254,6 +254,7 @@ Daily data structures & algorithms practice.
 | 244 | [Binary Search Tree Iterator (LeetCode #173)](https://leetcode.com/problems/binary-search-tree-iterator/) | Tree | Medium | [medium/binary-search-tree-iterator.py](medium/binary-search-tree-iterator.py) |
 | 245 | [Basic Calculator II (LeetCode #227)](https://leetcode.com/problems/basic-calculator-ii/) | Stack | Medium | [medium/basic-calculator-ii.py](medium/basic-calculator-ii.py) |
 | 246 | [Single Number III (LeetCode #260)](https://leetcode.com/problems/single-number-iii/) | Bit Manipulation | Medium | [medium/single-number-iii.py](medium/single-number-iii.py) |
+| 247 | [Ugly Number II (LeetCode #264)](https://leetcode.com/problems/ugly-number-ii/) | Dynamic Programming | Medium | [medium/ugly-number-ii.py](medium/ugly-number-ii.py) |
 
 ## How to run
 
