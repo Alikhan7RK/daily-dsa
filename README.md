@@ -244,6 +244,7 @@ Daily data structures & algorithms practice.
 | 234 | [Kids With the Greatest Number of Candies (LeetCode #1431)](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/) | Array | Easy | [easy/kids-with-the-greatest-number-of-candies.py](easy/kids-with-the-greatest-number-of-candies.py) |
 | 235 | [Final Prices With a Special Discount in a Shop (LeetCode #1475)](https://leetcode.com/problems/final-prices-with-a-special-discount-in-a-shop/) | Monotonic Stack | Easy | [easy/final-prices-with-a-special-discount-in-a-shop.py](easy/final-prices-with-a-special-discount-in-a-shop.py) |
 | 236 | [Matrix Diagonal Sum (LeetCode #1572)](https://leetcode.com/problems/matrix-diagonal-sum/) | Matrix | Easy | [easy/matrix-diagonal-sum.py](easy/matrix-diagonal-sum.py) |
+| 237 | [Determine if String Halves Are Alike (LeetCode #1704)](https://leetcode.com/problems/determine-if-string-halves-are-alike/) | String | Easy | [easy/determine-if-string-halves-are-alike.py](easy/determine-if-string-halves-are-alike.py) |
 
 ## How to run
 
