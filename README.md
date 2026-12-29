@@ -252,6 +252,7 @@ Daily data structures & algorithms practice.
 | 242 | [Copy List with Random Pointer (LeetCode #138)](https://leetcode.com/problems/copy-list-with-random-pointer/) | Linked List | Medium | [medium/copy-list-with-random-pointer.py](medium/copy-list-with-random-pointer.py) |
 | 243 | [Compare Version Numbers (LeetCode #165)](https://leetcode.com/problems/compare-version-numbers/) | String | Medium | [medium/compare-version-numbers.py](medium/compare-version-numbers.py) |
 | 244 | [Binary Search Tree Iterator (LeetCode #173)](https://leetcode.com/problems/binary-search-tree-iterator/) | Tree | Medium | [medium/binary-search-tree-iterator.py](medium/binary-search-tree-iterator.py) |
+| 245 | [Basic Calculator II (LeetCode #227)](https://leetcode.com/problems/basic-calculator-ii/) | Stack | Medium | [medium/basic-calculator-ii.py](medium/basic-calculator-ii.py) |
 
 ## How to run
 
