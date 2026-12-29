@@ -242,6 +242,7 @@ Daily data structures & algorithms practice.
 | 232 | [Maximum 69 Number (LeetCode #1323)](https://leetcode.com/problems/maximum-69-number/) | Greedy | Easy | [easy/maximum-69-number.py](easy/maximum-69-number.py) |
 | 233 | [Check If N and Its Double Exist (LeetCode #1346)](https://leetcode.com/problems/check-if-n-and-its-double-exist/) | Hash Set | Easy | [easy/check-if-n-and-its-double-exist.py](easy/check-if-n-and-its-double-exist.py) |
 | 234 | [Kids With the Greatest Number of Candies (LeetCode #1431)](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/) | Array | Easy | [easy/kids-with-the-greatest-number-of-candies.py](easy/kids-with-the-greatest-number-of-candies.py) |
+| 235 | [Final Prices With a Special Discount in a Shop (LeetCode #1475)](https://leetcode.com/problems/final-prices-with-a-special-discount-in-a-shop/) | Monotonic Stack | Easy | [easy/final-prices-with-a-special-discount-in-a-shop.py](easy/final-prices-with-a-special-discount-in-a-shop.py) |
 
 ## How to run
 
