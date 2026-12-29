@@ -249,6 +249,7 @@ Daily data structures & algorithms practice.
 | 239 | [Find First Palindromic String in the Array (LeetCode #2108)](https://leetcode.com/problems/find-first-palindromic-string-in-the-array/) | Two Pointers | Easy | [easy/find-first-palindromic-string-in-the-array.py](easy/find-first-palindromic-string-in-the-array.py) |
 | 240 | [Convert Sorted List to Binary Search Tree (LeetCode #109)](https://leetcode.com/problems/convert-sorted-list-to-binary-search-tree/) | Tree | Medium | [medium/convert-sorted-list-to-binary-search-tree.py](medium/convert-sorted-list-to-binary-search-tree.py) |
 | 241 | [Single Number II (LeetCode #137)](https://leetcode.com/problems/single-number-ii/) | Bit Manipulation | Medium | [medium/single-number-ii.py](medium/single-number-ii.py) |
+| 242 | [Copy List with Random Pointer (LeetCode #138)](https://leetcode.com/problems/copy-list-with-random-pointer/) | Linked List | Medium | [medium/copy-list-with-random-pointer.py](medium/copy-list-with-random-pointer.py) |
 
 ## How to run
 
