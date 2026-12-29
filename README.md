@@ -233,6 +233,7 @@ Daily data structures & algorithms practice.
 | 223 | [Game of Life (LeetCode #289)](https://leetcode.com/problems/game-of-life/) | Matrix | Medium | [medium/game-of-life.py](medium/game-of-life.py) |
 | 224 | [Asteroid Collision (LeetCode #735)](https://leetcode.com/problems/asteroid-collision/) | Stack | Medium | [medium/asteroid-collision.py](medium/asteroid-collision.py) |
 | 225 | [Repeated Substring Pattern (LeetCode #459)](https://leetcode.com/problems/repeated-substring-pattern/) | String | Easy | [easy/repeated-substring-pattern.py](easy/repeated-substring-pattern.py) |
+| 226 | [Minimum Absolute Difference in BST (LeetCode #530)](https://leetcode.com/problems/minimum-absolute-difference-in-bst/) | Tree | Easy | [easy/minimum-absolute-difference-in-bst.py](easy/minimum-absolute-difference-in-bst.py) |
 
 ## How to run
 
