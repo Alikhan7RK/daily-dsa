@@ -262,6 +262,7 @@ Daily data structures & algorithms practice.
 | 252 | [Remove K Digits (LeetCode #402)](https://leetcode.com/problems/remove-k-digits/) | Monotonic Stack | Medium | [medium/remove-k-digits.py](medium/remove-k-digits.py) |
 | 253 | [Add Two Numbers II (LeetCode #445)](https://leetcode.com/problems/add-two-numbers-ii/) | Linked List | Medium | [medium/add-two-numbers-ii.py](medium/add-two-numbers-ii.py) |
 | 254 | [Sort Characters By Frequency (LeetCode #451)](https://leetcode.com/problems/sort-characters-by-frequency/) | Hash Map | Medium | [medium/sort-characters-by-frequency.py](medium/sort-characters-by-frequency.py) |
+| 255 | [Minimum Number of Arrows to Burst Balloons (LeetCode #452)](https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/) | Intervals | Medium | [medium/minimum-number-of-arrows-to-burst-balloons.py](medium/minimum-number-of-arrows-to-burst-balloons.py) |
 
 ## How to run
 
