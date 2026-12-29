@@ -232,6 +232,7 @@ Daily data structures & algorithms practice.
 | 222 | [H-Index (LeetCode #274)](https://leetcode.com/problems/h-index/) | Counting | Medium | [medium/h-index.py](medium/h-index.py) |
 | 223 | [Game of Life (LeetCode #289)](https://leetcode.com/problems/game-of-life/) | Matrix | Medium | [medium/game-of-life.py](medium/game-of-life.py) |
 | 224 | [Asteroid Collision (LeetCode #735)](https://leetcode.com/problems/asteroid-collision/) | Stack | Medium | [medium/asteroid-collision.py](medium/asteroid-collision.py) |
+| 225 | [Repeated Substring Pattern (LeetCode #459)](https://leetcode.com/problems/repeated-substring-pattern/) | String | Easy | [easy/repeated-substring-pattern.py](easy/repeated-substring-pattern.py) |
 
 ## How to run
 
