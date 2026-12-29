@@ -237,6 +237,7 @@ Daily data structures & algorithms practice.
 | 227 | [Binary Tree Tilt (LeetCode #563)](https://leetcode.com/problems/binary-tree-tilt/) | Tree | Easy | [easy/binary-tree-tilt.py](easy/binary-tree-tilt.py) |
 | 228 | [Increasing Order Search Tree (LeetCode #897)](https://leetcode.com/problems/increasing-order-search-tree/) | Tree | Easy | [easy/increasing-order-search-tree.py](easy/increasing-order-search-tree.py) |
 | 229 | [Find Common Characters (LeetCode #1002)](https://leetcode.com/problems/find-common-characters/) | Hash Map | Easy | [easy/find-common-characters.py](easy/find-common-characters.py) |
+| 230 | [Unique Number of Occurrences (LeetCode #1207)](https://leetcode.com/problems/unique-number-of-occurrences/) | Hash Map | Easy | [easy/unique-number-of-occurrences.py](easy/unique-number-of-occurrences.py) |
 
 ## How to run
 
