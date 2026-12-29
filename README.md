@@ -265,6 +265,7 @@ Daily data structures & algorithms practice.
 | 255 | [Minimum Number of Arrows to Burst Balloons (LeetCode #452)](https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/) | Intervals | Medium | [medium/minimum-number-of-arrows-to-burst-balloons.py](medium/minimum-number-of-arrows-to-burst-balloons.py) |
 | 256 | [4Sum II (LeetCode #454)](https://leetcode.com/problems/4sum-ii/) | Hash Map | Medium | [medium/4sum-ii.py](medium/4sum-ii.py) |
 | 257 | [Target Sum (LeetCode #494)](https://leetcode.com/problems/target-sum/) | Dynamic Programming | Medium | [medium/target-sum.py](medium/target-sum.py) |
+| 258 | [Contiguous Array (LeetCode #525)](https://leetcode.com/problems/contiguous-array/) | Prefix Sums | Medium | [medium/contiguous-array.py](medium/contiguous-array.py) |
 
 ## How to run
 
