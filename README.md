@@ -238,6 +238,7 @@ Daily data structures & algorithms practice.
 | 228 | [Increasing Order Search Tree (LeetCode #897)](https://leetcode.com/problems/increasing-order-search-tree/) | Tree | Easy | [easy/increasing-order-search-tree.py](easy/increasing-order-search-tree.py) |
 | 229 | [Find Common Characters (LeetCode #1002)](https://leetcode.com/problems/find-common-characters/) | Hash Map | Easy | [easy/find-common-characters.py](easy/find-common-characters.py) |
 | 230 | [Unique Number of Occurrences (LeetCode #1207)](https://leetcode.com/problems/unique-number-of-occurrences/) | Hash Map | Easy | [easy/unique-number-of-occurrences.py](easy/unique-number-of-occurrences.py) |
+| 231 | [Replace Elements with Greatest Element on Right Side (LeetCode #1299)](https://leetcode.com/problems/replace-elements-with-greatest-element-on-right-side/) | Array | Easy | [easy/replace-elements-with-greatest-element-on-right-side.py](easy/replace-elements-with-greatest-element-on-right-side.py) |
 
 ## How to run
 
