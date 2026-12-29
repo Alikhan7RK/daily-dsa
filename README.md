@@ -241,6 +241,7 @@ Daily data structures & algorithms practice.
 | 231 | [Replace Elements with Greatest Element on Right Side (LeetCode #1299)](https://leetcode.com/problems/replace-elements-with-greatest-element-on-right-side/) | Array | Easy | [easy/replace-elements-with-greatest-element-on-right-side.py](easy/replace-elements-with-greatest-element-on-right-side.py) |
 | 232 | [Maximum 69 Number (LeetCode #1323)](https://leetcode.com/problems/maximum-69-number/) | Greedy | Easy | [easy/maximum-69-number.py](easy/maximum-69-number.py) |
 | 233 | [Check If N and Its Double Exist (LeetCode #1346)](https://leetcode.com/problems/check-if-n-and-its-double-exist/) | Hash Set | Easy | [easy/check-if-n-and-its-double-exist.py](easy/check-if-n-and-its-double-exist.py) |
+| 234 | [Kids With the Greatest Number of Candies (LeetCode #1431)](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/) | Array | Easy | [easy/kids-with-the-greatest-number-of-candies.py](easy/kids-with-the-greatest-number-of-candies.py) |
 
 ## How to run
 
