@@ -251,6 +251,7 @@ Daily data structures & algorithms practice.
 | 241 | [Single Number II (LeetCode #137)](https://leetcode.com/problems/single-number-ii/) | Bit Manipulation | Medium | [medium/single-number-ii.py](medium/single-number-ii.py) |
 | 242 | [Copy List with Random Pointer (LeetCode #138)](https://leetcode.com/problems/copy-list-with-random-pointer/) | Linked List | Medium | [medium/copy-list-with-random-pointer.py](medium/copy-list-with-random-pointer.py) |
 | 243 | [Compare Version Numbers (LeetCode #165)](https://leetcode.com/problems/compare-version-numbers/) | String | Medium | [medium/compare-version-numbers.py](medium/compare-version-numbers.py) |
+| 244 | [Binary Search Tree Iterator (LeetCode #173)](https://leetcode.com/problems/binary-search-tree-iterator/) | Tree | Medium | [medium/binary-search-tree-iterator.py](medium/binary-search-tree-iterator.py) |
 
 ## How to run
 
