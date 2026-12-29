@@ -246,6 +246,7 @@ Daily data structures & algorithms practice.
 | 236 | [Matrix Diagonal Sum (LeetCode #1572)](https://leetcode.com/problems/matrix-diagonal-sum/) | Matrix | Easy | [easy/matrix-diagonal-sum.py](easy/matrix-diagonal-sum.py) |
 | 237 | [Determine if String Halves Are Alike (LeetCode #1704)](https://leetcode.com/problems/determine-if-string-halves-are-alike/) | String | Easy | [easy/determine-if-string-halves-are-alike.py](easy/determine-if-string-halves-are-alike.py) |
 | 238 | [Check if the Sentence Is Pangram (LeetCode #1832)](https://leetcode.com/problems/check-if-the-sentence-is-pangram/) | Hash Set | Easy | [easy/check-if-the-sentence-is-pangram.py](easy/check-if-the-sentence-is-pangram.py) |
+| 239 | [Find First Palindromic String in the Array (LeetCode #2108)](https://leetcode.com/problems/find-first-palindromic-string-in-the-array/) | Two Pointers | Easy | [easy/find-first-palindromic-string-in-the-array.py](easy/find-first-palindromic-string-in-the-array.py) |
 
 ## How to run
 
