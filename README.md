@@ -277,6 +277,7 @@ Daily data structures & algorithms practice.
 | 267 | [Set Mismatch (LeetCode #645)](https://leetcode.com/problems/set-mismatch/) | Math | Easy | [easy/set-mismatch.py](easy/set-mismatch.py) |
 | 268 | [Robot Return to Origin (LeetCode #657)](https://leetcode.com/problems/robot-return-to-origin/) | String | Easy | [easy/robot-return-to-origin.py](easy/robot-return-to-origin.py) |
 | 269 | [Binary Number with Alternating Bits (LeetCode #693)](https://leetcode.com/problems/binary-number-with-alternating-bits/) | Bit Manipulation | Easy | [easy/binary-number-with-alternating-bits.py](easy/binary-number-with-alternating-bits.py) |
+| 270 | [Jewels and Stones (LeetCode #771)](https://leetcode.com/problems/jewels-and-stones/) | Hash Set | Easy | [easy/jewels-and-stones.py](easy/jewels-and-stones.py) |
 
 ## How to run
 
