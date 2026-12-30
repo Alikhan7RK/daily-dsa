@@ -282,6 +282,7 @@ Daily data structures & algorithms practice.
 | 272 | [Buddy Strings (LeetCode #859)](https://leetcode.com/problems/buddy-strings/) | String | Easy | [easy/buddy-strings.py](easy/buddy-strings.py) |
 | 273 | [Sort Array By Parity (LeetCode #905)](https://leetcode.com/problems/sort-array-by-parity/) | Two Pointers | Easy | [easy/sort-array-by-parity.py](easy/sort-array-by-parity.py) |
 | 274 | [Reverse Only Letters (LeetCode #917)](https://leetcode.com/problems/reverse-only-letters/) | Two Pointers | Easy | [easy/reverse-only-letters.py](easy/reverse-only-letters.py) |
+| 275 | [Course Schedule II (LeetCode #210)](https://leetcode.com/problems/course-schedule-ii/) | Graph | Medium | [medium/course-schedule-ii.py](medium/course-schedule-ii.py) |
 
 ## How to run
 
