@@ -283,6 +283,7 @@ Daily data structures & algorithms practice.
 | 273 | [Sort Array By Parity (LeetCode #905)](https://leetcode.com/problems/sort-array-by-parity/) | Two Pointers | Easy | [easy/sort-array-by-parity.py](easy/sort-array-by-parity.py) |
 | 274 | [Reverse Only Letters (LeetCode #917)](https://leetcode.com/problems/reverse-only-letters/) | Two Pointers | Easy | [easy/reverse-only-letters.py](easy/reverse-only-letters.py) |
 | 275 | [Course Schedule II (LeetCode #210)](https://leetcode.com/problems/course-schedule-ii/) | Graph | Medium | [medium/course-schedule-ii.py](medium/course-schedule-ii.py) |
+| 276 | [Design Add and Search Words Data Structure (LeetCode #211)](https://leetcode.com/problems/design-add-and-search-words-data-structure/) | Trie | Medium | [medium/design-add-and-search-words-data-structure.py](medium/design-add-and-search-words-data-structure.py) |
 
 ## How to run
 
