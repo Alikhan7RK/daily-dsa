@@ -278,6 +278,7 @@ Daily data structures & algorithms practice.
 | 268 | [Robot Return to Origin (LeetCode #657)](https://leetcode.com/problems/robot-return-to-origin/) | String | Easy | [easy/robot-return-to-origin.py](easy/robot-return-to-origin.py) |
 | 269 | [Binary Number with Alternating Bits (LeetCode #693)](https://leetcode.com/problems/binary-number-with-alternating-bits/) | Bit Manipulation | Easy | [easy/binary-number-with-alternating-bits.py](easy/binary-number-with-alternating-bits.py) |
 | 270 | [Jewels and Stones (LeetCode #771)](https://leetcode.com/problems/jewels-and-stones/) | Hash Set | Easy | [easy/jewels-and-stones.py](easy/jewels-and-stones.py) |
+| 271 | [Shortest Distance to a Character (LeetCode #821)](https://leetcode.com/problems/shortest-distance-to-a-character/) | Array | Easy | [easy/shortest-distance-to-a-character.py](easy/shortest-distance-to-a-character.py) |
 
 ## How to run
 
