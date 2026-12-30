@@ -287,6 +287,7 @@ Daily data structures & algorithms practice.
 | 277 | [Bulb Switcher (LeetCode #319)](https://leetcode.com/problems/bulb-switcher/) | Math | Medium | [medium/bulb-switcher.py](medium/bulb-switcher.py) |
 | 278 | [House Robber III (LeetCode #337)](https://leetcode.com/problems/house-robber-iii/) | Dynamic Programming | Medium | [medium/house-robber-iii.py](medium/house-robber-iii.py) |
 | 279 | [Integer Break (LeetCode #343)](https://leetcode.com/problems/integer-break/) | Math | Medium | [medium/integer-break.py](medium/integer-break.py) |
+| 280 | [Count Numbers with Unique Digits (LeetCode #357)](https://leetcode.com/problems/count-numbers-with-unique-digits/) | Math | Medium | [medium/count-numbers-with-unique-digits.py](medium/count-numbers-with-unique-digits.py) |
 
 ## How to run
 
