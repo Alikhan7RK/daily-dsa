@@ -279,6 +279,7 @@ Daily data structures & algorithms practice.
 | 269 | [Binary Number with Alternating Bits (LeetCode #693)](https://leetcode.com/problems/binary-number-with-alternating-bits/) | Bit Manipulation | Easy | [easy/binary-number-with-alternating-bits.py](easy/binary-number-with-alternating-bits.py) |
 | 270 | [Jewels and Stones (LeetCode #771)](https://leetcode.com/problems/jewels-and-stones/) | Hash Set | Easy | [easy/jewels-and-stones.py](easy/jewels-and-stones.py) |
 | 271 | [Shortest Distance to a Character (LeetCode #821)](https://leetcode.com/problems/shortest-distance-to-a-character/) | Array | Easy | [easy/shortest-distance-to-a-character.py](easy/shortest-distance-to-a-character.py) |
+| 272 | [Buddy Strings (LeetCode #859)](https://leetcode.com/problems/buddy-strings/) | String | Easy | [easy/buddy-strings.py](easy/buddy-strings.py) |
 
 ## How to run
 
