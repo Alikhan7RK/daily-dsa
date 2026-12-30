@@ -299,6 +299,7 @@ Daily data structures & algorithms practice.
 | 289 | [Queue Reconstruction by Height (LeetCode #406)](https://leetcode.com/problems/queue-reconstruction-by-height/) | Greedy | Medium | [medium/queue-reconstruction-by-height.py](medium/queue-reconstruction-by-height.py) |
 | 290 | [Arithmetic Slices (LeetCode #413)](https://leetcode.com/problems/arithmetic-slices/) | Dynamic Programming | Medium | [medium/arithmetic-slices.py](medium/arithmetic-slices.py) |
 | 291 | [Pacific Atlantic Water Flow (LeetCode #417)](https://leetcode.com/problems/pacific-atlantic-water-flow/) | Graph | Medium | [medium/pacific-atlantic-water-flow.py](medium/pacific-atlantic-water-flow.py) |
+| 292 | [Find All Duplicates in an Array (LeetCode #442)](https://leetcode.com/problems/find-all-duplicates-in-an-array/) | Array | Medium | [medium/find-all-duplicates-in-an-array.py](medium/find-all-duplicates-in-an-array.py) |
 
 ## How to run
 
