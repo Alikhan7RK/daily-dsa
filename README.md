@@ -290,6 +290,7 @@ Daily data structures & algorithms practice.
 | 280 | [Count Numbers with Unique Digits (LeetCode #357)](https://leetcode.com/problems/count-numbers-with-unique-digits/) | Math | Medium | [medium/count-numbers-with-unique-digits.py](medium/count-numbers-with-unique-digits.py) |
 | 281 | [Sum of Two Integers (LeetCode #371)](https://leetcode.com/problems/sum-of-two-integers/) | Bit Manipulation | Medium | [medium/sum-of-two-integers.py](medium/sum-of-two-integers.py) |
 | 282 | [Find K Pairs with Smallest Sums (LeetCode #373)](https://leetcode.com/problems/find-k-pairs-with-smallest-sums/) | Heap | Medium | [medium/find-k-pairs-with-smallest-sums.py](medium/find-k-pairs-with-smallest-sums.py) |
+| 283 | [Wiggle Subsequence (LeetCode #376)](https://leetcode.com/problems/wiggle-subsequence/) | Greedy | Medium | [medium/wiggle-subsequence.py](medium/wiggle-subsequence.py) |
 
 ## How to run
 
