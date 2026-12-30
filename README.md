@@ -297,6 +297,7 @@ Daily data structures & algorithms practice.
 | 287 | [Decode String (LeetCode #394)](https://leetcode.com/problems/decode-string/) | Stack | Medium | [medium/decode-string.py](medium/decode-string.py) |
 | 288 | [Evaluate Division (LeetCode #399)](https://leetcode.com/problems/evaluate-division/) | Graph | Medium | [medium/evaluate-division.py](medium/evaluate-division.py) |
 | 289 | [Queue Reconstruction by Height (LeetCode #406)](https://leetcode.com/problems/queue-reconstruction-by-height/) | Greedy | Medium | [medium/queue-reconstruction-by-height.py](medium/queue-reconstruction-by-height.py) |
+| 290 | [Arithmetic Slices (LeetCode #413)](https://leetcode.com/problems/arithmetic-slices/) | Dynamic Programming | Medium | [medium/arithmetic-slices.py](medium/arithmetic-slices.py) |
 
 ## How to run
 
