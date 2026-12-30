@@ -296,6 +296,7 @@ Daily data structures & algorithms practice.
 | 286 | [Lexicographical Numbers (LeetCode #386)](https://leetcode.com/problems/lexicographical-numbers/) | Math | Medium | [medium/lexicographical-numbers.py](medium/lexicographical-numbers.py) |
 | 287 | [Decode String (LeetCode #394)](https://leetcode.com/problems/decode-string/) | Stack | Medium | [medium/decode-string.py](medium/decode-string.py) |
 | 288 | [Evaluate Division (LeetCode #399)](https://leetcode.com/problems/evaluate-division/) | Graph | Medium | [medium/evaluate-division.py](medium/evaluate-division.py) |
+| 289 | [Queue Reconstruction by Height (LeetCode #406)](https://leetcode.com/problems/queue-reconstruction-by-height/) | Greedy | Medium | [medium/queue-reconstruction-by-height.py](medium/queue-reconstruction-by-height.py) |
 
 ## How to run
 
