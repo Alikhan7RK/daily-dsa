@@ -276,6 +276,7 @@ Daily data structures & algorithms practice.
 | 266 | [Reverse Words in a String III (LeetCode #557)](https://leetcode.com/problems/reverse-words-in-a-string-iii/) | String | Easy | [easy/reverse-words-in-a-string-iii.py](easy/reverse-words-in-a-string-iii.py) |
 | 267 | [Set Mismatch (LeetCode #645)](https://leetcode.com/problems/set-mismatch/) | Math | Easy | [easy/set-mismatch.py](easy/set-mismatch.py) |
 | 268 | [Robot Return to Origin (LeetCode #657)](https://leetcode.com/problems/robot-return-to-origin/) | String | Easy | [easy/robot-return-to-origin.py](easy/robot-return-to-origin.py) |
+| 269 | [Binary Number with Alternating Bits (LeetCode #693)](https://leetcode.com/problems/binary-number-with-alternating-bits/) | Bit Manipulation | Easy | [easy/binary-number-with-alternating-bits.py](easy/binary-number-with-alternating-bits.py) |
 
 ## How to run
 
