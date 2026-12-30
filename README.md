@@ -292,6 +292,7 @@ Daily data structures & algorithms practice.
 | 282 | [Find K Pairs with Smallest Sums (LeetCode #373)](https://leetcode.com/problems/find-k-pairs-with-smallest-sums/) | Heap | Medium | [medium/find-k-pairs-with-smallest-sums.py](medium/find-k-pairs-with-smallest-sums.py) |
 | 283 | [Wiggle Subsequence (LeetCode #376)](https://leetcode.com/problems/wiggle-subsequence/) | Greedy | Medium | [medium/wiggle-subsequence.py](medium/wiggle-subsequence.py) |
 | 284 | [Combination Sum IV (LeetCode #377)](https://leetcode.com/problems/combination-sum-iv/) | Dynamic Programming | Medium | [medium/combination-sum-iv.py](medium/combination-sum-iv.py) |
+| 285 | [Insert Delete GetRandom O(1) (LeetCode #380)](https://leetcode.com/problems/insert-delete-getrandom-o1/) | Design | Medium | [medium/insert-delete-getrandom-o1.py](medium/insert-delete-getrandom-o1.py) |
 
 ## How to run
 
