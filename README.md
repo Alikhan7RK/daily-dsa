@@ -268,6 +268,7 @@ Daily data structures & algorithms practice.
 | 258 | [Contiguous Array (LeetCode #525)](https://leetcode.com/problems/contiguous-array/) | Prefix Sums | Medium | [medium/contiguous-array.py](medium/contiguous-array.py) |
 | 259 | [Single Element in a Sorted Array (LeetCode #540)](https://leetcode.com/problems/single-element-in-a-sorted-array/) | Binary Search | Medium | [medium/single-element-in-a-sorted-array.py](medium/single-element-in-a-sorted-array.py) |
 | 260 | [Find the Difference (LeetCode #389)](https://leetcode.com/problems/find-the-difference/) | Bit Manipulation | Easy | [easy/find-the-difference.py](easy/find-the-difference.py) |
+| 261 | [Convert a Number to Hexadecimal (LeetCode #405)](https://leetcode.com/problems/convert-a-number-to-hexadecimal/) | Bit Manipulation | Easy | [easy/convert-a-number-to-hexadecimal.py](easy/convert-a-number-to-hexadecimal.py) |
 
 ## How to run
 
