@@ -295,6 +295,7 @@ Daily data structures & algorithms practice.
 | 285 | [Insert Delete GetRandom O(1) (LeetCode #380)](https://leetcode.com/problems/insert-delete-getrandom-o1/) | Design | Medium | [medium/insert-delete-getrandom-o1.py](medium/insert-delete-getrandom-o1.py) |
 | 286 | [Lexicographical Numbers (LeetCode #386)](https://leetcode.com/problems/lexicographical-numbers/) | Math | Medium | [medium/lexicographical-numbers.py](medium/lexicographical-numbers.py) |
 | 287 | [Decode String (LeetCode #394)](https://leetcode.com/problems/decode-string/) | Stack | Medium | [medium/decode-string.py](medium/decode-string.py) |
+| 288 | [Evaluate Division (LeetCode #399)](https://leetcode.com/problems/evaluate-division/) | Graph | Medium | [medium/evaluate-division.py](medium/evaluate-division.py) |
 
 ## How to run
 
