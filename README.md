@@ -285,6 +285,7 @@ Daily data structures & algorithms practice.
 | 275 | [Course Schedule II (LeetCode #210)](https://leetcode.com/problems/course-schedule-ii/) | Graph | Medium | [medium/course-schedule-ii.py](medium/course-schedule-ii.py) |
 | 276 | [Design Add and Search Words Data Structure (LeetCode #211)](https://leetcode.com/problems/design-add-and-search-words-data-structure/) | Trie | Medium | [medium/design-add-and-search-words-data-structure.py](medium/design-add-and-search-words-data-structure.py) |
 | 277 | [Bulb Switcher (LeetCode #319)](https://leetcode.com/problems/bulb-switcher/) | Math | Medium | [medium/bulb-switcher.py](medium/bulb-switcher.py) |
+| 278 | [House Robber III (LeetCode #337)](https://leetcode.com/problems/house-robber-iii/) | Dynamic Programming | Medium | [medium/house-robber-iii.py](medium/house-robber-iii.py) |
 
 ## How to run
 
