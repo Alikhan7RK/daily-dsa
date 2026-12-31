@@ -312,6 +312,7 @@ Daily data structures & algorithms practice.
 | 302 | [Image Smoother (LeetCode #661)](https://leetcode.com/problems/image-smoother/) | Matrix | Easy | [easy/image-smoother.py](easy/image-smoother.py) |
 | 303 | [Longest Continuous Increasing Subsequence (LeetCode #674)](https://leetcode.com/problems/longest-continuous-increasing-subsequence/) | Array | Easy | [easy/longest-continuous-increasing-subsequence.py](easy/longest-continuous-increasing-subsequence.py) |
 | 304 | [Count Binary Substrings (LeetCode #696)](https://leetcode.com/problems/count-binary-substrings/) | String | Easy | [easy/count-binary-substrings.py](easy/count-binary-substrings.py) |
+| 305 | [Degree of an Array (LeetCode #697)](https://leetcode.com/problems/degree-of-an-array/) | Hash Map | Easy | [easy/degree-of-an-array.py](easy/degree-of-an-array.py) |
 
 ## How to run
 
