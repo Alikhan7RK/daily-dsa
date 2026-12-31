@@ -334,6 +334,7 @@ Daily data structures & algorithms practice.
 | 324 | [Sum of Square Numbers (LeetCode #633)](https://leetcode.com/problems/sum-of-square-numbers/) | Two Pointers | Medium | [medium/sum-of-square-numbers.py](medium/sum-of-square-numbers.py) |
 | 325 | [Maximum Length of Pair Chain (LeetCode #646)](https://leetcode.com/problems/maximum-length-of-pair-chain/) | Greedy | Medium | [medium/maximum-length-of-pair-chain.py](medium/maximum-length-of-pair-chain.py) |
 | 326 | [Replace Words (LeetCode #648)](https://leetcode.com/problems/replace-words/) | Hash Set | Medium | [medium/replace-words.py](medium/replace-words.py) |
+| 327 | [2 Keys Keyboard (LeetCode #650)](https://leetcode.com/problems/2-keys-keyboard/) | Math | Medium | [medium/2-keys-keyboard.py](medium/2-keys-keyboard.py) |
 
 ## How to run
 
