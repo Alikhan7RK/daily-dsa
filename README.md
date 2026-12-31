@@ -325,6 +325,7 @@ Daily data structures & algorithms practice.
 | 315 | [Beautiful Arrangement (LeetCode #526)](https://leetcode.com/problems/beautiful-arrangement/) | Backtracking | Medium | [medium/beautiful-arrangement.py](medium/beautiful-arrangement.py) |
 | 316 | [Minimum Time Difference (LeetCode #539)](https://leetcode.com/problems/minimum-time-difference/) | Sorting | Medium | [medium/minimum-time-difference.py](medium/minimum-time-difference.py) |
 | 317 | [Number of Provinces (LeetCode #547)](https://leetcode.com/problems/number-of-provinces/) | Graph | Medium | [medium/number-of-provinces.py](medium/number-of-provinces.py) |
+| 318 | [Next Greater Element III (LeetCode #556)](https://leetcode.com/problems/next-greater-element-iii/) | Math | Medium | [medium/next-greater-element-iii.py](medium/next-greater-element-iii.py) |
 
 ## How to run
 
