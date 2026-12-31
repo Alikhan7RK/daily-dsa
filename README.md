@@ -302,6 +302,7 @@ Daily data structures & algorithms practice.
 | 292 | [Find All Duplicates in an Array (LeetCode #442)](https://leetcode.com/problems/find-all-duplicates-in-an-array/) | Array | Medium | [medium/find-all-duplicates-in-an-array.py](medium/find-all-duplicates-in-an-array.py) |
 | 293 | [String Compression (LeetCode #443)](https://leetcode.com/problems/string-compression/) | Two Pointers | Medium | [medium/string-compression.py](medium/string-compression.py) |
 | 294 | [Delete Node in a BST (LeetCode #450)](https://leetcode.com/problems/delete-node-in-a-bst/) | Tree | Medium | [medium/delete-node-in-a-bst.py](medium/delete-node-in-a-bst.py) |
+| 295 | [Base 7 (LeetCode #504)](https://leetcode.com/problems/base-7/) | Math | Easy | [easy/base-7.py](easy/base-7.py) |
 
 ## How to run
 
