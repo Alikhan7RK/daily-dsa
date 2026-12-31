@@ -333,6 +333,7 @@ Daily data structures & algorithms practice.
 | 323 | [Add One Row to Tree (LeetCode #623)](https://leetcode.com/problems/add-one-row-to-tree/) | Tree | Medium | [medium/add-one-row-to-tree.py](medium/add-one-row-to-tree.py) |
 | 324 | [Sum of Square Numbers (LeetCode #633)](https://leetcode.com/problems/sum-of-square-numbers/) | Two Pointers | Medium | [medium/sum-of-square-numbers.py](medium/sum-of-square-numbers.py) |
 | 325 | [Maximum Length of Pair Chain (LeetCode #646)](https://leetcode.com/problems/maximum-length-of-pair-chain/) | Greedy | Medium | [medium/maximum-length-of-pair-chain.py](medium/maximum-length-of-pair-chain.py) |
+| 326 | [Replace Words (LeetCode #648)](https://leetcode.com/problems/replace-words/) | Hash Set | Medium | [medium/replace-words.py](medium/replace-words.py) |
 
 ## How to run
 
