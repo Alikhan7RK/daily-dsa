@@ -311,6 +311,7 @@ Daily data structures & algorithms practice.
 | 301 | [Two Sum IV - Input is a BST (LeetCode #653)](https://leetcode.com/problems/two-sum-iv-input-is-a-bst/) | Tree | Easy | [easy/two-sum-iv-input-is-a-bst.py](easy/two-sum-iv-input-is-a-bst.py) |
 | 302 | [Image Smoother (LeetCode #661)](https://leetcode.com/problems/image-smoother/) | Matrix | Easy | [easy/image-smoother.py](easy/image-smoother.py) |
 | 303 | [Longest Continuous Increasing Subsequence (LeetCode #674)](https://leetcode.com/problems/longest-continuous-increasing-subsequence/) | Array | Easy | [easy/longest-continuous-increasing-subsequence.py](easy/longest-continuous-increasing-subsequence.py) |
+| 304 | [Count Binary Substrings (LeetCode #696)](https://leetcode.com/problems/count-binary-substrings/) | String | Easy | [easy/count-binary-substrings.py](easy/count-binary-substrings.py) |
 
 ## How to run
 
