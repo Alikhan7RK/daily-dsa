@@ -321,6 +321,7 @@ Daily data structures & algorithms practice.
 | 311 | [Find Largest Value in Each Tree Row (LeetCode #515)](https://leetcode.com/problems/find-largest-value-in-each-tree-row/) | Tree | Medium | [medium/find-largest-value-in-each-tree-row.py](medium/find-largest-value-in-each-tree-row.py) |
 | 312 | [Longest Palindromic Subsequence (LeetCode #516)](https://leetcode.com/problems/longest-palindromic-subsequence/) | Dynamic Programming | Medium | [medium/longest-palindromic-subsequence.py](medium/longest-palindromic-subsequence.py) |
 | 313 | [Continuous Subarray Sum (LeetCode #523)](https://leetcode.com/problems/continuous-subarray-sum/) | Prefix Sums | Medium | [medium/continuous-subarray-sum.py](medium/continuous-subarray-sum.py) |
+| 314 | [Longest Word in Dictionary through Deleting (LeetCode #524)](https://leetcode.com/problems/longest-word-in-dictionary-through-deleting/) | Two Pointers | Medium | [medium/longest-word-in-dictionary-through-deleting.py](medium/longest-word-in-dictionary-through-deleting.py) |
 
 ## How to run
 
