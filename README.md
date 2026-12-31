@@ -315,6 +315,7 @@ Daily data structures & algorithms practice.
 | 305 | [Degree of an Array (LeetCode #697)](https://leetcode.com/problems/degree-of-an-array/) | Hash Map | Easy | [easy/degree-of-an-array.py](easy/degree-of-an-array.py) |
 | 306 | [1-bit and 2-bit Characters (LeetCode #717)](https://leetcode.com/problems/1-bit-and-2-bit-characters/) | Array | Easy | [easy/1-bit-and-2-bit-characters.py](easy/1-bit-and-2-bit-characters.py) |
 | 307 | [Find Smallest Letter Greater Than Target (LeetCode #744)](https://leetcode.com/problems/find-smallest-letter-greater-than-target/) | Binary Search | Easy | [easy/find-smallest-letter-greater-than-target.py](easy/find-smallest-letter-greater-than-target.py) |
+| 308 | [Toeplitz Matrix (LeetCode #766)](https://leetcode.com/problems/toeplitz-matrix/) | Matrix | Easy | [easy/toeplitz-matrix.py](easy/toeplitz-matrix.py) |
 
 ## How to run
 
