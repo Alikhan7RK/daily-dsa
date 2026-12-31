@@ -318,6 +318,7 @@ Daily data structures & algorithms practice.
 | 308 | [Toeplitz Matrix (LeetCode #766)](https://leetcode.com/problems/toeplitz-matrix/) | Matrix | Easy | [easy/toeplitz-matrix.py](easy/toeplitz-matrix.py) |
 | 309 | [Rotate String (LeetCode #796)](https://leetcode.com/problems/rotate-string/) | String | Easy | [easy/rotate-string.py](easy/rotate-string.py) |
 | 310 | [Find Bottom Left Tree Value (LeetCode #513)](https://leetcode.com/problems/find-bottom-left-tree-value/) | Tree | Medium | [medium/find-bottom-left-tree-value.py](medium/find-bottom-left-tree-value.py) |
+| 311 | [Find Largest Value in Each Tree Row (LeetCode #515)](https://leetcode.com/problems/find-largest-value-in-each-tree-row/) | Tree | Medium | [medium/find-largest-value-in-each-tree-row.py](medium/find-largest-value-in-each-tree-row.py) |
 
 ## How to run
 
