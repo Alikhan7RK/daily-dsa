@@ -327,6 +327,7 @@ Daily data structures & algorithms practice.
 | 317 | [Number of Provinces (LeetCode #547)](https://leetcode.com/problems/number-of-provinces/) | Graph | Medium | [medium/number-of-provinces.py](medium/number-of-provinces.py) |
 | 318 | [Next Greater Element III (LeetCode #556)](https://leetcode.com/problems/next-greater-element-iii/) | Math | Medium | [medium/next-greater-element-iii.py](medium/next-greater-element-iii.py) |
 | 319 | [Array Nesting (LeetCode #565)](https://leetcode.com/problems/array-nesting/) | Array | Medium | [medium/array-nesting.py](medium/array-nesting.py) |
+| 320 | [Delete Operation for Two Strings (LeetCode #583)](https://leetcode.com/problems/delete-operation-for-two-strings/) | Dynamic Programming | Medium | [medium/delete-operation-for-two-strings.py](medium/delete-operation-for-two-strings.py) |
 
 ## How to run
 
