@@ -323,6 +323,7 @@ Daily data structures & algorithms practice.
 | 313 | [Continuous Subarray Sum (LeetCode #523)](https://leetcode.com/problems/continuous-subarray-sum/) | Prefix Sums | Medium | [medium/continuous-subarray-sum.py](medium/continuous-subarray-sum.py) |
 | 314 | [Longest Word in Dictionary through Deleting (LeetCode #524)](https://leetcode.com/problems/longest-word-in-dictionary-through-deleting/) | Two Pointers | Medium | [medium/longest-word-in-dictionary-through-deleting.py](medium/longest-word-in-dictionary-through-deleting.py) |
 | 315 | [Beautiful Arrangement (LeetCode #526)](https://leetcode.com/problems/beautiful-arrangement/) | Backtracking | Medium | [medium/beautiful-arrangement.py](medium/beautiful-arrangement.py) |
+| 316 | [Minimum Time Difference (LeetCode #539)](https://leetcode.com/problems/minimum-time-difference/) | Sorting | Medium | [medium/minimum-time-difference.py](medium/minimum-time-difference.py) |
 
 ## How to run
 
