@@ -335,6 +335,7 @@ Daily data structures & algorithms practice.
 | 325 | [Maximum Length of Pair Chain (LeetCode #646)](https://leetcode.com/problems/maximum-length-of-pair-chain/) | Greedy | Medium | [medium/maximum-length-of-pair-chain.py](medium/maximum-length-of-pair-chain.py) |
 | 326 | [Replace Words (LeetCode #648)](https://leetcode.com/problems/replace-words/) | Hash Set | Medium | [medium/replace-words.py](medium/replace-words.py) |
 | 327 | [2 Keys Keyboard (LeetCode #650)](https://leetcode.com/problems/2-keys-keyboard/) | Math | Medium | [medium/2-keys-keyboard.py](medium/2-keys-keyboard.py) |
+| 328 | [Find K Closest Elements (LeetCode #658)](https://leetcode.com/problems/find-k-closest-elements/) | Binary Search | Medium | [medium/find-k-closest-elements.py](medium/find-k-closest-elements.py) |
 
 ## How to run
 
