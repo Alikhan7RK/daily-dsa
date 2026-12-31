@@ -306,6 +306,7 @@ Daily data structures & algorithms practice.
 | 296 | [Perfect Number (LeetCode #507)](https://leetcode.com/problems/perfect-number/) | Math | Easy | [easy/perfect-number.py](easy/perfect-number.py) |
 | 297 | [Reshape the Matrix (LeetCode #566)](https://leetcode.com/problems/reshape-the-matrix/) | Matrix | Easy | [easy/reshape-the-matrix.py](easy/reshape-the-matrix.py) |
 | 298 | [Longest Harmonious Subsequence (LeetCode #594)](https://leetcode.com/problems/longest-harmonious-subsequence/) | Hash Map | Easy | [easy/longest-harmonious-subsequence.py](easy/longest-harmonious-subsequence.py) |
+| 299 | [Maximum Product of Three Numbers (LeetCode #628)](https://leetcode.com/problems/maximum-product-of-three-numbers/) | Math | Easy | [easy/maximum-product-of-three-numbers.py](easy/maximum-product-of-three-numbers.py) |
 
 ## How to run
 
