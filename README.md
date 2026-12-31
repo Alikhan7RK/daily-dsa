@@ -313,6 +313,7 @@ Daily data structures & algorithms practice.
 | 303 | [Longest Continuous Increasing Subsequence (LeetCode #674)](https://leetcode.com/problems/longest-continuous-increasing-subsequence/) | Array | Easy | [easy/longest-continuous-increasing-subsequence.py](easy/longest-continuous-increasing-subsequence.py) |
 | 304 | [Count Binary Substrings (LeetCode #696)](https://leetcode.com/problems/count-binary-substrings/) | String | Easy | [easy/count-binary-substrings.py](easy/count-binary-substrings.py) |
 | 305 | [Degree of an Array (LeetCode #697)](https://leetcode.com/problems/degree-of-an-array/) | Hash Map | Easy | [easy/degree-of-an-array.py](easy/degree-of-an-array.py) |
+| 306 | [1-bit and 2-bit Characters (LeetCode #717)](https://leetcode.com/problems/1-bit-and-2-bit-characters/) | Array | Easy | [easy/1-bit-and-2-bit-characters.py](easy/1-bit-and-2-bit-characters.py) |
 
 ## How to run
 
