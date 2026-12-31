@@ -322,6 +322,7 @@ Daily data structures & algorithms practice.
 | 312 | [Longest Palindromic Subsequence (LeetCode #516)](https://leetcode.com/problems/longest-palindromic-subsequence/) | Dynamic Programming | Medium | [medium/longest-palindromic-subsequence.py](medium/longest-palindromic-subsequence.py) |
 | 313 | [Continuous Subarray Sum (LeetCode #523)](https://leetcode.com/problems/continuous-subarray-sum/) | Prefix Sums | Medium | [medium/continuous-subarray-sum.py](medium/continuous-subarray-sum.py) |
 | 314 | [Longest Word in Dictionary through Deleting (LeetCode #524)](https://leetcode.com/problems/longest-word-in-dictionary-through-deleting/) | Two Pointers | Medium | [medium/longest-word-in-dictionary-through-deleting.py](medium/longest-word-in-dictionary-through-deleting.py) |
+| 315 | [Beautiful Arrangement (LeetCode #526)](https://leetcode.com/problems/beautiful-arrangement/) | Backtracking | Medium | [medium/beautiful-arrangement.py](medium/beautiful-arrangement.py) |
 
 ## How to run
 
