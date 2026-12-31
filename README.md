@@ -317,6 +317,7 @@ Daily data structures & algorithms practice.
 | 307 | [Find Smallest Letter Greater Than Target (LeetCode #744)](https://leetcode.com/problems/find-smallest-letter-greater-than-target/) | Binary Search | Easy | [easy/find-smallest-letter-greater-than-target.py](easy/find-smallest-letter-greater-than-target.py) |
 | 308 | [Toeplitz Matrix (LeetCode #766)](https://leetcode.com/problems/toeplitz-matrix/) | Matrix | Easy | [easy/toeplitz-matrix.py](easy/toeplitz-matrix.py) |
 | 309 | [Rotate String (LeetCode #796)](https://leetcode.com/problems/rotate-string/) | String | Easy | [easy/rotate-string.py](easy/rotate-string.py) |
+| 310 | [Find Bottom Left Tree Value (LeetCode #513)](https://leetcode.com/problems/find-bottom-left-tree-value/) | Tree | Medium | [medium/find-bottom-left-tree-value.py](medium/find-bottom-left-tree-value.py) |
 
 ## How to run
 
