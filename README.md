@@ -331,6 +331,7 @@ Daily data structures & algorithms practice.
 | 321 | [Valid Triangle Number (LeetCode #611)](https://leetcode.com/problems/valid-triangle-number/) | Two Pointers | Medium | [medium/valid-triangle-number.py](medium/valid-triangle-number.py) |
 | 322 | [Task Scheduler (LeetCode #621)](https://leetcode.com/problems/task-scheduler/) | Greedy | Medium | [medium/task-scheduler.py](medium/task-scheduler.py) |
 | 323 | [Add One Row to Tree (LeetCode #623)](https://leetcode.com/problems/add-one-row-to-tree/) | Tree | Medium | [medium/add-one-row-to-tree.py](medium/add-one-row-to-tree.py) |
+| 324 | [Sum of Square Numbers (LeetCode #633)](https://leetcode.com/problems/sum-of-square-numbers/) | Two Pointers | Medium | [medium/sum-of-square-numbers.py](medium/sum-of-square-numbers.py) |
 
 ## How to run
 
