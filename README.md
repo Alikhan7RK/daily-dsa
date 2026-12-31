@@ -316,6 +316,7 @@ Daily data structures & algorithms practice.
 | 306 | [1-bit and 2-bit Characters (LeetCode #717)](https://leetcode.com/problems/1-bit-and-2-bit-characters/) | Array | Easy | [easy/1-bit-and-2-bit-characters.py](easy/1-bit-and-2-bit-characters.py) |
 | 307 | [Find Smallest Letter Greater Than Target (LeetCode #744)](https://leetcode.com/problems/find-smallest-letter-greater-than-target/) | Binary Search | Easy | [easy/find-smallest-letter-greater-than-target.py](easy/find-smallest-letter-greater-than-target.py) |
 | 308 | [Toeplitz Matrix (LeetCode #766)](https://leetcode.com/problems/toeplitz-matrix/) | Matrix | Easy | [easy/toeplitz-matrix.py](easy/toeplitz-matrix.py) |
+| 309 | [Rotate String (LeetCode #796)](https://leetcode.com/problems/rotate-string/) | String | Easy | [easy/rotate-string.py](easy/rotate-string.py) |
 
 ## How to run
 
