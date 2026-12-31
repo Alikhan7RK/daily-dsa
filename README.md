@@ -303,6 +303,7 @@ Daily data structures & algorithms practice.
 | 293 | [String Compression (LeetCode #443)](https://leetcode.com/problems/string-compression/) | Two Pointers | Medium | [medium/string-compression.py](medium/string-compression.py) |
 | 294 | [Delete Node in a BST (LeetCode #450)](https://leetcode.com/problems/delete-node-in-a-bst/) | Tree | Medium | [medium/delete-node-in-a-bst.py](medium/delete-node-in-a-bst.py) |
 | 295 | [Base 7 (LeetCode #504)](https://leetcode.com/problems/base-7/) | Math | Easy | [easy/base-7.py](easy/base-7.py) |
+| 296 | [Perfect Number (LeetCode #507)](https://leetcode.com/problems/perfect-number/) | Math | Easy | [easy/perfect-number.py](easy/perfect-number.py) |
 
 ## How to run
 
