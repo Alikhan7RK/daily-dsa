@@ -307,6 +307,7 @@ Daily data structures & algorithms practice.
 | 297 | [Reshape the Matrix (LeetCode #566)](https://leetcode.com/problems/reshape-the-matrix/) | Matrix | Easy | [easy/reshape-the-matrix.py](easy/reshape-the-matrix.py) |
 | 298 | [Longest Harmonious Subsequence (LeetCode #594)](https://leetcode.com/problems/longest-harmonious-subsequence/) | Hash Map | Easy | [easy/longest-harmonious-subsequence.py](easy/longest-harmonious-subsequence.py) |
 | 299 | [Maximum Product of Three Numbers (LeetCode #628)](https://leetcode.com/problems/maximum-product-of-three-numbers/) | Math | Easy | [easy/maximum-product-of-three-numbers.py](easy/maximum-product-of-three-numbers.py) |
+| 300 | [Average of Levels in Binary Tree (LeetCode #637)](https://leetcode.com/problems/average-of-levels-in-binary-tree/) | Tree | Easy | [easy/average-of-levels-in-binary-tree.py](easy/average-of-levels-in-binary-tree.py) |
 
 ## How to run
 
