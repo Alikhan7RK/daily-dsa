@@ -314,6 +314,7 @@ Daily data structures & algorithms practice.
 | 304 | [Count Binary Substrings (LeetCode #696)](https://leetcode.com/problems/count-binary-substrings/) | String | Easy | [easy/count-binary-substrings.py](easy/count-binary-substrings.py) |
 | 305 | [Degree of an Array (LeetCode #697)](https://leetcode.com/problems/degree-of-an-array/) | Hash Map | Easy | [easy/degree-of-an-array.py](easy/degree-of-an-array.py) |
 | 306 | [1-bit and 2-bit Characters (LeetCode #717)](https://leetcode.com/problems/1-bit-and-2-bit-characters/) | Array | Easy | [easy/1-bit-and-2-bit-characters.py](easy/1-bit-and-2-bit-characters.py) |
+| 307 | [Find Smallest Letter Greater Than Target (LeetCode #744)](https://leetcode.com/problems/find-smallest-letter-greater-than-target/) | Binary Search | Easy | [easy/find-smallest-letter-greater-than-target.py](easy/find-smallest-letter-greater-than-target.py) |
 
 ## How to run
 
