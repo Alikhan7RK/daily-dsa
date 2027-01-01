@@ -340,6 +340,7 @@ Daily data structures & algorithms practice.
 | 330 | [Positions of Large Groups (LeetCode #830)](https://leetcode.com/problems/positions-of-large-groups/) | String | Easy | [easy/positions-of-large-groups.py](easy/positions-of-large-groups.py) |
 | 331 | [Flipping an Image (LeetCode #832)](https://leetcode.com/problems/flipping-an-image/) | Matrix | Easy | [easy/flipping-an-image.py](easy/flipping-an-image.py) |
 | 332 | [Rectangle Overlap (LeetCode #836)](https://leetcode.com/problems/rectangle-overlap/) | Math | Easy | [easy/rectangle-overlap.py](easy/rectangle-overlap.py) |
+| 333 | [Transpose Matrix (LeetCode #867)](https://leetcode.com/problems/transpose-matrix/) | Matrix | Easy | [easy/transpose-matrix.py](easy/transpose-matrix.py) |
 
 ## How to run
 
