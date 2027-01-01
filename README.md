@@ -348,6 +348,7 @@ Daily data structures & algorithms practice.
 | 338 | [Unique Email Addresses (LeetCode #929)](https://leetcode.com/problems/unique-email-addresses/) | String | Easy | [easy/unique-email-addresses.py](easy/unique-email-addresses.py) |
 | 339 | [Range Sum of BST (LeetCode #938)](https://leetcode.com/problems/range-sum-of-bst/) | Tree | Easy | [easy/range-sum-of-bst.py](easy/range-sum-of-bst.py) |
 | 340 | [Valid Mountain Array (LeetCode #941)](https://leetcode.com/problems/valid-mountain-array/) | Array | Easy | [easy/valid-mountain-array.py](easy/valid-mountain-array.py) |
+| 341 | [DI String Match (LeetCode #942)](https://leetcode.com/problems/di-string-match/) | Greedy | Easy | [easy/di-string-match.py](easy/di-string-match.py) |
 
 ## How to run
 
