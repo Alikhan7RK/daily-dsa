@@ -345,6 +345,7 @@ Daily data structures & algorithms practice.
 | 335 | [Fair Candy Swap (LeetCode #888)](https://leetcode.com/problems/fair-candy-swap/) | Hash Set | Easy | [easy/fair-candy-swap.py](easy/fair-candy-swap.py) |
 | 336 | [Monotonic Array (LeetCode #896)](https://leetcode.com/problems/monotonic-array/) | Array | Easy | [easy/monotonic-array.py](easy/monotonic-array.py) |
 | 337 | [Long Pressed Name (LeetCode #925)](https://leetcode.com/problems/long-pressed-name/) | Two Pointers | Easy | [easy/long-pressed-name.py](easy/long-pressed-name.py) |
+| 338 | [Unique Email Addresses (LeetCode #929)](https://leetcode.com/problems/unique-email-addresses/) | String | Easy | [easy/unique-email-addresses.py](easy/unique-email-addresses.py) |
 
 ## How to run
 
