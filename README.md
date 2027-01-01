@@ -352,6 +352,7 @@ Daily data structures & algorithms practice.
 | 342 | [Verifying an Alien Dictionary (LeetCode #953)](https://leetcode.com/problems/verifying-an-alien-dictionary/) | String | Easy | [easy/verifying-an-alien-dictionary.py](easy/verifying-an-alien-dictionary.py) |
 | 343 | [Largest Perimeter Triangle (LeetCode #976)](https://leetcode.com/problems/largest-perimeter-triangle/) | Greedy | Easy | [easy/largest-perimeter-triangle.py](easy/largest-perimeter-triangle.py) |
 | 344 | [Find the Town Judge (LeetCode #997)](https://leetcode.com/problems/find-the-town-judge/) | Graph | Easy | [easy/find-the-town-judge.py](easy/find-the-town-judge.py) |
+| 345 | [Non-decreasing Array (LeetCode #665)](https://leetcode.com/problems/non-decreasing-array/) | Greedy | Medium | [medium/non-decreasing-array.py](medium/non-decreasing-array.py) |
 
 ## How to run
 
