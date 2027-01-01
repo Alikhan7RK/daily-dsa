@@ -354,6 +354,7 @@ Daily data structures & algorithms practice.
 | 344 | [Find the Town Judge (LeetCode #997)](https://leetcode.com/problems/find-the-town-judge/) | Graph | Easy | [easy/find-the-town-judge.py](easy/find-the-town-judge.py) |
 | 345 | [Non-decreasing Array (LeetCode #665)](https://leetcode.com/problems/non-decreasing-array/) | Greedy | Medium | [medium/non-decreasing-array.py](medium/non-decreasing-array.py) |
 | 346 | [Maximum Swap (LeetCode #670)](https://leetcode.com/problems/maximum-swap/) | Greedy | Medium | [medium/maximum-swap.py](medium/maximum-swap.py) |
+| 347 | [Number of Longest Increasing Subsequence (LeetCode #673)](https://leetcode.com/problems/number-of-longest-increasing-subsequence/) | Dynamic Programming | Medium | [medium/number-of-longest-increasing-subsequence.py](medium/number-of-longest-increasing-subsequence.py) |
 
 ## How to run
 
