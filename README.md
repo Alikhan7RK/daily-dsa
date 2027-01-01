@@ -365,6 +365,7 @@ Daily data structures & algorithms practice.
 | 355 | [Subarray Product Less Than K (LeetCode #713)](https://leetcode.com/problems/subarray-product-less-than-k/) | Sliding Window | Medium | [medium/subarray-product-less-than-k.py](medium/subarray-product-less-than-k.py) |
 | 356 | [Best Time to Buy and Sell Stock with Transaction Fee (LeetCode #714)](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-transaction-fee/) | Dynamic Programming | Medium | [medium/best-time-to-buy-and-sell-stock-with-transaction-fee.py](medium/best-time-to-buy-and-sell-stock-with-transaction-fee.py) |
 | 357 | [Maximum Length of Repeated Subarray (LeetCode #718)](https://leetcode.com/problems/maximum-length-of-repeated-subarray/) | Dynamic Programming | Medium | [medium/maximum-length-of-repeated-subarray.py](medium/maximum-length-of-repeated-subarray.py) |
+| 358 | [Accounts Merge (LeetCode #721)](https://leetcode.com/problems/accounts-merge/) | Graph | Medium | [medium/accounts-merge.py](medium/accounts-merge.py) |
 
 ## How to run
 
