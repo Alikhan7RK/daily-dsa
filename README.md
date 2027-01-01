@@ -337,6 +337,7 @@ Daily data structures & algorithms practice.
 | 327 | [2 Keys Keyboard (LeetCode #650)](https://leetcode.com/problems/2-keys-keyboard/) | Math | Medium | [medium/2-keys-keyboard.py](medium/2-keys-keyboard.py) |
 | 328 | [Find K Closest Elements (LeetCode #658)](https://leetcode.com/problems/find-k-closest-elements/) | Binary Search | Medium | [medium/find-k-closest-elements.py](medium/find-k-closest-elements.py) |
 | 329 | [Maximum Width of Binary Tree (LeetCode #662)](https://leetcode.com/problems/maximum-width-of-binary-tree/) | Tree | Medium | [medium/maximum-width-of-binary-tree.py](medium/maximum-width-of-binary-tree.py) |
+| 330 | [Positions of Large Groups (LeetCode #830)](https://leetcode.com/problems/positions-of-large-groups/) | String | Easy | [easy/positions-of-large-groups.py](easy/positions-of-large-groups.py) |
 
 ## How to run
 
