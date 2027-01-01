@@ -353,6 +353,7 @@ Daily data structures & algorithms practice.
 | 343 | [Largest Perimeter Triangle (LeetCode #976)](https://leetcode.com/problems/largest-perimeter-triangle/) | Greedy | Easy | [easy/largest-perimeter-triangle.py](easy/largest-perimeter-triangle.py) |
 | 344 | [Find the Town Judge (LeetCode #997)](https://leetcode.com/problems/find-the-town-judge/) | Graph | Easy | [easy/find-the-town-judge.py](easy/find-the-town-judge.py) |
 | 345 | [Non-decreasing Array (LeetCode #665)](https://leetcode.com/problems/non-decreasing-array/) | Greedy | Medium | [medium/non-decreasing-array.py](medium/non-decreasing-array.py) |
+| 346 | [Maximum Swap (LeetCode #670)](https://leetcode.com/problems/maximum-swap/) | Greedy | Medium | [medium/maximum-swap.py](medium/maximum-swap.py) |
 
 ## How to run
 
