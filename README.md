@@ -351,6 +351,7 @@ Daily data structures & algorithms practice.
 | 341 | [DI String Match (LeetCode #942)](https://leetcode.com/problems/di-string-match/) | Greedy | Easy | [easy/di-string-match.py](easy/di-string-match.py) |
 | 342 | [Verifying an Alien Dictionary (LeetCode #953)](https://leetcode.com/problems/verifying-an-alien-dictionary/) | String | Easy | [easy/verifying-an-alien-dictionary.py](easy/verifying-an-alien-dictionary.py) |
 | 343 | [Largest Perimeter Triangle (LeetCode #976)](https://leetcode.com/problems/largest-perimeter-triangle/) | Greedy | Easy | [easy/largest-perimeter-triangle.py](easy/largest-perimeter-triangle.py) |
+| 344 | [Find the Town Judge (LeetCode #997)](https://leetcode.com/problems/find-the-town-judge/) | Graph | Easy | [easy/find-the-town-judge.py](easy/find-the-town-judge.py) |
 
 ## How to run
 
