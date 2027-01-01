@@ -344,6 +344,7 @@ Daily data structures & algorithms practice.
 | 334 | [Binary Gap (LeetCode #868)](https://leetcode.com/problems/binary-gap/) | Bit Manipulation | Easy | [easy/binary-gap.py](easy/binary-gap.py) |
 | 335 | [Fair Candy Swap (LeetCode #888)](https://leetcode.com/problems/fair-candy-swap/) | Hash Set | Easy | [easy/fair-candy-swap.py](easy/fair-candy-swap.py) |
 | 336 | [Monotonic Array (LeetCode #896)](https://leetcode.com/problems/monotonic-array/) | Array | Easy | [easy/monotonic-array.py](easy/monotonic-array.py) |
+| 337 | [Long Pressed Name (LeetCode #925)](https://leetcode.com/problems/long-pressed-name/) | Two Pointers | Easy | [easy/long-pressed-name.py](easy/long-pressed-name.py) |
 
 ## How to run
 
