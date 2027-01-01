@@ -338,6 +338,7 @@ Daily data structures & algorithms practice.
 | 328 | [Find K Closest Elements (LeetCode #658)](https://leetcode.com/problems/find-k-closest-elements/) | Binary Search | Medium | [medium/find-k-closest-elements.py](medium/find-k-closest-elements.py) |
 | 329 | [Maximum Width of Binary Tree (LeetCode #662)](https://leetcode.com/problems/maximum-width-of-binary-tree/) | Tree | Medium | [medium/maximum-width-of-binary-tree.py](medium/maximum-width-of-binary-tree.py) |
 | 330 | [Positions of Large Groups (LeetCode #830)](https://leetcode.com/problems/positions-of-large-groups/) | String | Easy | [easy/positions-of-large-groups.py](easy/positions-of-large-groups.py) |
+| 331 | [Flipping an Image (LeetCode #832)](https://leetcode.com/problems/flipping-an-image/) | Matrix | Easy | [easy/flipping-an-image.py](easy/flipping-an-image.py) |
 
 ## How to run
 
