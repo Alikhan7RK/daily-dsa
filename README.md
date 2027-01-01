@@ -349,6 +349,7 @@ Daily data structures & algorithms practice.
 | 339 | [Range Sum of BST (LeetCode #938)](https://leetcode.com/problems/range-sum-of-bst/) | Tree | Easy | [easy/range-sum-of-bst.py](easy/range-sum-of-bst.py) |
 | 340 | [Valid Mountain Array (LeetCode #941)](https://leetcode.com/problems/valid-mountain-array/) | Array | Easy | [easy/valid-mountain-array.py](easy/valid-mountain-array.py) |
 | 341 | [DI String Match (LeetCode #942)](https://leetcode.com/problems/di-string-match/) | Greedy | Easy | [easy/di-string-match.py](easy/di-string-match.py) |
+| 342 | [Verifying an Alien Dictionary (LeetCode #953)](https://leetcode.com/problems/verifying-an-alien-dictionary/) | String | Easy | [easy/verifying-an-alien-dictionary.py](easy/verifying-an-alien-dictionary.py) |
 
 ## How to run
 
