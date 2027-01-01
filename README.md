@@ -355,6 +355,7 @@ Daily data structures & algorithms practice.
 | 345 | [Non-decreasing Array (LeetCode #665)](https://leetcode.com/problems/non-decreasing-array/) | Greedy | Medium | [medium/non-decreasing-array.py](medium/non-decreasing-array.py) |
 | 346 | [Maximum Swap (LeetCode #670)](https://leetcode.com/problems/maximum-swap/) | Greedy | Medium | [medium/maximum-swap.py](medium/maximum-swap.py) |
 | 347 | [Number of Longest Increasing Subsequence (LeetCode #673)](https://leetcode.com/problems/number-of-longest-increasing-subsequence/) | Dynamic Programming | Medium | [medium/number-of-longest-increasing-subsequence.py](medium/number-of-longest-increasing-subsequence.py) |
+| 348 | [Map Sum Pairs (LeetCode #677)](https://leetcode.com/problems/map-sum-pairs/) | Trie | Medium | [medium/map-sum-pairs.py](medium/map-sum-pairs.py) |
 
 ## How to run
 
