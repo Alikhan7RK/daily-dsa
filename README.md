@@ -367,6 +367,7 @@ Daily data structures & algorithms practice.
 | 357 | [Maximum Length of Repeated Subarray (LeetCode #718)](https://leetcode.com/problems/maximum-length-of-repeated-subarray/) | Dynamic Programming | Medium | [medium/maximum-length-of-repeated-subarray.py](medium/maximum-length-of-repeated-subarray.py) |
 | 358 | [Accounts Merge (LeetCode #721)](https://leetcode.com/problems/accounts-merge/) | Graph | Medium | [medium/accounts-merge.py](medium/accounts-merge.py) |
 | 359 | [My Calendar I (LeetCode #729)](https://leetcode.com/problems/my-calendar-i/) | Design | Medium | [medium/my-calendar-i.py](medium/my-calendar-i.py) |
+| 360 | [Delete and Earn (LeetCode #740)](https://leetcode.com/problems/delete-and-earn/) | Dynamic Programming | Medium | [medium/delete-and-earn.py](medium/delete-and-earn.py) |
 
 ## How to run
 
