@@ -356,6 +356,7 @@ Daily data structures & algorithms practice.
 | 346 | [Maximum Swap (LeetCode #670)](https://leetcode.com/problems/maximum-swap/) | Greedy | Medium | [medium/maximum-swap.py](medium/maximum-swap.py) |
 | 347 | [Number of Longest Increasing Subsequence (LeetCode #673)](https://leetcode.com/problems/number-of-longest-increasing-subsequence/) | Dynamic Programming | Medium | [medium/number-of-longest-increasing-subsequence.py](medium/number-of-longest-increasing-subsequence.py) |
 | 348 | [Map Sum Pairs (LeetCode #677)](https://leetcode.com/problems/map-sum-pairs/) | Trie | Medium | [medium/map-sum-pairs.py](medium/map-sum-pairs.py) |
+| 349 | [Valid Parenthesis String (LeetCode #678)](https://leetcode.com/problems/valid-parenthesis-string/) | Greedy | Medium | [medium/valid-parenthesis-string.py](medium/valid-parenthesis-string.py) |
 
 ## How to run
 
