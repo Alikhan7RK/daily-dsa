@@ -368,6 +368,7 @@ Daily data structures & algorithms practice.
 | 358 | [Accounts Merge (LeetCode #721)](https://leetcode.com/problems/accounts-merge/) | Graph | Medium | [medium/accounts-merge.py](medium/accounts-merge.py) |
 | 359 | [My Calendar I (LeetCode #729)](https://leetcode.com/problems/my-calendar-i/) | Design | Medium | [medium/my-calendar-i.py](medium/my-calendar-i.py) |
 | 360 | [Delete and Earn (LeetCode #740)](https://leetcode.com/problems/delete-and-earn/) | Dynamic Programming | Medium | [medium/delete-and-earn.py](medium/delete-and-earn.py) |
+| 361 | [Network Delay Time (LeetCode #743)](https://leetcode.com/problems/network-delay-time/) | Graph | Medium | [medium/network-delay-time.py](medium/network-delay-time.py) |
 
 ## How to run
 
