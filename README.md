@@ -341,6 +341,7 @@ Daily data structures & algorithms practice.
 | 331 | [Flipping an Image (LeetCode #832)](https://leetcode.com/problems/flipping-an-image/) | Matrix | Easy | [easy/flipping-an-image.py](easy/flipping-an-image.py) |
 | 332 | [Rectangle Overlap (LeetCode #836)](https://leetcode.com/problems/rectangle-overlap/) | Math | Easy | [easy/rectangle-overlap.py](easy/rectangle-overlap.py) |
 | 333 | [Transpose Matrix (LeetCode #867)](https://leetcode.com/problems/transpose-matrix/) | Matrix | Easy | [easy/transpose-matrix.py](easy/transpose-matrix.py) |
+| 334 | [Binary Gap (LeetCode #868)](https://leetcode.com/problems/binary-gap/) | Bit Manipulation | Easy | [easy/binary-gap.py](easy/binary-gap.py) |
 
 ## How to run
 
