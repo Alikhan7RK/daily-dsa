@@ -360,6 +360,7 @@ Daily data structures & algorithms practice.
 | 350 | [Redundant Connection (LeetCode #684)](https://leetcode.com/problems/redundant-connection/) | Graph | Medium | [medium/redundant-connection.py](medium/redundant-connection.py) |
 | 351 | [Top K Frequent Words (LeetCode #692)](https://leetcode.com/problems/top-k-frequent-words/) | Heap | Medium | [medium/top-k-frequent-words.py](medium/top-k-frequent-words.py) |
 | 352 | [Partition to K Equal Sum Subsets (LeetCode #698)](https://leetcode.com/problems/partition-to-k-equal-sum-subsets/) | Backtracking | Medium | [medium/partition-to-k-equal-sum-subsets.py](medium/partition-to-k-equal-sum-subsets.py) |
+| 353 | [Insert into a Binary Search Tree (LeetCode #701)](https://leetcode.com/problems/insert-into-a-binary-search-tree/) | Tree | Medium | [medium/insert-into-a-binary-search-tree.py](medium/insert-into-a-binary-search-tree.py) |
 
 ## How to run
 
