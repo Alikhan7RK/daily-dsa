@@ -371,6 +371,7 @@ Daily data structures & algorithms practice.
 | 361 | [Network Delay Time (LeetCode #743)](https://leetcode.com/problems/network-delay-time/) | Graph | Medium | [medium/network-delay-time.py](medium/network-delay-time.py) |
 | 362 | [Open the Lock (LeetCode #752)](https://leetcode.com/problems/open-the-lock/) | Graph | Medium | [medium/open-the-lock.py](medium/open-the-lock.py) |
 | 363 | [Reorganize String (LeetCode #767)](https://leetcode.com/problems/reorganize-string/) | Greedy | Medium | [medium/reorganize-string.py](medium/reorganize-string.py) |
+| 364 | [Max Chunks To Make Sorted (LeetCode #769)](https://leetcode.com/problems/max-chunks-to-make-sorted/) | Array | Medium | [medium/max-chunks-to-make-sorted.py](medium/max-chunks-to-make-sorted.py) |
 
 ## How to run
 
