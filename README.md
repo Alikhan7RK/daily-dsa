@@ -347,6 +347,7 @@ Daily data structures & algorithms practice.
 | 337 | [Long Pressed Name (LeetCode #925)](https://leetcode.com/problems/long-pressed-name/) | Two Pointers | Easy | [easy/long-pressed-name.py](easy/long-pressed-name.py) |
 | 338 | [Unique Email Addresses (LeetCode #929)](https://leetcode.com/problems/unique-email-addresses/) | String | Easy | [easy/unique-email-addresses.py](easy/unique-email-addresses.py) |
 | 339 | [Range Sum of BST (LeetCode #938)](https://leetcode.com/problems/range-sum-of-bst/) | Tree | Easy | [easy/range-sum-of-bst.py](easy/range-sum-of-bst.py) |
+| 340 | [Valid Mountain Array (LeetCode #941)](https://leetcode.com/problems/valid-mountain-array/) | Array | Easy | [easy/valid-mountain-array.py](easy/valid-mountain-array.py) |
 
 ## How to run
 
