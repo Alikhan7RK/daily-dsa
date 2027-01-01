@@ -350,6 +350,7 @@ Daily data structures & algorithms practice.
 | 340 | [Valid Mountain Array (LeetCode #941)](https://leetcode.com/problems/valid-mountain-array/) | Array | Easy | [easy/valid-mountain-array.py](easy/valid-mountain-array.py) |
 | 341 | [DI String Match (LeetCode #942)](https://leetcode.com/problems/di-string-match/) | Greedy | Easy | [easy/di-string-match.py](easy/di-string-match.py) |
 | 342 | [Verifying an Alien Dictionary (LeetCode #953)](https://leetcode.com/problems/verifying-an-alien-dictionary/) | String | Easy | [easy/verifying-an-alien-dictionary.py](easy/verifying-an-alien-dictionary.py) |
+| 343 | [Largest Perimeter Triangle (LeetCode #976)](https://leetcode.com/problems/largest-perimeter-triangle/) | Greedy | Easy | [easy/largest-perimeter-triangle.py](easy/largest-perimeter-triangle.py) |
 
 ## How to run
 
