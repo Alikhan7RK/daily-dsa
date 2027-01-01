@@ -343,6 +343,7 @@ Daily data structures & algorithms practice.
 | 333 | [Transpose Matrix (LeetCode #867)](https://leetcode.com/problems/transpose-matrix/) | Matrix | Easy | [easy/transpose-matrix.py](easy/transpose-matrix.py) |
 | 334 | [Binary Gap (LeetCode #868)](https://leetcode.com/problems/binary-gap/) | Bit Manipulation | Easy | [easy/binary-gap.py](easy/binary-gap.py) |
 | 335 | [Fair Candy Swap (LeetCode #888)](https://leetcode.com/problems/fair-candy-swap/) | Hash Set | Easy | [easy/fair-candy-swap.py](easy/fair-candy-swap.py) |
+| 336 | [Monotonic Array (LeetCode #896)](https://leetcode.com/problems/monotonic-array/) | Array | Easy | [easy/monotonic-array.py](easy/monotonic-array.py) |
 
 ## How to run
 
