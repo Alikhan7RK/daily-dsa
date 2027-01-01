@@ -358,6 +358,7 @@ Daily data structures & algorithms practice.
 | 348 | [Map Sum Pairs (LeetCode #677)](https://leetcode.com/problems/map-sum-pairs/) | Trie | Medium | [medium/map-sum-pairs.py](medium/map-sum-pairs.py) |
 | 349 | [Valid Parenthesis String (LeetCode #678)](https://leetcode.com/problems/valid-parenthesis-string/) | Greedy | Medium | [medium/valid-parenthesis-string.py](medium/valid-parenthesis-string.py) |
 | 350 | [Redundant Connection (LeetCode #684)](https://leetcode.com/problems/redundant-connection/) | Graph | Medium | [medium/redundant-connection.py](medium/redundant-connection.py) |
+| 351 | [Top K Frequent Words (LeetCode #692)](https://leetcode.com/problems/top-k-frequent-words/) | Heap | Medium | [medium/top-k-frequent-words.py](medium/top-k-frequent-words.py) |
 
 ## How to run
 
