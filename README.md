@@ -362,6 +362,7 @@ Daily data structures & algorithms practice.
 | 352 | [Partition to K Equal Sum Subsets (LeetCode #698)](https://leetcode.com/problems/partition-to-k-equal-sum-subsets/) | Backtracking | Medium | [medium/partition-to-k-equal-sum-subsets.py](medium/partition-to-k-equal-sum-subsets.py) |
 | 353 | [Insert into a Binary Search Tree (LeetCode #701)](https://leetcode.com/problems/insert-into-a-binary-search-tree/) | Tree | Medium | [medium/insert-into-a-binary-search-tree.py](medium/insert-into-a-binary-search-tree.py) |
 | 354 | [Minimum ASCII Delete Sum for Two Strings (LeetCode #712)](https://leetcode.com/problems/minimum-ascii-delete-sum-for-two-strings/) | Dynamic Programming | Medium | [medium/minimum-ascii-delete-sum-for-two-strings.py](medium/minimum-ascii-delete-sum-for-two-strings.py) |
+| 355 | [Subarray Product Less Than K (LeetCode #713)](https://leetcode.com/problems/subarray-product-less-than-k/) | Sliding Window | Medium | [medium/subarray-product-less-than-k.py](medium/subarray-product-less-than-k.py) |
 
 ## How to run
 
