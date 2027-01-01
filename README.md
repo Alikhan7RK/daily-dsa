@@ -370,6 +370,7 @@ Daily data structures & algorithms practice.
 | 360 | [Delete and Earn (LeetCode #740)](https://leetcode.com/problems/delete-and-earn/) | Dynamic Programming | Medium | [medium/delete-and-earn.py](medium/delete-and-earn.py) |
 | 361 | [Network Delay Time (LeetCode #743)](https://leetcode.com/problems/network-delay-time/) | Graph | Medium | [medium/network-delay-time.py](medium/network-delay-time.py) |
 | 362 | [Open the Lock (LeetCode #752)](https://leetcode.com/problems/open-the-lock/) | Graph | Medium | [medium/open-the-lock.py](medium/open-the-lock.py) |
+| 363 | [Reorganize String (LeetCode #767)](https://leetcode.com/problems/reorganize-string/) | Greedy | Medium | [medium/reorganize-string.py](medium/reorganize-string.py) |
 
 ## How to run
 
