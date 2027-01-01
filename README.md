@@ -363,6 +363,7 @@ Daily data structures & algorithms practice.
 | 353 | [Insert into a Binary Search Tree (LeetCode #701)](https://leetcode.com/problems/insert-into-a-binary-search-tree/) | Tree | Medium | [medium/insert-into-a-binary-search-tree.py](medium/insert-into-a-binary-search-tree.py) |
 | 354 | [Minimum ASCII Delete Sum for Two Strings (LeetCode #712)](https://leetcode.com/problems/minimum-ascii-delete-sum-for-two-strings/) | Dynamic Programming | Medium | [medium/minimum-ascii-delete-sum-for-two-strings.py](medium/minimum-ascii-delete-sum-for-two-strings.py) |
 | 355 | [Subarray Product Less Than K (LeetCode #713)](https://leetcode.com/problems/subarray-product-less-than-k/) | Sliding Window | Medium | [medium/subarray-product-less-than-k.py](medium/subarray-product-less-than-k.py) |
+| 356 | [Best Time to Buy and Sell Stock with Transaction Fee (LeetCode #714)](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-transaction-fee/) | Dynamic Programming | Medium | [medium/best-time-to-buy-and-sell-stock-with-transaction-fee.py](medium/best-time-to-buy-and-sell-stock-with-transaction-fee.py) |
 
 ## How to run
 
