@@ -395,6 +395,7 @@ Daily data structures & algorithms practice.
 | 385 | [Custom Sort String (LeetCode #791)](https://leetcode.com/problems/custom-sort-string/) | Hash Map | Medium | [medium/custom-sort-string.py](medium/custom-sort-string.py) |
 | 386 | [Number of Matching Subsequences (LeetCode #792)](https://leetcode.com/problems/number-of-matching-subsequences/) | String | Medium | [medium/number-of-matching-subsequences.py](medium/number-of-matching-subsequences.py) |
 | 387 | [All Paths From Source to Target (LeetCode #797)](https://leetcode.com/problems/all-paths-from-source-to-target/) | Graph | Medium | [medium/all-paths-from-source-to-target.py](medium/all-paths-from-source-to-target.py) |
+| 388 | [Champagne Tower (LeetCode #799)](https://leetcode.com/problems/champagne-tower/) | Dynamic Programming | Medium | [medium/champagne-tower.py](medium/champagne-tower.py) |
 
 ## How to run
 
