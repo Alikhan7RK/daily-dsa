@@ -375,6 +375,7 @@ Daily data structures & algorithms practice.
 | 365 | [Univalued Binary Tree (LeetCode #965)](https://leetcode.com/problems/univalued-binary-tree/) | Tree | Easy | [easy/univalued-binary-tree.py](easy/univalued-binary-tree.py) |
 | 366 | [Cousins in Binary Tree (LeetCode #993)](https://leetcode.com/problems/cousins-in-binary-tree/) | Tree | Easy | [easy/cousins-in-binary-tree.py](easy/cousins-in-binary-tree.py) |
 | 367 | [Add to Array-Form of Integer (LeetCode #989)](https://leetcode.com/problems/add-to-array-form-of-integer/) | Math | Easy | [easy/add-to-array-form-of-integer.py](easy/add-to-array-form-of-integer.py) |
+| 368 | [Maximize Sum Of Array After K Negations (LeetCode #1005)](https://leetcode.com/problems/maximize-sum-of-array-after-k-negations/) | Greedy | Easy | [easy/maximize-sum-of-array-after-k-negations.py](easy/maximize-sum-of-array-after-k-negations.py) |
 
 ## How to run
 
