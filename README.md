@@ -401,6 +401,7 @@ Daily data structures & algorithms practice.
 | 391 | [Subdomain Visit Count (LeetCode #811)](https://leetcode.com/problems/subdomain-visit-count/) | Hash Map | Medium | [medium/subdomain-visit-count.py](medium/subdomain-visit-count.py) |
 | 392 | [Binary Tree Pruning (LeetCode #814)](https://leetcode.com/problems/binary-tree-pruning/) | Tree | Medium | [medium/binary-tree-pruning.py](medium/binary-tree-pruning.py) |
 | 393 | [Linked List Components (LeetCode #817)](https://leetcode.com/problems/linked-list-components/) | Linked List | Medium | [medium/linked-list-components.py](medium/linked-list-components.py) |
+| 394 | [Binary Trees With Factors (LeetCode #823)](https://leetcode.com/problems/binary-trees-with-factors/) | Dynamic Programming | Medium | [medium/binary-trees-with-factors.py](medium/binary-trees-with-factors.py) |
 
 ## How to run
 
