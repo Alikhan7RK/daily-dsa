@@ -391,6 +391,7 @@ Daily data structures & algorithms practice.
 | 381 | [Rabbits in Forest (LeetCode #781)](https://leetcode.com/problems/rabbits-in-forest/) | Greedy | Medium | [medium/rabbits-in-forest.py](medium/rabbits-in-forest.py) |
 | 382 | [Is Graph Bipartite? (LeetCode #785)](https://leetcode.com/problems/is-graph-bipartite/) | Graph | Medium | [medium/is-graph-bipartite.py](medium/is-graph-bipartite.py) |
 | 383 | [Cheapest Flights Within K Stops (LeetCode #787)](https://leetcode.com/problems/cheapest-flights-within-k-stops/) | Graph | Medium | [medium/cheapest-flights-within-k-stops.py](medium/cheapest-flights-within-k-stops.py) |
+| 384 | [Domino and Tromino Tiling (LeetCode #790)](https://leetcode.com/problems/domino-and-tromino-tiling/) | Dynamic Programming | Medium | [medium/domino-and-tromino-tiling.py](medium/domino-and-tromino-tiling.py) |
 
 ## How to run
 
