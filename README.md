@@ -379,6 +379,7 @@ Daily data structures & algorithms practice.
 | 369 | [Partition Array Into Three Parts With Equal Sum (LeetCode #1013)](https://leetcode.com/problems/partition-array-into-three-parts-with-equal-sum/) | Prefix Sums | Easy | [easy/partition-array-into-three-parts-with-equal-sum.py](easy/partition-array-into-three-parts-with-equal-sum.py) |
 | 370 | [Binary Prefix Divisible By 5 (LeetCode #1018)](https://leetcode.com/problems/binary-prefix-divisible-by-5/) | Math | Easy | [easy/binary-prefix-divisible-by-5.py](easy/binary-prefix-divisible-by-5.py) |
 | 371 | [Remove Outermost Parentheses (LeetCode #1021)](https://leetcode.com/problems/remove-outermost-parentheses/) | Stack | Easy | [easy/remove-outermost-parentheses.py](easy/remove-outermost-parentheses.py) |
+| 372 | [Last Stone Weight (LeetCode #1046)](https://leetcode.com/problems/last-stone-weight/) | Heap | Easy | [easy/last-stone-weight.py](easy/last-stone-weight.py) |
 
 ## How to run
 
