@@ -381,6 +381,7 @@ Daily data structures & algorithms practice.
 | 371 | [Remove Outermost Parentheses (LeetCode #1021)](https://leetcode.com/problems/remove-outermost-parentheses/) | Stack | Easy | [easy/remove-outermost-parentheses.py](easy/remove-outermost-parentheses.py) |
 | 372 | [Last Stone Weight (LeetCode #1046)](https://leetcode.com/problems/last-stone-weight/) | Heap | Easy | [easy/last-stone-weight.py](easy/last-stone-weight.py) |
 | 373 | [Height Checker (LeetCode #1051)](https://leetcode.com/problems/height-checker/) | Sorting | Easy | [easy/height-checker.py](easy/height-checker.py) |
+| 374 | [Greatest Common Divisor of Strings (LeetCode #1071)](https://leetcode.com/problems/greatest-common-divisor-of-strings/) | String | Easy | [easy/greatest-common-divisor-of-strings.py](easy/greatest-common-divisor-of-strings.py) |
 
 ## How to run
 
