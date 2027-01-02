@@ -402,6 +402,7 @@ Daily data structures & algorithms practice.
 | 392 | [Binary Tree Pruning (LeetCode #814)](https://leetcode.com/problems/binary-tree-pruning/) | Tree | Medium | [medium/binary-tree-pruning.py](medium/binary-tree-pruning.py) |
 | 393 | [Linked List Components (LeetCode #817)](https://leetcode.com/problems/linked-list-components/) | Linked List | Medium | [medium/linked-list-components.py](medium/linked-list-components.py) |
 | 394 | [Binary Trees With Factors (LeetCode #823)](https://leetcode.com/problems/binary-trees-with-factors/) | Dynamic Programming | Medium | [medium/binary-trees-with-factors.py](medium/binary-trees-with-factors.py) |
+| 395 | [Keys and Rooms (LeetCode #841)](https://leetcode.com/problems/keys-and-rooms/) | Graph | Medium | [medium/keys-and-rooms.py](medium/keys-and-rooms.py) |
 
 ## How to run
 
