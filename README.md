@@ -388,6 +388,7 @@ Daily data structures & algorithms practice.
 | 378 | [Day of the Year (LeetCode #1154)](https://leetcode.com/problems/day-of-the-year/) | Math | Easy | [easy/day-of-the-year.py](easy/day-of-the-year.py) |
 | 379 | [Find Words That Can Be Formed by Characters (LeetCode #1160)](https://leetcode.com/problems/find-words-that-can-be-formed-by-characters/) | Hash Map | Easy | [easy/find-words-that-can-be-formed-by-characters.py](easy/find-words-that-can-be-formed-by-characters.py) |
 | 380 | [Global and Local Inversions (LeetCode #775)](https://leetcode.com/problems/global-and-local-inversions/) | Array | Medium | [medium/global-and-local-inversions.py](medium/global-and-local-inversions.py) |
+| 381 | [Rabbits in Forest (LeetCode #781)](https://leetcode.com/problems/rabbits-in-forest/) | Greedy | Medium | [medium/rabbits-in-forest.py](medium/rabbits-in-forest.py) |
 
 ## How to run
 
