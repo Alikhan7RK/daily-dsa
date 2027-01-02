@@ -399,6 +399,7 @@ Daily data structures & algorithms practice.
 | 389 | [Find Eventual Safe States (LeetCode #802)](https://leetcode.com/problems/find-eventual-safe-states/) | Graph | Medium | [medium/find-eventual-safe-states.py](medium/find-eventual-safe-states.py) |
 | 390 | [Max Increase to Keep City Skyline (LeetCode #807)](https://leetcode.com/problems/max-increase-to-keep-city-skyline/) | Matrix | Medium | [medium/max-increase-to-keep-city-skyline.py](medium/max-increase-to-keep-city-skyline.py) |
 | 391 | [Subdomain Visit Count (LeetCode #811)](https://leetcode.com/problems/subdomain-visit-count/) | Hash Map | Medium | [medium/subdomain-visit-count.py](medium/subdomain-visit-count.py) |
+| 392 | [Binary Tree Pruning (LeetCode #814)](https://leetcode.com/problems/binary-tree-pruning/) | Tree | Medium | [medium/binary-tree-pruning.py](medium/binary-tree-pruning.py) |
 
 ## How to run
 
