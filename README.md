@@ -378,6 +378,7 @@ Daily data structures & algorithms practice.
 | 368 | [Maximize Sum Of Array After K Negations (LeetCode #1005)](https://leetcode.com/problems/maximize-sum-of-array-after-k-negations/) | Greedy | Easy | [easy/maximize-sum-of-array-after-k-negations.py](easy/maximize-sum-of-array-after-k-negations.py) |
 | 369 | [Partition Array Into Three Parts With Equal Sum (LeetCode #1013)](https://leetcode.com/problems/partition-array-into-three-parts-with-equal-sum/) | Prefix Sums | Easy | [easy/partition-array-into-three-parts-with-equal-sum.py](easy/partition-array-into-three-parts-with-equal-sum.py) |
 | 370 | [Binary Prefix Divisible By 5 (LeetCode #1018)](https://leetcode.com/problems/binary-prefix-divisible-by-5/) | Math | Easy | [easy/binary-prefix-divisible-by-5.py](easy/binary-prefix-divisible-by-5.py) |
+| 371 | [Remove Outermost Parentheses (LeetCode #1021)](https://leetcode.com/problems/remove-outermost-parentheses/) | Stack | Easy | [easy/remove-outermost-parentheses.py](easy/remove-outermost-parentheses.py) |
 
 ## How to run
 
