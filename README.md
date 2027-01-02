@@ -380,6 +380,7 @@ Daily data structures & algorithms practice.
 | 370 | [Binary Prefix Divisible By 5 (LeetCode #1018)](https://leetcode.com/problems/binary-prefix-divisible-by-5/) | Math | Easy | [easy/binary-prefix-divisible-by-5.py](easy/binary-prefix-divisible-by-5.py) |
 | 371 | [Remove Outermost Parentheses (LeetCode #1021)](https://leetcode.com/problems/remove-outermost-parentheses/) | Stack | Easy | [easy/remove-outermost-parentheses.py](easy/remove-outermost-parentheses.py) |
 | 372 | [Last Stone Weight (LeetCode #1046)](https://leetcode.com/problems/last-stone-weight/) | Heap | Easy | [easy/last-stone-weight.py](easy/last-stone-weight.py) |
+| 373 | [Height Checker (LeetCode #1051)](https://leetcode.com/problems/height-checker/) | Sorting | Easy | [easy/height-checker.py](easy/height-checker.py) |
 
 ## How to run
 
