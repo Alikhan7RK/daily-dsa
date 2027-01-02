@@ -405,6 +405,7 @@ Daily data structures & algorithms practice.
 | 395 | [Keys and Rooms (LeetCode #841)](https://leetcode.com/problems/keys-and-rooms/) | Graph | Medium | [medium/keys-and-rooms.py](medium/keys-and-rooms.py) |
 | 396 | [Longest Mountain in Array (LeetCode #845)](https://leetcode.com/problems/longest-mountain-in-array/) | Array | Medium | [medium/longest-mountain-in-array.py](medium/longest-mountain-in-array.py) |
 | 397 | [Hand of Straights (LeetCode #846)](https://leetcode.com/problems/hand-of-straights/) | Greedy | Medium | [medium/hand-of-straights.py](medium/hand-of-straights.py) |
+| 398 | [Car Fleet (LeetCode #853)](https://leetcode.com/problems/car-fleet/) | Monotonic Stack | Medium | [medium/car-fleet.py](medium/car-fleet.py) |
 
 ## How to run
 
