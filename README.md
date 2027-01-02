@@ -373,6 +373,7 @@ Daily data structures & algorithms practice.
 | 363 | [Reorganize String (LeetCode #767)](https://leetcode.com/problems/reorganize-string/) | Greedy | Medium | [medium/reorganize-string.py](medium/reorganize-string.py) |
 | 364 | [Max Chunks To Make Sorted (LeetCode #769)](https://leetcode.com/problems/max-chunks-to-make-sorted/) | Array | Medium | [medium/max-chunks-to-make-sorted.py](medium/max-chunks-to-make-sorted.py) |
 | 365 | [Univalued Binary Tree (LeetCode #965)](https://leetcode.com/problems/univalued-binary-tree/) | Tree | Easy | [easy/univalued-binary-tree.py](easy/univalued-binary-tree.py) |
+| 366 | [Cousins in Binary Tree (LeetCode #993)](https://leetcode.com/problems/cousins-in-binary-tree/) | Tree | Easy | [easy/cousins-in-binary-tree.py](easy/cousins-in-binary-tree.py) |
 
 ## How to run
 
