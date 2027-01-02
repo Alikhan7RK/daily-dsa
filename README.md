@@ -374,6 +374,7 @@ Daily data structures & algorithms practice.
 | 364 | [Max Chunks To Make Sorted (LeetCode #769)](https://leetcode.com/problems/max-chunks-to-make-sorted/) | Array | Medium | [medium/max-chunks-to-make-sorted.py](medium/max-chunks-to-make-sorted.py) |
 | 365 | [Univalued Binary Tree (LeetCode #965)](https://leetcode.com/problems/univalued-binary-tree/) | Tree | Easy | [easy/univalued-binary-tree.py](easy/univalued-binary-tree.py) |
 | 366 | [Cousins in Binary Tree (LeetCode #993)](https://leetcode.com/problems/cousins-in-binary-tree/) | Tree | Easy | [easy/cousins-in-binary-tree.py](easy/cousins-in-binary-tree.py) |
+| 367 | [Add to Array-Form of Integer (LeetCode #989)](https://leetcode.com/problems/add-to-array-form-of-integer/) | Math | Easy | [easy/add-to-array-form-of-integer.py](easy/add-to-array-form-of-integer.py) |
 
 ## How to run
 
