@@ -392,6 +392,7 @@ Daily data structures & algorithms practice.
 | 382 | [Is Graph Bipartite? (LeetCode #785)](https://leetcode.com/problems/is-graph-bipartite/) | Graph | Medium | [medium/is-graph-bipartite.py](medium/is-graph-bipartite.py) |
 | 383 | [Cheapest Flights Within K Stops (LeetCode #787)](https://leetcode.com/problems/cheapest-flights-within-k-stops/) | Graph | Medium | [medium/cheapest-flights-within-k-stops.py](medium/cheapest-flights-within-k-stops.py) |
 | 384 | [Domino and Tromino Tiling (LeetCode #790)](https://leetcode.com/problems/domino-and-tromino-tiling/) | Dynamic Programming | Medium | [medium/domino-and-tromino-tiling.py](medium/domino-and-tromino-tiling.py) |
+| 385 | [Custom Sort String (LeetCode #791)](https://leetcode.com/problems/custom-sort-string/) | Hash Map | Medium | [medium/custom-sort-string.py](medium/custom-sort-string.py) |
 
 ## How to run
 
