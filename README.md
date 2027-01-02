@@ -383,6 +383,7 @@ Daily data structures & algorithms practice.
 | 373 | [Height Checker (LeetCode #1051)](https://leetcode.com/problems/height-checker/) | Sorting | Easy | [easy/height-checker.py](easy/height-checker.py) |
 | 374 | [Greatest Common Divisor of Strings (LeetCode #1071)](https://leetcode.com/problems/greatest-common-divisor-of-strings/) | String | Easy | [easy/greatest-common-divisor-of-strings.py](easy/greatest-common-divisor-of-strings.py) |
 | 375 | [Duplicate Zeros (LeetCode #1089)](https://leetcode.com/problems/duplicate-zeros/) | Two Pointers | Easy | [easy/duplicate-zeros.py](easy/duplicate-zeros.py) |
+| 376 | [Relative Sort Array (LeetCode #1122)](https://leetcode.com/problems/relative-sort-array/) | Sorting | Easy | [easy/relative-sort-array.py](easy/relative-sort-array.py) |
 
 ## How to run
 
