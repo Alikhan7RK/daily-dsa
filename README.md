@@ -376,6 +376,7 @@ Daily data structures & algorithms practice.
 | 366 | [Cousins in Binary Tree (LeetCode #993)](https://leetcode.com/problems/cousins-in-binary-tree/) | Tree | Easy | [easy/cousins-in-binary-tree.py](easy/cousins-in-binary-tree.py) |
 | 367 | [Add to Array-Form of Integer (LeetCode #989)](https://leetcode.com/problems/add-to-array-form-of-integer/) | Math | Easy | [easy/add-to-array-form-of-integer.py](easy/add-to-array-form-of-integer.py) |
 | 368 | [Maximize Sum Of Array After K Negations (LeetCode #1005)](https://leetcode.com/problems/maximize-sum-of-array-after-k-negations/) | Greedy | Easy | [easy/maximize-sum-of-array-after-k-negations.py](easy/maximize-sum-of-array-after-k-negations.py) |
+| 369 | [Partition Array Into Three Parts With Equal Sum (LeetCode #1013)](https://leetcode.com/problems/partition-array-into-three-parts-with-equal-sum/) | Prefix Sums | Easy | [easy/partition-array-into-three-parts-with-equal-sum.py](easy/partition-array-into-three-parts-with-equal-sum.py) |
 
 ## How to run
 
