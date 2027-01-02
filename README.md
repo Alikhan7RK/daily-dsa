@@ -397,6 +397,7 @@ Daily data structures & algorithms practice.
 | 387 | [All Paths From Source to Target (LeetCode #797)](https://leetcode.com/problems/all-paths-from-source-to-target/) | Graph | Medium | [medium/all-paths-from-source-to-target.py](medium/all-paths-from-source-to-target.py) |
 | 388 | [Champagne Tower (LeetCode #799)](https://leetcode.com/problems/champagne-tower/) | Dynamic Programming | Medium | [medium/champagne-tower.py](medium/champagne-tower.py) |
 | 389 | [Find Eventual Safe States (LeetCode #802)](https://leetcode.com/problems/find-eventual-safe-states/) | Graph | Medium | [medium/find-eventual-safe-states.py](medium/find-eventual-safe-states.py) |
+| 390 | [Max Increase to Keep City Skyline (LeetCode #807)](https://leetcode.com/problems/max-increase-to-keep-city-skyline/) | Matrix | Medium | [medium/max-increase-to-keep-city-skyline.py](medium/max-increase-to-keep-city-skyline.py) |
 
 ## How to run
 
