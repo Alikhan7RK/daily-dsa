@@ -386,6 +386,7 @@ Daily data structures & algorithms practice.
 | 376 | [Relative Sort Array (LeetCode #1122)](https://leetcode.com/problems/relative-sort-array/) | Sorting | Easy | [easy/relative-sort-array.py](easy/relative-sort-array.py) |
 | 377 | [N-th Tribonacci Number (LeetCode #1137)](https://leetcode.com/problems/n-th-tribonacci-number/) | Dynamic Programming | Easy | [easy/n-th-tribonacci-number.py](easy/n-th-tribonacci-number.py) |
 | 378 | [Day of the Year (LeetCode #1154)](https://leetcode.com/problems/day-of-the-year/) | Math | Easy | [easy/day-of-the-year.py](easy/day-of-the-year.py) |
+| 379 | [Find Words That Can Be Formed by Characters (LeetCode #1160)](https://leetcode.com/problems/find-words-that-can-be-formed-by-characters/) | Hash Map | Easy | [easy/find-words-that-can-be-formed-by-characters.py](easy/find-words-that-can-be-formed-by-characters.py) |
 
 ## How to run
 
