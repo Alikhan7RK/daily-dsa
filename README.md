@@ -404,6 +404,7 @@ Daily data structures & algorithms practice.
 | 394 | [Binary Trees With Factors (LeetCode #823)](https://leetcode.com/problems/binary-trees-with-factors/) | Dynamic Programming | Medium | [medium/binary-trees-with-factors.py](medium/binary-trees-with-factors.py) |
 | 395 | [Keys and Rooms (LeetCode #841)](https://leetcode.com/problems/keys-and-rooms/) | Graph | Medium | [medium/keys-and-rooms.py](medium/keys-and-rooms.py) |
 | 396 | [Longest Mountain in Array (LeetCode #845)](https://leetcode.com/problems/longest-mountain-in-array/) | Array | Medium | [medium/longest-mountain-in-array.py](medium/longest-mountain-in-array.py) |
+| 397 | [Hand of Straights (LeetCode #846)](https://leetcode.com/problems/hand-of-straights/) | Greedy | Medium | [medium/hand-of-straights.py](medium/hand-of-straights.py) |
 
 ## How to run
 
