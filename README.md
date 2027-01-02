@@ -385,6 +385,7 @@ Daily data structures & algorithms practice.
 | 375 | [Duplicate Zeros (LeetCode #1089)](https://leetcode.com/problems/duplicate-zeros/) | Two Pointers | Easy | [easy/duplicate-zeros.py](easy/duplicate-zeros.py) |
 | 376 | [Relative Sort Array (LeetCode #1122)](https://leetcode.com/problems/relative-sort-array/) | Sorting | Easy | [easy/relative-sort-array.py](easy/relative-sort-array.py) |
 | 377 | [N-th Tribonacci Number (LeetCode #1137)](https://leetcode.com/problems/n-th-tribonacci-number/) | Dynamic Programming | Easy | [easy/n-th-tribonacci-number.py](easy/n-th-tribonacci-number.py) |
+| 378 | [Day of the Year (LeetCode #1154)](https://leetcode.com/problems/day-of-the-year/) | Math | Easy | [easy/day-of-the-year.py](easy/day-of-the-year.py) |
 
 ## How to run
 
