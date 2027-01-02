@@ -406,6 +406,7 @@ Daily data structures & algorithms practice.
 | 396 | [Longest Mountain in Array (LeetCode #845)](https://leetcode.com/problems/longest-mountain-in-array/) | Array | Medium | [medium/longest-mountain-in-array.py](medium/longest-mountain-in-array.py) |
 | 397 | [Hand of Straights (LeetCode #846)](https://leetcode.com/problems/hand-of-straights/) | Greedy | Medium | [medium/hand-of-straights.py](medium/hand-of-straights.py) |
 | 398 | [Car Fleet (LeetCode #853)](https://leetcode.com/problems/car-fleet/) | Monotonic Stack | Medium | [medium/car-fleet.py](medium/car-fleet.py) |
+| 399 | [Score of Parentheses (LeetCode #856)](https://leetcode.com/problems/score-of-parentheses/) | Stack | Medium | [medium/score-of-parentheses.py](medium/score-of-parentheses.py) |
 
 ## How to run
 
