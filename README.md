@@ -396,6 +396,7 @@ Daily data structures & algorithms practice.
 | 386 | [Number of Matching Subsequences (LeetCode #792)](https://leetcode.com/problems/number-of-matching-subsequences/) | String | Medium | [medium/number-of-matching-subsequences.py](medium/number-of-matching-subsequences.py) |
 | 387 | [All Paths From Source to Target (LeetCode #797)](https://leetcode.com/problems/all-paths-from-source-to-target/) | Graph | Medium | [medium/all-paths-from-source-to-target.py](medium/all-paths-from-source-to-target.py) |
 | 388 | [Champagne Tower (LeetCode #799)](https://leetcode.com/problems/champagne-tower/) | Dynamic Programming | Medium | [medium/champagne-tower.py](medium/champagne-tower.py) |
+| 389 | [Find Eventual Safe States (LeetCode #802)](https://leetcode.com/problems/find-eventual-safe-states/) | Graph | Medium | [medium/find-eventual-safe-states.py](medium/find-eventual-safe-states.py) |
 
 ## How to run
 
